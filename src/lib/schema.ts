@@ -36,7 +36,8 @@ export function websiteJsonLd() {
     url,
     description: `${tagline} ${description}`,
     publisher: {
-      "@type": "Organization",
+      "@type": "AccountingService",
+      "@id": organizationId,
       name,
       url,
       email,
@@ -47,20 +48,14 @@ export function websiteJsonLd() {
 export function professionalServiceJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": ["AccountingService", "ProfessionalService", "LocalBusiness"],
+    "@type": "AccountingService",
     "@id": organizationId,
     name: shortName,
     url,
     email,
     description: `${tagline} ${description}`,
     areaServed: areaServedPlaces(),
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Tuscumbia",
-      addressRegion: "AL",
-      addressCountry: "US",
-      // streetAddress / postalCode / telephone omitted until verified NAP exists
-    },
+    // Service-area only: no street address, telephone, or geo until verified NAP exists.
     founder: {
       "@type": "Person",
       "@id": founderId,
@@ -89,7 +84,7 @@ export function personJsonLd() {
     description:
       "Licensed Alabama CPA (2022). Public accounting background with a focus on real estate taxation; Controller experience in Florence. Founder of Benford Consulting, LLC.",
     worksFor: {
-      "@type": "Organization",
+      "@type": "AccountingService",
       "@id": organizationId,
     },
     alumniOf: {
@@ -160,7 +155,8 @@ export function serviceJsonLd(service: {
     serviceType: service.title,
     url: `${url}/services/${service.slug}`,
     provider: {
-      "@type": "Organization",
+      "@type": "AccountingService",
+      "@id": organizationId,
       name,
       url,
       email,
@@ -190,7 +186,8 @@ export function articleJsonLd(post: {
       url: `${url}/about`,
     },
     publisher: {
-      "@type": "Organization",
+      "@type": "AccountingService",
+      "@id": organizationId,
       name,
       url,
     },
