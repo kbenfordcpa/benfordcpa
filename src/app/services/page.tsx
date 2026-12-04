@@ -7,6 +7,25 @@ import { breadcrumbJsonLd } from "@/lib/schema";
 import { openGraphWithDefault } from "@/lib/og";
 import { scriptureQuote, services, siteConfig } from "@/lib/site";
 
+const serviceCardOrder = [
+  "tax-preparation",
+  "tax-planning",
+  "bookkeeping",
+  "ai-implementation",
+  "virtual-cfo",
+] as const;
+
+const serviceCardSlugSet = new Set<string>(serviceCardOrder);
+
+// Match the home page. `services` array order still drives the sitemap.
+const serviceCards = [
+  ...serviceCardOrder.flatMap((slug) => {
+    const service = services.find((item) => item.slug === slug);
+    return service ? [service] : [];
+  }),
+  ...services.filter((service) => !serviceCardSlugSet.has(service.slug)),
+];
+
 export const metadata: Metadata = {
   title: {
     absolute: "Tax, Bookkeeping & Virtual CFO | Benford Consulting CPA",
@@ -60,7 +79,7 @@ export default function ServicesPage() {
 
       <div className="mx-auto max-w-6xl px-4 pb-8 sm:px-6 lg:px-8">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((service) => (
+          {serviceCards.map((service) => (
             <ServiceCard
               key={service.slug}
               title={service.title}
