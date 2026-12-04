@@ -31,6 +31,25 @@ function formatDate(iso: string): string {
   });
 }
 
+const homeServiceOrder = [
+  "tax-preparation",
+  "tax-planning",
+  "bookkeeping",
+  "ai-implementation",
+  "virtual-cfo",
+] as const;
+
+const homeServiceSlugSet = new Set<string>(homeServiceOrder);
+
+// Home-only order. `services` also drives /services and the sitemap.
+const homeServices = [
+  ...homeServiceOrder.flatMap((slug) => {
+    const service = services.find((item) => item.slug === slug);
+    return service ? [service] : [];
+  }),
+  ...services.filter((service) => !homeServiceSlugSet.has(service.slug)),
+];
+
 const howItWorksSteps = [
   {
     title: "Reach out",
@@ -167,7 +186,7 @@ export default function HomePage() {
           </footer>
         </blockquote>
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((service) => (
+          {homeServices.map((service) => (
             <ServiceCard
               key={service.slug}
               title={service.title}
