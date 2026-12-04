@@ -6,6 +6,10 @@ type ServiceCardProps = {
   summary: string;
   href?: string;
   showDetailsLink?: boolean;
+  externalLink?: {
+    href: string;
+    label: string;
+  };
 };
 
 export function ServiceCard({
@@ -14,6 +18,7 @@ export function ServiceCard({
   summary,
   href = "/services",
   showDetailsLink = true,
+  externalLink,
 }: ServiceCardProps) {
   return (
     <article className="flex h-full flex-col rounded-xl border border-navy/10 bg-white p-6 shadow-sm transition-shadow hover:shadow-md">
@@ -30,6 +35,17 @@ export function ServiceCard({
           Learn more about {title}
         </Link>
       )}
+      {externalLink ? (
+        <a
+          href={externalLink.href}
+          target="_blank"
+          rel="noopener"
+          className="mt-3 text-sm font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+        >
+          {externalLink.label}
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
+      ) : null}
     </article>
   );
 }

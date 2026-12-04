@@ -193,6 +193,14 @@ export default function HomePage() {
               subtitle={service.subtitle}
               summary={service.summary}
               href={`/services/${service.slug}`}
+              externalLink={
+                service.slug === "ai-implementation"
+                  ? {
+                      href: "https://demos.benfordcpa.com",
+                      label: "View Our Dashboard Portfolio",
+                    }
+                  : undefined
+              }
             />
           ))}
         </div>
