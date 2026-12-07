@@ -7,9 +7,9 @@ import { breadcrumbJsonLd, personJsonLd } from "@/lib/schema";
 import { openGraphWithDefault } from "@/lib/og";
 import { siteConfig } from "@/lib/site";
 
-const aboutTitle = "Kolby Benford, CPA | Florence, AL";
+const aboutTitle = "Kolby Benford, CPA, CFE, MAcc | Florence, AL";
 const aboutDescription =
-  "Meet Kolby Benford, licensed Alabama CPA and founder of Benford Consulting in Florence, AL, offering stewardship-minded financial guidance.";
+  "Meet Kolby Benford, CPA, CFE, and MAcc, founder of Benford Consulting, LLC in Florence, AL. Licensed Alabama CPA with a stewardship-minded practice.";
 
 export const metadata: Metadata = {
   title: aboutTitle,
@@ -39,18 +39,19 @@ export default function AboutPage() {
             About
           </p>
           <h1 className="mt-3 font-serif text-4xl font-bold sm:text-5xl">
-            Kolby Benford, CPA
+            {siteConfig.founder.byline}
           </h1>
           <p className="mt-4 max-w-2xl text-cream/85">
-            Founder of {siteConfig.shortName} in Florence, Alabama.
+            Founder of {siteConfig.name} in Florence, AL.
           </p>
         </div>
       </section>
 
       <article className="mx-auto max-w-3xl px-4 py-14 sm:px-6 lg:px-8">
         <p className="leading-relaxed text-charcoal/85">
-          Kolby provides CPA services for individuals and business owners in
-          Florence, Alabama.
+          Kolby Benford, CPA, CFE, and MAcc, provides CPA services for
+          individuals and business owners in Florence, AL. Most clients come by
+          referral.
         </p>
 
         <section className="mt-12" aria-labelledby="conviction">
@@ -63,7 +64,7 @@ export default function AboutPage() {
           <p className="mt-4 leading-relaxed text-charcoal/85">
             Kolby founded Benford Consulting out of a simple conviction: the
             abilities we’re given are meant to be used well. Being a good steward
-            — of finances, of time, of the gifts God has given each of us — has
+            of finances, of time, and of the gifts God has given each of us has
             become central not just to his career, but to how he tries to live
             day to day. He believes we all have a purpose, and Benford Consulting
             exists to help others steward what they’ve been given so they can
@@ -84,9 +85,15 @@ export default function AboutPage() {
               2022.
             </li>
             <li>
-              <strong>Five years in public accounting</strong> at a small firm —
-              individual and corporate taxation, payroll tax and reporting, and
-              monthly, quarterly, and annual bookkeeping — with{" "}
+              <strong>Certified Fraud Examiner (CFE)</strong>.
+            </li>
+            <li>
+              <strong>Master of Accountancy (MAcc)</strong>.
+            </li>
+            <li>
+              <strong>Five years in public accounting</strong> at a small firm,
+              covering individual and corporate taxation, payroll tax and
+              reporting, and monthly, quarterly, and annual bookkeeping, with{" "}
               <strong>real estate taxation</strong> as a particular focus.
             </li>
             <li>
@@ -119,8 +126,8 @@ export default function AboutPage() {
           <p className="mt-4 leading-relaxed text-charcoal/85">
             Before his accounting career, Kolby served in the United States Air
             Force and attended the United States Air Force Academy in Colorado.
-            The Air Force’s core values — integrity first, service before self,
-            and excellence in all we do — became more than words he learned
+            The Air Force’s core values, integrity first, service before self,
+            and excellence in all we do, became more than words he learned
             there; they’re principles he’s carried into his work every day since.
           </p>
         </section>
@@ -142,14 +149,14 @@ export default function AboutPage() {
             <figure className="mx-auto w-full max-w-xs sm:col-span-2 sm:max-w-none">
               <Image
                 src="/images/kolby-benford-family-florence-al.jpg"
-                alt="Kolby Benford, CPA, with his family in Florence, AL"
+                alt="Kolby Benford, CPA, CFE, MAcc, with his family in Florence, AL"
                 width={800}
                 height={1200}
                 sizes="(min-width: 640px) 300px, 320px"
                 className="h-auto w-full rounded-xl border border-navy/10 shadow-sm"
               />
               <figcaption className="mt-3 text-center text-sm text-charcoal/70">
-                Kolby with his family — faith, family, and faithful stewardship.
+                Kolby with his family: faith, family, and faithful stewardship.
               </figcaption>
             </figure>
           </div>
@@ -182,7 +189,7 @@ export default function AboutPage() {
 
       <CtaBanner
         title="Let’s talk about your next step"
-        body="Share what you need — tax planning, preparation, bookkeeping, virtual CFO, or systems help — and we’ll start from there."
+        body="Share what you need, whether tax planning, preparation, bookkeeping, virtual CFO, or systems help, and we’ll start from there."
       />
     </>
   );

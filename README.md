@@ -57,8 +57,9 @@ See `.env.example`. Analytics IDs (`NEXT_PUBLIC_GA_MEASUREMENT_ID`, `NEXT_PUBLIC
 ## NAP / content policy
 
 - **Email (public):** `kolby@benfordcpa.com`
-- **Phone / street address:** not on the live Squarespace site — **do not invent**. Placeholders are commented in `src/lib/site.ts` and omitted from displayed NAP and JSON-LD `telephone` / `streetAddress`.
-- Service area wording only: Florence, Alabama.
+- **Phone (public):** 205-494-9224, schema telephone `+1-205-494-9224`, linked with `tel:+1-205-494-9224` in the footer and on the contact page.
+- **Street address:** not public. Do not add a street address to pages or JSON-LD.
+- Service area wording: Florence, AL, plus the Shoals cities and counties in `areaServed`.
 
 ## Deploy to Vercel
 

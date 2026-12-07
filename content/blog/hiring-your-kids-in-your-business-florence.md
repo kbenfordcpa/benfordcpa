@@ -4,7 +4,7 @@ seoTitle: "Hiring Your Kids in Your Business: Tax Rules | Florence, AL"
 description: "How hiring your children can lower your family's taxes in 2026: reasonable wages, payroll tax rules by entity type, the child's standard deduction, a Roth IRA for kids, and the records that hold up."
 seoDescription: "Hiring your kids can shift income tax-free in 2026: up to $16,100 in wages, payroll tax rules by entity, and a Roth IRA. A guide for Florence, AL owners."
 date: "2026-11-30"
-author: "Kolby Benford, CPA"
+author: "Kolby Benford, CPA, CFE, MAcc"
 slug: "hiring-your-kids-in-your-business-florence"
 draft: false
 relatedServices:

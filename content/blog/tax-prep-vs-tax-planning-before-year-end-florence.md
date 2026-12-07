@@ -3,7 +3,7 @@ title: "Tax Prep vs. Tax Planning: What Florence Business Owners Should Lock In 
 seoTitle: "Tax Prep vs. Tax Planning Before Year-End | Florence, AL"
 description: "Tax prep records a closed year. Tax planning shapes it. A practical checklist for Florence business owners before December 31."
 date: "2026-10-12"
-author: "Kolby Benford, CPA"
+author: "Kolby Benford, CPA, CFE, MAcc"
 slug: "tax-prep-vs-tax-planning-before-year-end-florence"
 draft: false
 relatedServices:

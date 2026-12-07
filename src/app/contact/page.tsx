@@ -11,12 +11,12 @@ export const metadata: Metadata = {
     absolute: "Contact Benford Consulting | CPA Serving Florence, AL",
   },
   description:
-    "Request a consultation with Benford Consulting for tax, bookkeeping, or financial guidance. Serving individuals and business owners in Florence, Alabama.",
+    "Request a consultation with Benford Consulting, LLC for tax, bookkeeping, or financial guidance. Serving Florence, AL. Call 205-494-9224.",
   alternates: { canonical: "/contact" },
   openGraph: openGraphWithDefault({
     title: "Contact Benford Consulting | CPA Serving Florence, AL",
     description:
-      "Request a consultation with Benford Consulting for tax, bookkeeping, or financial guidance. Serving Florence, Alabama.",
+      "Request a consultation with Benford Consulting, LLC for tax, bookkeeping, or financial guidance. Serving Florence, AL. Call 205-494-9224.",
     url: "/contact",
   }),
 };
@@ -41,8 +41,8 @@ export default function ContactPage() {
           </h1>
           <p className="mt-4 max-w-2xl text-cream/85">
             Tell us about your tax, bookkeeping, virtual CFO, or broader
-            financial guidance needs. {siteConfig.shortName} serves individuals
-            and business owners in Florence, Alabama.
+            financial guidance needs. {siteConfig.name} serves individuals
+            and business owners in Florence, AL.
           </p>
         </div>
       </section>
@@ -69,9 +69,20 @@ export default function ContactPage() {
                 </dd>
               </div>
               <div>
+                <dt className="font-semibold text-navy">Phone</dt>
+                <dd className="mt-1">
+                  <a
+                    href={`tel:${siteConfig.telephone}`}
+                    className="text-charcoal underline-offset-2 hover:underline"
+                  >
+                    {siteConfig.phoneDisplay}
+                  </a>
+                </dd>
+              </div>
+              <div>
                 <dt className="font-semibold text-navy">Service area</dt>
                 <dd className="mt-1 text-charcoal/80">
-                  {siteConfig.serviceArea.label}
+                  {siteConfig.serviceArea.areasServedLine}
                 </dd>
               </div>
               <div>
@@ -79,7 +90,6 @@ export default function ContactPage() {
                 <dd className="mt-1 text-charcoal/80">{siteConfig.name}</dd>
               </div>
             </dl>
-            {/* Phone and street address intentionally omitted — not on live site */}
           </div>
 
           <div className="rounded-xl border border-navy/10 bg-cream-dark/40 p-6">
@@ -94,8 +104,8 @@ export default function ContactPage() {
               >
                 tax, bookkeeping, virtual CFO, systems, or AI support
               </Link>
-              . We’ll use that context to shape the conversation — no
-              bookkeeping-only assumption.
+              . We’ll use that context to shape the conversation, with the
+              full range of services in view.
             </p>
             <p className="mt-3 text-sm text-charcoal/80 leading-relaxed">
               Prefer to know who you’re working with first? Read{" "}
@@ -103,7 +113,7 @@ export default function ContactPage() {
                 href="/about"
                 className="font-medium text-navy underline-offset-2 hover:underline"
               >
-                About Kolby Benford, CPA
+                About {siteConfig.founder.byline}
               </Link>
               .
             </p>

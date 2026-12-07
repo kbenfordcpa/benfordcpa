@@ -9,15 +9,15 @@ import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Blog | Benford Consulting CPA — Florence, AL",
+    absolute: "Blog | Benford Consulting CPA, Florence, AL",
   },
   description:
-    "Practical tax, bookkeeping, and stewardship insights for small businesses and individuals in Florence, Alabama.",
+    "Practical tax, bookkeeping, and stewardship insights for small businesses and individuals in Florence, AL.",
   alternates: { canonical: "/blog" },
   openGraph: openGraphWithDefault({
-    title: "Blog | Benford Consulting CPA — Florence, AL",
+    title: "Blog | Benford Consulting CPA, Florence, AL",
     description:
-      "Practical tax, bookkeeping, and stewardship insights for small businesses and individuals in Florence.",
+      "Practical tax, bookkeeping, and stewardship insights for small businesses and individuals in Florence, AL.",
     url: "/blog",
   }),
 };
@@ -54,7 +54,7 @@ export default function BlogIndexPage() {
           </h1>
           <p className="mt-4 max-w-2xl text-cream/85">
             Practical notes on tax, bookkeeping, and financial clarity for
-            individuals and business owners in Florence — from{" "}
+            individuals and business owners in Florence, AL, from{" "}
             {siteConfig.shortName}.
           </p>
         </div>
@@ -124,7 +124,7 @@ export default function BlogIndexPage() {
 
       <CtaBanner
         title="Questions about your books or taxes?"
-        body="Whether you need tax planning, preparation, bookkeeping, or a clearer system — request a consultation with Benford Consulting."
+        body="Whether you need tax planning, preparation, bookkeeping, or a clearer system, request a consultation with Benford Consulting."
       />
     </>
   );

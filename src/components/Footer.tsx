@@ -29,6 +29,14 @@ export function Footer() {
                 {siteConfig.email}
               </a>
             </li>
+            <li>
+              <a
+                href={`tel:${siteConfig.telephone}`}
+                className="text-cream/90 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+              >
+                {siteConfig.phoneDisplay}
+              </a>
+            </li>
             <li className="text-cream/70">
               Florence, AL
             </li>

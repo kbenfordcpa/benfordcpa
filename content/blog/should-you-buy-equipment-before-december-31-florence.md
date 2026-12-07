@@ -4,7 +4,7 @@ seoTitle: "Should You Buy Equipment Before Dec. 31? | Florence, AL"
 description: "Should you buy equipment before December 31? How 100% bonus depreciation works in 2026, what placed in service means, and when the purchase actually helps."
 seoDescription: "100% bonus depreciation can write off 2026 equipment in year one if it is placed in service by Dec. 31 and the purchase makes business sense."
 date: "2026-11-23"
-author: "Kolby Benford, CPA"
+author: "Kolby Benford, CPA, CFE, MAcc"
 slug: "should-you-buy-equipment-before-december-31-florence"
 draft: false
 relatedServices:
@@ -20,7 +20,7 @@ This article is general information about 2026 federal bonus depreciation rules 
 
 ## 100% bonus depreciation in 2026
 
-The One, Big, Beautiful Bill Act, signed in July 2025, restored a 100% special depreciation allowance — often called bonus depreciation — for qualified property acquired and placed in service after January 19, 2025. The IRS confirmed that rate in Notice 2026-11. For most equipment a Florence, AL, business owner would buy in the last weeks of 2026, the full cost can be written off this year.
+The One, Big, Beautiful Bill Act, signed in July 2025, restored a 100% special depreciation allowance, often called bonus depreciation, for qualified property acquired and placed in service after January 19, 2025. The IRS confirmed that rate in Notice 2026-11. For most equipment a Florence, AL, business owner would buy in the last weeks of 2026, the full cost can be written off this year.
 
 If you entered a written binding contract on or before January 19, 2025, the older phase-down still applies. Property acquired under that earlier rule and placed in service in 2026 generally qualifies for only 20% bonus depreciation, not 100%.
 
@@ -30,13 +30,13 @@ Used property can qualify, with limits: it generally must be purchased from an u
 
 ## "Placed in service" is the real deadline
 
-Buying the asset is not enough. Ordering it is not enough. The deduction belongs to the year the property is **placed in service** — when it is ready and available for its specific business use. For a calendar-year business, that date has to fall on or before December 31, 2026.
+Buying the asset is not enough. Ordering it is not enough. The deduction belongs to the year the property is **placed in service**, when it is ready and available for its specific business use. For a calendar-year business, that date has to fall on or before December 31, 2026.
 
 A machine that is still on a truck, sitting in a crate, or waiting on installation in January does not count for 2026, even if you paid for it in December. If a vendor is promising year-end delivery, leave enough time for the asset to actually be ready to use.
 
 Keep the invoice, the delivery record, and a short note of when the property was first ready to use.
 
-## What usually qualifies — and what often does not
+## What usually qualifies, and what often does not
 
 Common bonus depreciation property includes machinery, equipment, office furniture, computers, off-the-shelf software, and qualified improvement property (certain interior improvements to a nonresidential building). Land is never depreciable, and a new building as a whole generally does not qualify.
 
@@ -44,7 +44,7 @@ Common bonus depreciation property includes machinery, equipment, office furnitu
 
 If you use the asset for both business and personal purposes, only the business-use portion is depreciable. For bonus depreciation, business use generally has to be more than 50%.
 
-## When the purchase helps — and when it is just spending to save tax
+## When the purchase helps, and when it is just spending to save tax
 
 A write-off is not the same as getting the asset free. The tax savings are a fraction of the cost.
 

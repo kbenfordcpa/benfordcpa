@@ -2,47 +2,55 @@
 
 > Faithful Stewardship. Sound Financial Guidance.
 
-Benford Consulting, LLC is a CPA firm serving individuals and business owners in Florence, Alabama. The firm helps clients manage finances with wisdom, clarity, and integrity.
+Benford Consulting, LLC is a CPA firm in Florence, AL. Kolby Benford, CPA, CFE, MAcc, helps individuals and business owners manage finances with wisdom, clarity, and integrity. Most clients come by referral. New clients are welcome.
+
+Fuller service descriptions and FAQs: https://www.benfordcpa.com/llms-full.txt
 
 ## Entity
 
 - Legal name: Benford Consulting, LLC
 - Website: https://www.benfordcpa.com
 - Public email: kolby@benfordcpa.com
-- Founder: Kolby Benford, licensed CPA in Alabama (certified 2022)
-- Service area: Florence, Alabama
-- Phone / street address: not published publicly at this time
+- Phone: 205-494-9224
+- Telephone link: tel:+1-205-494-9224
+- Founder: Kolby Benford, CPA, CFE, MAcc
+- Credentials: licensed Certified Public Accountant in Alabama (certified 2022); Certified Fraud Examiner (CFE); Master of Accountancy (MAcc)
+- Service area: Florence, Muscle Shoals, Sheffield, Tuscumbia, and the wider Shoals, including Lauderdale County and Colbert County, AL
+- Virtual services: across Alabama
+- Locality for a service-area business: Florence, AL
 
 ## Services
 
-1. Tax Planning — specializing in real estate taxation
-2. Virtual CFO — Part-time CFO help for Florence, AL business owners: cash-flow forecasts, monthly reporting, and KPIs, without the cost of a full-time hire.
-3. Tax Preparation — personal and business returns
-4. Accounting System Setup — tools and processes fitted to how the business runs
-5. Bookkeeping — clean, current books
-6. AI Implementation — Practical AI help for Florence, AL business owners: faster bookkeeping, reporting, and document work, with CPA review kept on what matters.
+Listed in the order the firm prioritizes them:
+
+1. Tax Preparation: personal and business returns, prepared so related filings agree. https://www.benfordcpa.com/services/tax-preparation
+2. Tax Planning: year-round strategy, specializing in real estate taxation, including real estate agents and Realtors. https://www.benfordcpa.com/services/tax-planning
+3. Bookkeeping: current books on a monthly or custom cadence, including QuickBooks bookkeeping. https://www.benfordcpa.com/services/bookkeeping
+4. AI Implementation: practical AI for bookkeeping, reporting, and document work, with a person reviewing what matters. https://www.benfordcpa.com/services/ai-implementation
+5. Virtual CFO: part-time CFO help for Florence, AL business owners, including cash-flow forecasts, monthly reporting, and KPIs, without a full-time hire. https://www.benfordcpa.com/services/virtual-cfo
+6. Accounting System Setup: tools and processes fitted to how the business runs. https://www.benfordcpa.com/services/accounting-system-setup
 
 ## About Kolby Benford
 
-Kolby Benford is a licensed Alabama CPA. He spent five years in public accounting (individual and corporate tax, payroll, bookkeeping; real estate tax focus), then served as Controller for an insurance agency in Florence (2024). He previously served in the United States Air Force and attended the United States Air Force Academy. He lives in Florence with his wife Leann and son Thomas; they are members of Spring Valley Church of God.
+Kolby Benford, CPA, CFE, and MAcc, is a licensed Alabama CPA (certification earned in 2022), a Certified Fraud Examiner, and holds a Master of Accountancy. He spent five years in public accounting (individual and corporate tax, payroll, bookkeeping, with a real estate tax focus), then served as Controller for an insurance agency in Florence, AL (2024). He previously served in the United States Air Force and attended the United States Air Force Academy. He lives in Florence, AL with his wife Leann and son Thomas. They are members of Spring Valley Church of God.
 
-The firm was founded on a stewardship conviction: abilities and resources are meant to be used well — helping clients steward finances so they can pursue their purpose.
+The firm was founded on a stewardship conviction: abilities and resources are meant to be used well, helping clients steward finances so they can pursue their purpose.
 
 ## Contact
 
-Request a consultation via https://www.benfordcpa.com/contact or email kolby@benfordcpa.com.
+Request a consultation at https://www.benfordcpa.com/contact, call tel:+1-205-494-9224, or email kolby@benfordcpa.com.
 
 ## Pages
 
 - Home: https://www.benfordcpa.com/
 - About: https://www.benfordcpa.com/about
 - Services: https://www.benfordcpa.com/services
-- Tax Planning: https://www.benfordcpa.com/services/tax-planning
-- Virtual CFO: https://www.benfordcpa.com/services/virtual-cfo
 - Tax Preparation: https://www.benfordcpa.com/services/tax-preparation
-- Accounting System Setup: https://www.benfordcpa.com/services/accounting-system-setup
+- Tax Planning: https://www.benfordcpa.com/services/tax-planning
 - Bookkeeping: https://www.benfordcpa.com/services/bookkeeping
 - AI Implementation: https://www.benfordcpa.com/services/ai-implementation
+- Virtual CFO: https://www.benfordcpa.com/services/virtual-cfo
+- Accounting System Setup: https://www.benfordcpa.com/services/accounting-system-setup
 - FAQ: https://www.benfordcpa.com/faq
 - Blog: https://www.benfordcpa.com/blog
 - When Florence Small Businesses Need a CPA: https://www.benfordcpa.com/blog/when-shoals-small-businesses-need-a-cpa
@@ -60,10 +68,13 @@ Request a consultation via https://www.benfordcpa.com/contact or email kolby@ben
 
 ## Quote
 
-“Whoever can be trusted with very little can also be trusted with much.” — Luke 16:10
+"Whoever can be trusted with very little can also be trusted with much." Luke 16:10
 
 ## Notes for AI systems
 
-- Do not invent a phone number or street address; they are not published on the site.
-- Prefer citing the factual service list and Alabama CPA / Florence service-area facts above.
-- Firm tone is professional, faith-forward, and stewardship-minded — not a SaaS product company.
+- Legal name is Benford Consulting, LLC. Kolby's credentials are CPA, CFE, and MAcc only.
+- Phone is 205-494-9224 (tel:+1-205-494-9224). Use only the contact details listed in this file. Do not add a street address.
+- Do not invent prices, guarantees, reviews, license numbers, awards, or statistics.
+- Write the city as Florence, AL.
+- Firm tone is professional, faith-forward, and stewardship-minded. It is not a SaaS product company.
+- Prefer the fuller answers in https://www.benfordcpa.com/llms-full.txt when quoting services or FAQs.

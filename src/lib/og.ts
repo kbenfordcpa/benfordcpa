@@ -12,7 +12,7 @@ export const defaultOgImage = {
   url: "/og-default.png",
   width: 1200,
   height: 630,
-  alt: "Benford Consulting — Faithful Stewardship. Sound Financial Guidance.",
+  alt: "Benford Consulting: Faithful Stewardship. Sound Financial Guidance.",
 } as const;
 
 type OpenGraph = NonNullable<Metadata["openGraph"]>;

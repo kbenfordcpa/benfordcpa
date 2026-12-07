@@ -4,7 +4,7 @@ seoTitle: "Year-End Bookkeeping Checklist for Florence, AL"
 description: "A practical year-end bookkeeping checklist for Florence, AL business owners: reconcile accounts, organize records, and hand clean books to your CPA."
 seoDescription: "A practical year-end bookkeeping checklist for Florence, AL business owners: reconcile accounts, organize records, and hand clean books to your CPA."
 date: "2026-11-09"
-author: "Kolby Benford, CPA"
+author: "Kolby Benford, CPA, CFE, MAcc"
 slug: "year-end-bookkeeping-checklist-business-owners-florence"
 draft: false
 relatedServices:

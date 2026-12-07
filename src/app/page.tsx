@@ -11,12 +11,12 @@ export const metadata: Metadata = {
     absolute: "CPA in Florence, AL | Benford Consulting",
   },
   description:
-    "Alabama CPA helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, Alabama. Faithful stewardship. Sound advice.",
+    "CPA, CFE, and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL. Faithful stewardship. Sound advice.",
   alternates: { canonical: "/" },
   openGraph: openGraphWithDefault({
     title: "CPA in Florence, AL | Benford Consulting",
     description:
-      "Alabama CPA helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, Alabama.",
+      "CPA, CFE, and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL.",
     url: "/",
   }),
 };
@@ -53,7 +53,7 @@ const homeServices = [
 const howItWorksSteps = [
   {
     title: "Reach out",
-    body: "Share what you need — tax, books, virtual CFO, or systems — via the contact form or email.",
+    body: "Share what you need, whether tax, books, virtual CFO, or systems, by phone, the contact form, or email.",
   },
   {
     title: "Clarify goals",
@@ -61,7 +61,7 @@ const howItWorksSteps = [
   },
   {
     title: "Move forward",
-    body: "Practical next steps grounded in stewardship — clear advice you can act on.",
+    body: "Practical next steps grounded in stewardship: clear advice you can act on.",
   },
 ] as const;
 
@@ -73,18 +73,17 @@ export default function HomePage() {
     <>
       <section className="relative overflow-hidden bg-navy text-cream">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-widest text-gold">
-            Alabama CPA · Florence, AL
-          </p>
-          <h1 className="mt-4 max-w-3xl font-serif text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
-            {siteConfig.tagline}
+          <h1 className="max-w-3xl font-serif text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
+            <span className="block font-sans text-sm font-semibold uppercase tracking-widest text-gold">
+              CPA in Florence, AL
+            </span>
+            <span className="mt-4 block">{siteConfig.tagline}</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-cream/85 leading-relaxed">
-            {siteConfig.description} Benford Consulting is a licensed CPA
-            practice helping individuals and business owners across{" "}
-            <strong className="font-semibold text-cream">
-              Florence, Alabama
-            </strong>{" "}
+            {siteConfig.description} Benford Consulting, LLC is the practice of{" "}
+            {siteConfig.founder.byline}, helping individuals and business owners
+            across{" "}
+            <strong className="font-semibold text-cream">Florence, AL</strong>{" "}
             with tax, bookkeeping, and sound financial guidance.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
@@ -121,11 +120,11 @@ export default function HomePage() {
                 href="/about"
                 className="font-medium text-navy underline-offset-2 hover:underline"
               >
-                Kolby Benford, CPA
-              </Link>{" "}
-              — licensed in Alabama — founded {siteConfig.shortName} on a
-              stewardship conviction: manage what you’ve been given with wisdom
-              and integrity.
+                {siteConfig.founder.byline}
+              </Link>
+              , licensed in Alabama, founded {siteConfig.name} on a stewardship
+              conviction: manage what you’ve been given with wisdom and
+              integrity.
             </p>
           </div>
           <div>
@@ -135,7 +134,7 @@ export default function HomePage() {
             <p className="mt-2 text-sm text-charcoal/80 leading-relaxed">
               Tax planning (including real estate), tax preparation, bookkeeping,
               accounting setup, virtual CFO, and practical AI for finance
-              workflows — see{" "}
+              workflows. See{" "}
               <Link
                 href="/services"
                 className="font-medium text-navy underline-offset-2 hover:underline"
@@ -150,7 +149,7 @@ export default function HomePage() {
               Who we serve
             </h2>
             <p className="mt-2 text-sm text-charcoal/80 leading-relaxed">
-              Individuals and business owners in Florence —{" "}
+              Individuals and business owners in Florence, AL.{" "}
               <Link
                 href="/contact"
                 className="font-medium text-navy underline-offset-2 hover:underline"
@@ -175,14 +174,14 @@ export default function HomePage() {
             Financial services rooted in stewardship
           </h2>
           <p className="mt-3 text-charcoal/80">
-            Six focused offerings — from everyday tax needs to strategic
-            financial leadership — for clients in Florence, Alabama.
+            Six focused offerings, from everyday tax needs to strategic
+            financial leadership, for clients in Florence, AL.
           </p>
         </div>
         <blockquote className="mt-8 border-l-4 border-gold pl-5 font-serif text-lg italic text-navy/90">
           “{scriptureQuote.text}”
           <footer className="mt-2 text-sm not-italic text-charcoal/70">
-            — {scriptureQuote.citation}
+            {scriptureQuote.citation}
           </footer>
         </blockquote>
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -228,10 +227,9 @@ export default function HomePage() {
               href="/about"
               className="font-semibold text-navy underline-offset-2 hover:underline"
             >
-              {siteConfig.founder.name}, {siteConfig.founder.jobTitle}
+              {siteConfig.founder.byline}
             </Link>
-            {" — "}
-            {siteConfig.founder.credentials}. Serving{" "}
+            . {siteConfig.founder.credentials}. Serving{" "}
             {siteConfig.serviceArea.label}.
           </p>
         </div>
@@ -333,7 +331,7 @@ export default function HomePage() {
           Quick answers
         </h2>
         <p className="mt-3 text-charcoal/80">
-          A couple of frequently asked questions — see the full{" "}
+          A couple of frequently asked questions. See the full{" "}
           <Link
             href="/faq"
             className="font-semibold text-navy underline-offset-2 hover:underline"
