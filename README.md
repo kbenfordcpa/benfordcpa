@@ -39,6 +39,21 @@ Open [http://localhost:3000](http://localhost:3000).
 | `npm run build` | Production build |
 | `npm run start` | Serve production build |
 | `npm run lint` | ESLint |
+| `node scripts/indexnow.mjs` | Submit the production sitemap to IndexNow |
+
+## IndexNow
+
+Search engines that support IndexNow can be told about the current pages after a production deploy. The key file is `public/28055a6716073a83b35c79c5f85e8fa8.txt`. Next.js serves it at `https://www.benfordcpa.com/28055a6716073a83b35c79c5f85e8fa8.txt` as `text/plain`. The file contents are the key. Keep that file name and contents the same. If you replace the key, remove the old file so the script still finds exactly one.
+
+The script reads that key, fetches `https://www.benfordcpa.com/sitemap.xml`, and POSTs the page URLs to `https://api.indexnow.org/indexnow`. It prints the HTTP status. `200` and `202` mean the list was accepted.
+
+```bash
+node scripts/indexnow.mjs
+```
+
+Run it by hand after production is live and the key file returns 200. It is not attached to GitHub Actions or a Vercel deploy hook, so a push cannot notify IndexNow before the new sitemap is on www.
+
+`node scripts/indexnow.mjs --dry-run` prints the URL list and does not submit. Set `SITEMAP_URL` if you need to parse a different sitemap.
 
 ## Environment
 
@@ -88,7 +103,8 @@ src/app/           # Routes, layout, sitemap, robots
 src/components/    # Header, Footer, forms, FAQ, JSON-LD
 src/lib/site.ts    # Brand, services, FAQs (single source of truth)
 src/lib/schema.ts  # JSON-LD builders
-public/            # logo.png, og-default.svg, llms.txt
+public/            # logo.png, og-default.svg, llms.txt, IndexNow key
+scripts/indexnow.mjs
 NOTES.md           # SEO/GEO improvements vs Squarespace
 ```
 
