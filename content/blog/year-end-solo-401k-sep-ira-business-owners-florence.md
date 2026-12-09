@@ -4,7 +4,7 @@ seoTitle: "Solo 401(k) vs. SEP-IRA: Year-End Moves | Florence, AL"
 description: "How a Solo 401(k) and a SEP-IRA work for business owners, what has to happen by December 31, what can wait until you file, and how contributions lower this year's tax."
 seoDescription: "What must happen by Dec. 31, what can wait until you file, and 2026 Solo 401(k) and SEP-IRA limits for Florence, AL business owners."
 date: "2026-10-26"
-author: "Kolby Benford, CPA"
+author: "Kolby Benford, CPA, CFE, MAcc"
 slug: "year-end-solo-401k-sep-ira-business-owners-florence"
 draft: false
 relatedServices:

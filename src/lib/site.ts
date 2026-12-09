@@ -1,7 +1,6 @@
 /**
- * Site configuration for Benford Consulting, LLC
- * NAP: phone and street address are intentionally omitted until verified.
- * Do not invent contact details for schema or display.
+ * Site configuration for Benford Consulting, LLC.
+ * Phone is public. Street address is not public: do not add one.
  */
 
 export const siteConfig = {
@@ -12,26 +11,27 @@ export const siteConfig = {
     "Helping individuals and business owners manage their finances with wisdom, clarity, and integrity.",
   url: "https://www.benfordcpa.com",
   email: "kolby@benfordcpa.com",
-  // phone: TBD — not published on live site; do not invent
-  // streetAddress: TBD — not published on live site; do not invent
+  phoneDisplay: "205-494-9224",
+  telephone: "+1-205-494-9224",
   serviceArea: {
-    label: "Florence, Alabama",
-    cities: [
-      "Florence",
-      "Tuscumbia",
-      "Muscle Shoals",
-      "Sheffield",
-    ] as const,
+    label: "Florence, AL",
+    cities: ["Florence", "Muscle Shoals", "Sheffield", "Tuscumbia"] as const,
+    regionName: "The Shoals",
+    stateName: "Alabama",
     region: "AL",
     country: "US",
+    areasServedLine:
+      "Benford Consulting, LLC serves Florence, Muscle Shoals, Sheffield, Tuscumbia, and the wider Shoals, including Lauderdale County and Colbert County. Virtual services are available across Alabama.",
   },
   founder: {
     name: "Kolby Benford",
-    jobTitle: "CPA",
+    jobTitle: "Certified Public Accountant",
+    honorificSuffix: "CPA, CFE, MAcc",
+    byline: "Kolby Benford, CPA, CFE, MAcc",
     credentials: "Licensed CPA in Alabama (2022)",
   },
   social: {
-    // No public social profiles confirmed on live site — omit fake URLs
+    // No public social profiles confirmed. Do not add placeholder URLs.
   },
   nav: [
     { href: "/services", label: "Services" },
@@ -48,26 +48,461 @@ export const siteConfig = {
 
 export const services = [
   {
+    slug: "tax-preparation",
+    title: "Tax Preparation",
+    seoDescription:
+      "Personal and business tax preparation for individuals and business owners in Florence, AL. Returns prepared with care so related filings agree.",
+    subtitle: "Personal and Business",
+    summary:
+      "Accurate, on-time filing you can trust, whether it is your personal return, your business, or both working together.",
+    whatItIs:
+      "Professional preparation and filing of individual and business tax returns, coordinated so personal and entity returns use the same facts.",
+    whoItsFor:
+      "Individuals, families, and business owners in Florence, AL and the Shoals who want a CPA to prepare the return.",
+    outcome:
+      "On-time filings you can stand behind, with a clearer record to use next year.",
+    howItWorks: [
+      "Tell us whether you need a personal return, a business return, or both, by phone, the contact form, or email.",
+      "We agree on what to gather, usually prior-year returns, income forms, and the business records that support the year.",
+      "The return is prepared so related filings agree. You review it and ask questions before it is filed.",
+      "We file by the deadline you are working toward and leave you with a copy you can find next year.",
+    ],
+    detailParagraph:
+      "Tax preparation at Benford Consulting, LLC is the careful filing of individual and business returns so the numbers agree with each other. Kolby Benford, CPA, CFE, MAcc, prepares returns for people and business owners in Florence, AL and the wider Shoals, and meets virtually with clients elsewhere in Alabama. Most clients come by referral. If someone you trust suggested a conversation, or you found the firm on your own, you are welcome either way.",
+    extraSections: [
+      {
+        heading: "Who it's for",
+        intro:
+          "Tax preparation is for people who want a licensed CPA to prepare the return instead of sorting it out alone. A good fit includes:",
+        bullets: [
+          {
+            text: "Individuals and families with wages, investments, or a mix of income that should be reported carefully.",
+          },
+          {
+            text: "Business owners who need a business return and a personal return prepared from the same set of facts.",
+          },
+          {
+            text: "Clients with a rental property or other real estate alongside the rest of their income.",
+          },
+          {
+            text: "Anyone whose last filing season felt rushed and who wants a calmer process this year.",
+          },
+        ],
+      },
+      {
+        heading: "What's included",
+        intro:
+          "The engagement is scoped to the returns you actually need. In plain terms, tax preparation usually includes:",
+        bullets: [
+          {
+            text: "Preparation of your individual return, your business return, or both.",
+          },
+          {
+            text: "A check that related filings use the same income, expenses, and ownership facts.",
+          },
+          {
+            text: "Questions, in ordinary language, when a document or a number needs an explanation.",
+          },
+          {
+            text: "Your review of the return before it is filed.",
+          },
+          {
+            text: "Filing, and a copy you can use when next year's planning starts.",
+          },
+        ],
+        closing:
+          "Tax preparation reports a year that has already happened. If you want to make decisions while the year is still open, tax planning is the companion service. Many clients use both.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What does tax preparation include?",
+        answer:
+          "Tax preparation is the preparation and filing of your individual return, your business return, or both. The work includes gathering the right documents, preparing the returns so related filings agree, reviewing the result with you, and filing. You also keep a copy for the next year.",
+      },
+      {
+        question: "Do you prepare both personal and business returns?",
+        answer:
+          "Yes. Benford Consulting prepares individual returns and business returns, and coordinates them when you have both. Personal and entity filings should be built from the same facts, not prepared in isolation.",
+      },
+      {
+        question: "Who is tax preparation a good fit for?",
+        answer:
+          "It fits individuals, families, and business owners who want a CPA to prepare the return. That includes clients with straightforward wages and clients whose year includes a business, a rental, or both. Most clients come by referral, and new clients are welcome.",
+      },
+      {
+        question: "How does the tax preparation process work?",
+        answer:
+          "You reach out by phone, the contact form, or email and say what needs to be filed. We agree on the documents to gather. The return is prepared, you review it, and it is filed by the deadline you are working toward. If something is missing, we ask before guessing.",
+      },
+      {
+        question: "Can you prepare a return if I am not in Florence, AL?",
+        answer:
+          "Yes. The firm serves Florence, Muscle Shoals, Sheffield, Tuscumbia, and the wider Shoals, and meets virtually with clients across Alabama. Call 205-494-9224 or use the contact form.",
+      },
+      {
+        question: "How is tax preparation different from tax planning?",
+        answer:
+          "Tax preparation reports a closed year and files the return. Tax planning looks ahead, while there is still time to decide on timing, ownership, and estimated payments. Preparation is still required. Planning makes that filing less of a surprise. Many clients do both.",
+      },
+    ],
+    relatedServiceLinks: [
+      { href: "/services/tax-planning", label: "Tax Planning" },
+      { href: "/services/bookkeeping", label: "Bookkeeping" },
+      {
+        href: "/services/accounting-system-setup",
+        label: "Accounting System Setup",
+      },
+    ],
+  },
+  {
     slug: "tax-planning",
     title: "Tax Planning",
     seoDescription:
-      "Proactive tax planning to minimize your tax burden, with deep expertise in real estate investment and ownership. Serving Florence, AL.",
+      "Year-round tax planning for individuals, business owners, and real estate agents in Florence, AL, with a focus on real estate taxation.",
     subtitle: "Specializing in Real Estate Taxation",
     summary:
-      "Proactive strategy to minimize your tax burden, with deep expertise in the unique rules around real estate investment and ownership.",
+      "Year-round tax strategy for individuals, business owners, and real estate agents, with a focus on real estate investment and ownership.",
     whatItIs:
-      "Year-round tax strategy that looks ahead of filing season — structuring ownership, timing income and expenses, and using available credits and deductions.",
+      "Year-round tax strategy that looks ahead of filing season: ownership structure, the timing of income and expenses, and the credits and deductions that fit your facts.",
     whoItsFor:
-      "Individuals and business owners — especially those with rental properties, real estate investments, or complex returns — in Florence, Alabama and beyond.",
+      "Individuals, business owners, real estate investors, and real estate agents and Realtors in Florence, AL and across Alabama.",
     outcome:
-      "A clearer plan to reduce tax liability legally and avoid surprises at filing time.",
+      "A written plan you can act on during the year, so filing season is mostly confirmation.",
     howItWorks: [
-      "Review your ownership structures, income sources, and real estate holdings.",
-      "Map year-round moves — timing, credits, and deductions — before filing season.",
-      "Leave you with a written plan you can act on and revisit as life changes.",
+      "We start with a conversation about your income, your business or sales practice, and any real estate you own.",
+      "We look at ownership structure, estimated payments, and decisions still open before year-end.",
+      "You get a written plan in plain language, with the moves that fit your facts and the ones that can wait.",
+      "We revisit the plan when something material changes, instead of waiting until the return is due.",
     ],
     detailParagraph:
-      "Tax planning at Benford Consulting is year-round strategy, not a once-a-year scramble. With a focus on real estate taxation, Kolby helps investors and owners in Florence structure ownership, time income and expenses, and use available credits so filing season brings fewer surprises.",
+      "Tax planning at Benford Consulting, LLC is year-round strategy, not a scramble in March. Kolby Benford, CPA, CFE, MAcc, helps individuals and business owners in Florence, AL think through timing, ownership, and real estate taxation before the year closes. The same work covers real estate agents and Realtors, whose commission income, expenses, and any property they own need a plan of their own. Planning does not promise a smaller tax bill. It is a clear look at the choices still open, so the return later matches decisions you made on purpose. Most clients come by referral.",
+    extraSections: [
+      {
+        heading: "Who it's for",
+        intro:
+          "Tax planning is for people who want to make tax decisions while there is still time to act. It is a strong fit if you:",
+        bullets: [
+          {
+            text: "Own a business and want estimated taxes, hiring, equipment, or owner pay considered before December.",
+          },
+          {
+            text: "Hold rental property or other real estate and need the tax rules around that ownership explained in context.",
+          },
+          {
+            text: "Sell real estate for a living and want commission income, business expenses, and entity questions handled together.",
+          },
+          {
+            text: "Had a surprising balance due last year and do not want to repeat the surprise.",
+          },
+        ],
+      },
+      {
+        heading: "What's included",
+        intro:
+          "A planning engagement is shaped to your facts. It commonly includes:",
+        bullets: [
+          {
+            text: "A review of how you earn income and how the business or properties are owned.",
+          },
+          {
+            text: "A look at estimated tax payments so cash and compliance stay in the same conversation.",
+          },
+          {
+            text: "Timing questions: income, deductible expenses, retirement contributions, and major purchases.",
+          },
+          {
+            text: "Real estate topics already part of this practice, such as rental property, depreciation, and ownership structure.",
+          },
+          {
+            text: "A written plan you can revisit when life or the business changes.",
+          },
+        ],
+        closing:
+          "Clean books make the plan honest. If the records are behind, bookkeeping or a system setup often comes first. Tax preparation still files the return when the year is over.",
+      },
+      {
+        heading: "Tax planning for real estate agents and Realtors",
+        intro:
+          "Real estate agents and Realtors in the Shoals often have income that does not arrive in even paychecks. Commission checks, business expenses, and a separate rental or investment property can land on the same return. Tax planning for that work usually covers:",
+        bullets: [
+          {
+            label: "Commission income",
+            text: "setting aside and paying estimated taxes through the year so April is not the first time the total is added up.",
+          },
+          {
+            label: "Business expenses",
+            text: "sorting ordinary costs of the sales practice, with records that will support the return.",
+          },
+          {
+            label: "Vehicle and home-office questions",
+            text: "handled from how you actually work, not from a generic checklist.",
+          },
+          {
+            label: "Entity and ownership",
+            text: "whether a sole proprietorship, LLC, or another structure still fits the practice.",
+          },
+          {
+            label: "Property you own",
+            text: "rentals or other real estate held alongside the sales business, planned with the rest of your income.",
+          },
+        ],
+        closing:
+          "This is the same real estate tax focus the firm already brings to investors and owners. The agent’s practice is simply another set of facts: uneven income, business expenses, and sometimes property on the side.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is tax planning?",
+        answer:
+          "Tax planning is year-round strategy. It looks at ownership, the timing of income and expenses, estimated payments, and the credits or deductions that fit your facts, while you can still act. It is a written plan, not a promise of a particular tax result.",
+      },
+      {
+        question: "Do you offer tax planning for real estate agents and Realtors?",
+        answer:
+          "Yes. Tax planning includes real estate agents and Realtors, along with investors and owners. Typical topics are commission income, estimated taxes, business expenses, vehicle and home-office records, entity questions, and any rental or investment property you also own.",
+      },
+      {
+        question: "How is tax planning different from tax preparation?",
+        answer:
+          "Tax preparation files the return for a year that is already over. Tax planning happens while decisions can still change the year: estimates, a purchase, a hire, retirement contributions, or how a property is owned. You still need the return prepared. Planning is what makes that filing calmer.",
+      },
+      {
+        question: "When should tax planning start?",
+        answer:
+          "The useful time is before the year closes, and ideally through the year. A major decision, a strong quarter, a new rental, or a move into real estate sales is a natural time to start. Waiting until the documents are due means many choices are already locked in.",
+      },
+      {
+        question: "Do my books need to be current first?",
+        answer:
+          "A plan is only as good as the numbers under it. If the books are behind, the first step is usually to catch them up. Bookkeeping and tax planning work best together. We will say so if the records need attention before the strategy will hold.",
+      },
+      {
+        question: "Which areas do you serve for tax planning?",
+        answer:
+          "Benford Consulting serves Florence, Muscle Shoals, Sheffield, Tuscumbia, and the wider Shoals, including Lauderdale County and Colbert County. Virtual tax planning is available across Alabama. Call 205-494-9224 or use the contact form.",
+      },
+    ],
+    relatedServiceLinks: [
+      { href: "/services/tax-preparation", label: "Tax Preparation" },
+      { href: "/services/bookkeeping", label: "Bookkeeping" },
+      { href: "/services/virtual-cfo", label: "Virtual CFO" },
+    ],
+  },
+  {
+    slug: "bookkeeping",
+    title: "Bookkeeping",
+    seoDescription:
+      "Monthly bookkeeping for Florence, AL business owners, including QuickBooks bookkeeping, reconciliations, and financial statements you can read.",
+    subtitle: "Clean, current books",
+    summary:
+      "Accurate, up-to-date records so you always know where your business stands financially.",
+    whatItIs:
+      "Ongoing recording of transactions, reconciliations, and organized financial statements on a monthly or custom cadence, including QuickBooks bookkeeping when that is your system.",
+    whoItsFor:
+      "Business owners who need dependable books for decisions, lenders, and tax season, not just a year-end catch-up.",
+    outcome:
+      "Current books you can read, share, and hand to tax preparation or virtual CFO work.",
+    howItWorks: [
+      "We learn how money moves through the business and which reports you actually use.",
+      "We agree on a monthly or custom cadence and on the system, often QuickBooks if that is where the books already live.",
+      "Transactions are recorded, bank and credit card accounts are reconciled, and statements are prepared for you to read.",
+      "Questions are flagged instead of guessed at, and the file stays ready for tax preparation.",
+    ],
+    detailParagraph:
+      "Bookkeeping at Benford Consulting, LLC keeps the record of the business current. Transactions are recorded, accounts are reconciled, and financial statements are organized on a monthly or custom cadence. Florence, AL business owners use those books for decisions, for lenders, and for tax season, not only for a once-a-year cleanup. When the books live in QuickBooks, the monthly work can stay in that file. Most clients come by referral, and new clients are welcome.",
+    extraSections: [
+      {
+        heading: "Who it's for",
+        intro:
+          "Bookkeeping is for owners who need to trust the numbers between tax seasons. It fits if you:",
+        bullets: [
+          {
+            text: "Want a profit and loss and a balance sheet you can open without reconstructing the month.",
+          },
+          {
+            text: "Are tired of a year-end catch-up that starts from a stack of statements.",
+          },
+          {
+            text: "Need records a lender, a partner, or your tax preparer can follow.",
+          },
+          {
+            text: "Use QuickBooks and want the file maintained instead of replaced.",
+          },
+        ],
+      },
+      {
+        heading: "What's included",
+        intro:
+          "The cadence is agreed up front. Monthly bookkeeping commonly includes:",
+        bullets: [
+          {
+            text: "Recording income and expenses in the accounting system you use.",
+          },
+          {
+            text: "Reconciling bank accounts and credit cards to the statements.",
+          },
+          {
+            text: "A profit and loss and balance sheet on the schedule we set.",
+          },
+          {
+            text: "Notes on items that need your judgment, instead of a silent guess.",
+          },
+          {
+            text: "A file that tax preparation can start from, rather than rebuild.",
+          },
+        ],
+      },
+      {
+        heading: "QuickBooks bookkeeping",
+        intro:
+          "Many businesses in Florence, AL keep their books in QuickBooks. Bookkeeping can be done in that file: categorizing transactions, reconciling accounts, and reviewing the reports QuickBooks produces. The point is a QuickBooks file that matches the bank and that you can understand.",
+        bullets: [
+          {
+            text: "Monthly work in the QuickBooks file you already use, when QuickBooks is the right system.",
+          },
+          {
+            text: "Bank and credit card reconciliations so the balance in QuickBooks agrees with the statement.",
+          },
+          {
+            text: "A review of the profit and loss and balance sheet, with exceptions flagged for you.",
+          },
+          {
+            text: "Help catching up a QuickBooks file that has fallen behind, before ongoing bookkeeping starts.",
+          },
+        ],
+        closing:
+          "QuickBooks is a tool, not a certification we are claiming here. If the software itself no longer fits how you operate, accounting system setup is the conversation about what to change. If the file is fine and the month is the problem, bookkeeping is the ongoing work.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What does bookkeeping include?",
+        answer:
+          "Bookkeeping is the ongoing record of the business: transactions recorded, bank and credit card accounts reconciled, and financial statements prepared on a monthly or custom cadence. You get books you can read and share, and a cleaner start for tax preparation.",
+      },
+      {
+        question: "Do you provide QuickBooks bookkeeping?",
+        answer:
+          "Yes. If your books are in QuickBooks, monthly bookkeeping can stay in that file. The work includes categorizing transactions, reconciling bank and credit card accounts, and reviewing the profit and loss and balance sheet. This is bookkeeping in QuickBooks, not a software certification.",
+      },
+      {
+        question: "How often is bookkeeping done?",
+        answer:
+          "Most clients are on a monthly cadence. Some need a different rhythm. We agree on the schedule at the start so the books stay current instead of waiting for tax season. A file that is months behind is usually caught up before the monthly rhythm begins.",
+      },
+      {
+        question: "Who is bookkeeping for?",
+        answer:
+          "It is for business owners who need dependable books for decisions, lenders, and tax season. If you are outgrowing a spreadsheet, or you only see the numbers once a year, bookkeeping is the service that keeps the record current. Most clients come by referral.",
+      },
+      {
+        question: "Can you help if my books are behind?",
+        answer:
+          "Yes. Catch-up work often comes before a monthly engagement, including a QuickBooks file that has not been reconciled. The goal of the catch-up is a trustworthy starting point. After that, ongoing bookkeeping keeps the file from falling behind again.",
+      },
+      {
+        question: "Do you keep books for businesses outside Florence, AL?",
+        answer:
+          "Yes. Bookkeeping serves Florence, Muscle Shoals, Sheffield, Tuscumbia, and the wider Shoals, and it can be done virtually for clients across Alabama. Call 205-494-9224 or send a note through the contact form.",
+      },
+    ],
+    relatedServiceLinks: [
+      { href: "/services/tax-preparation", label: "Tax Preparation" },
+      { href: "/services/tax-planning", label: "Tax Planning" },
+      {
+        href: "/services/accounting-system-setup",
+        label: "Accounting System Setup",
+      },
+    ],
+  },
+  {
+    slug: "ai-implementation",
+    title: "AI Implementation",
+    seoTitle: "AI for Bookkeeping & Reporting | CPA in Florence, AL",
+    seoDescription:
+      "Practical AI help for Florence, AL business owners: faster bookkeeping, reporting, and document work, with CPA review kept on what matters.",
+    subtitle: "Practical tools for finance workflows",
+    summary:
+      "Practical AI tools built into your financial workflows to save time and improve accuracy.",
+    whatItIs:
+      "Hands-on help identifying where AI can safely speed up bookkeeping, reporting, or document workflows, without hype or risky shortcuts.",
+    whoItsFor:
+      "Owners and finance teams ready to automate repetitive work while keeping human oversight on compliance-sensitive tasks.",
+    outcome:
+      "Less busywork, tighter processes, and more time for the decisions that matter.",
+    howItWorks: [
+      "Identify repetitive bookkeeping, reporting, or document steps worth automating.",
+      "Implement practical AI tools with human oversight on compliance-sensitive work.",
+      "Tighten processes so you spend less time on busywork and more on decisions.",
+    ],
+    detailParagraph:
+      "AI implementation focuses on practical tools in financial workflows: speeding bookkeeping, reporting, or document work without hype or risky shortcuts. Owners keep human oversight on compliance-sensitive tasks while cutting repetitive busywork.",
+    extraSections: [
+      {
+        heading: "Where AI can help",
+        intro:
+          "For most business owners, the best place to start with AI is the repetitive financial work that eats up hours each month. Examples:",
+        bullets: [
+          {
+            label: "Bookkeeping",
+            text: "suggesting categories for routine transactions and flagging items that look out of place, so a person reviews the exceptions instead of every line.",
+          },
+          {
+            label: "Documents",
+            text: "pulling key details from receipts, bills, and statements so they don't have to be typed in by hand.",
+          },
+          {
+            label: "Reporting",
+            text: "drafting a plain-English summary of the month's numbers that you or your bookkeeper then review and edit.",
+          },
+          {
+            label: "Process cleanup",
+            text: "documenting your month-end steps so the routine parts can be automated and the judgment calls stay with people.",
+          },
+        ],
+      },
+      {
+        heading: "What stays human",
+        intro:
+          "AI is a tool, not a replacement for judgment. Tax positions, compliance filings, and final financial reports are always reviewed by a person. We also look at where your data goes before a tool is used, so client and financial information is handled responsibly. Faithful stewardship applies to your time and to your information.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is AI safe to use with my financial data?",
+        answer:
+          "It can be, when the tool is chosen carefully and access is limited to what it needs. Part of this service is reviewing where your data goes before anything is set up.",
+      },
+      {
+        question: "Do I need to change accounting software to use AI?",
+        answer:
+          "Not necessarily. Many improvements work with the system you already have. If your current setup is holding you back, that is where accounting system setup comes in.",
+      },
+      {
+        question: "Will AI replace my bookkeeper or CPA?",
+        answer:
+          "No. The goal is to cut repetitive busywork so the people involved can spend more time on review, planning, and decisions.",
+      },
+    ],
+    relatedServiceLinks: [
+      { href: "/services/bookkeeping", label: "Bookkeeping" },
+      {
+        href: "/services/accounting-system-setup",
+        label: "Accounting System Setup",
+      },
+      { href: "/services/virtual-cfo", label: "Virtual CFO" },
+    ],
+    relatedReading: [
+      {
+        href: "/blog/starting-2027-clean-books-accounting-system-florence",
+        label: "Starting 2027 on Clean Books",
+      },
+      {
+        href: "/blog/year-end-bookkeeping-checklist-business-owners-florence",
+        label: "Year-End Bookkeeping Checklist for Business Owners",
+      },
+    ],
   },
   {
     slug: "virtual-cfo",
@@ -81,7 +516,7 @@ export const services = [
     whatItIs:
       "Fractional CFO support: cash-flow planning, financial reporting, KPI tracking, and decision support on a part-time or project basis.",
     whoItsFor:
-      "Growing businesses in Florence and surrounding Alabama markets that need leadership-level finance insight without a full-time CFO salary.",
+      "Growing businesses in Florence, AL and surrounding Alabama markets that need leadership-level finance insight without a full-time CFO salary.",
     outcome:
       "Better visibility into the numbers that drive growth, with guidance you can act on.",
     howItWorks: [
@@ -90,7 +525,7 @@ export const services = [
       "Advise alongside your books so strategy stays grounded in clean numbers.",
     ],
     detailParagraph:
-      "Virtual CFO support gives business owners in Florence, AL leadership-level finance insight — cash-flow planning, reporting, and KPI tracking — without a full-time hire. It pairs naturally with bookkeeping and tax work so owners have both clean books and forward-looking advice.",
+      "Virtual CFO support gives business owners in Florence, AL leadership-level finance insight: cash-flow planning, reporting, and KPI tracking, without a full-time hire. It pairs naturally with bookkeeping and tax work so owners have both clean books and forward-looking advice.",
     extraSections: [
       {
         heading: "Signs it's time for a virtual CFO",
@@ -177,26 +612,6 @@ export const services = [
     ],
   },
   {
-    slug: "tax-preparation",
-    title: "Tax Preparation",
-    subtitle: "Personal and Business",
-    summary:
-      "Accurate, on-time filing you can trust — whether it’s your personal return, your business, or both working together.",
-    whatItIs:
-      "Professional preparation and filing of individual and business tax returns, coordinated so personal and entity returns align.",
-    whoItsFor:
-      "Individuals, families, and business owners who want reliable, compliant returns without the DIY stress.",
-    outcome:
-      "On-time filings you can stand behind, with fewer errors and clearer records for next year.",
-    howItWorks: [
-      "Gather personal and business documents and clarify filing goals.",
-      "Prepare and coordinate returns so individual and entity filings align.",
-      "File on time and leave clearer records for next year’s planning.",
-    ],
-    detailParagraph:
-      "Tax preparation covers individual and business returns with care so personal and entity filings work together. Clients in Florence get on-time, compliant filings without DIY stress — and cleaner records for the year ahead.",
-  },
-  {
     slug: "accounting-system-setup",
     title: "Accounting System Setup",
     seoTitle: "Accounting System Setup in Florence, AL | Benford Consulting",
@@ -208,122 +623,14 @@ export const services = [
     whoItsFor:
       "New businesses, or established ones outgrowing spreadsheets or messy books.",
     outcome:
-      "A system you can trust day to day — so reporting and tax prep start from clean data.",
+      "A system you can trust day to day, so reporting and tax prep start from clean data.",
     howItWorks: [
-      "Learn how your business actually runs — not a one-size-fits-all chart.",
+      "Learn how your business actually runs, not a one-size-fits-all chart.",
       "Select, configure, and design accounts matched to your workflow.",
       "Support go-live so reporting and tax prep start from clean data.",
     ],
     detailParagraph:
-      "Accounting system setup means selecting and configuring tools that match how your business operates — including chart-of-accounts design and go-live support. Ideal for new businesses in Florence or established ones outgrowing spreadsheets or messy books.",
-  },
-  {
-    slug: "bookkeeping",
-    title: "Bookkeeping",
-    subtitle: "Clean, current books",
-    summary:
-      "Accurate, up-to-date records so you always know where your business stands financially.",
-    whatItIs:
-      "Ongoing recording of transactions, reconciliations, and organized financial statements on a monthly or custom cadence.",
-    whoItsFor:
-      "Business owners who need dependable books for decisions, lenders, and tax season — not just year-end catch-up.",
-    outcome:
-      "Current books you can read, share, and build tax and CFO work on top of.",
-    howItWorks: [
-      "Set a monthly or custom cadence for transactions and reconciliations.",
-      "Keep statements organized so you can read and share them anytime.",
-      "Hand off clean books that tax prep and virtual CFO work can build on.",
-    ],
-    detailParagraph:
-      "Bookkeeping keeps transactions recorded, accounts reconciled, and statements organized on a monthly or custom cadence. Florence business owners get dependable books for decisions, lenders, and tax season — not just year-end catch-up.",
-  },
-  {
-    slug: "ai-implementation",
-    title: "AI Implementation",
-    seoTitle: "AI for Bookkeeping & Reporting | CPA in Florence, AL",
-    seoDescription:
-      "Practical AI help for Florence, AL business owners: faster bookkeeping, reporting, and document work, with CPA review kept on what matters.",
-    subtitle: "Practical tools for finance workflows",
-    summary:
-      "Practical AI tools built into your financial workflows to save time and improve accuracy.",
-    whatItIs:
-      "Hands-on help identifying where AI can safely speed up bookkeeping, reporting, or document workflows — without hype or risky shortcuts.",
-    whoItsFor:
-      "Owners and finance teams ready to automate repetitive work while keeping human oversight on compliance-sensitive tasks.",
-    outcome:
-      "Less busywork, tighter processes, and more time for the decisions that matter.",
-    howItWorks: [
-      "Identify repetitive bookkeeping, reporting, or document steps worth automating.",
-      "Implement practical AI tools with human oversight on compliance-sensitive work.",
-      "Tighten processes so you spend less time on busywork and more on decisions.",
-    ],
-    detailParagraph:
-      "AI implementation focuses on practical tools in financial workflows — speeding bookkeeping, reporting, or document work without hype or risky shortcuts. Owners keep human oversight on compliance-sensitive tasks while cutting repetitive busywork.",
-    extraSections: [
-      {
-        heading: "Where AI can help",
-        intro:
-          "For most business owners, the best place to start with AI is the repetitive financial work that eats up hours each month. Examples:",
-        bullets: [
-          {
-            label: "Bookkeeping",
-            text: "suggesting categories for routine transactions and flagging items that look out of place, so a person reviews the exceptions instead of every line.",
-          },
-          {
-            label: "Documents",
-            text: "pulling key details from receipts, bills, and statements so they don't have to be typed in by hand.",
-          },
-          {
-            label: "Reporting",
-            text: "drafting a plain-English summary of the month's numbers that you or your bookkeeper then review and edit.",
-          },
-          {
-            label: "Process cleanup",
-            text: "documenting your month-end steps so the routine parts can be automated and the judgment calls stay with people.",
-          },
-        ],
-      },
-      {
-        heading: "What stays human",
-        intro:
-          "AI is a tool, not a replacement for judgment. Tax positions, compliance filings, and final financial reports are always reviewed by a person. We also look at where your data goes before a tool is used, so client and financial information is handled responsibly. Faithful stewardship applies to your time and to your information.",
-      },
-    ],
-    faqs: [
-      {
-        question: "Is AI safe to use with my financial data?",
-        answer:
-          "It can be, when the tool is chosen carefully and access is limited to what it needs. Part of this service is reviewing where your data goes before anything is set up.",
-      },
-      {
-        question: "Do I need to change accounting software to use AI?",
-        answer:
-          "Not necessarily. Many improvements work with the system you already have. If your current setup is holding you back, that is where accounting system setup comes in.",
-      },
-      {
-        question: "Will AI replace my bookkeeper or CPA?",
-        answer:
-          "No. The goal is to cut repetitive busywork so the people involved can spend more time on review, planning, and decisions.",
-      },
-    ],
-    relatedServiceLinks: [
-      { href: "/services/bookkeeping", label: "Bookkeeping" },
-      {
-        href: "/services/accounting-system-setup",
-        label: "Accounting System Setup",
-      },
-      { href: "/services/virtual-cfo", label: "Virtual CFO" },
-    ],
-    relatedReading: [
-      {
-        href: "/blog/starting-2027-clean-books-accounting-system-florence",
-        label: "Starting 2027 on Clean Books",
-      },
-      {
-        href: "/blog/year-end-bookkeeping-checklist-business-owners-florence",
-        label: "Year-End Bookkeeping Checklist for Business Owners",
-      },
-    ],
+      "Accounting system setup means selecting and configuring tools that match how your business operates, including chart-of-accounts design and go-live support. It fits new businesses in Florence, AL and established ones outgrowing spreadsheets or messy books.",
   },
 ] as const;
 
@@ -337,22 +644,22 @@ export const faqs = [
   {
     question: "What services does Benford Consulting offer?",
     answer:
-      "Benford Consulting provides tax planning (including real estate taxation), tax preparation for individuals and businesses, bookkeeping, accounting system setup, virtual CFO services, and practical AI implementation for financial workflows. The firm serves individuals and business owners in Florence, Alabama.",
+      "In the order most clients need them, Benford Consulting, LLC provides tax preparation, tax planning (including real estate taxation for owners, investors, real estate agents, and Realtors), bookkeeping (including QuickBooks bookkeeping), AI implementation for financial workflows, virtual CFO services, and accounting system setup. The firm serves individuals and business owners in Florence, AL and the wider Shoals, with virtual services across Alabama.",
   },
   {
     question: "Where is Benford Consulting located?",
     answer:
-      "Benford Consulting, LLC serves Florence, Alabama. Consultations can be arranged by email.",
+      "Benford Consulting, LLC serves Florence, Muscle Shoals, Sheffield, Tuscumbia, and the wider Shoals, including Lauderdale County and Colbert County, AL. Virtual services are available across Alabama. Call 205-494-9224 or email kolby@benfordcpa.com.",
   },
   {
     question: "Is Kolby Benford a licensed CPA?",
     answer:
-      "Yes. Kolby Benford is a licensed Certified Public Accountant in Alabama, earning his CPA certification in 2022. He has a background in public accounting and has served as Controller for an insurance agency in Florence.",
+      "Yes. Kolby Benford is a licensed Certified Public Accountant in Alabama and earned his CPA certification in 2022. He is also a Certified Fraud Examiner (CFE) and holds a Master of Accountancy (MAcc). He has a background in public accounting and has served as Controller for an insurance agency in Florence, AL.",
   },
   {
     question: "Do you specialize in real estate taxation?",
     answer:
-      "Yes. Tax planning at Benford Consulting specializes in real estate taxation — helping investors and owners navigate the rules around rental property, ownership structures, and related tax strategy.",
+      "Yes. Tax planning at Benford Consulting specializes in real estate taxation. That includes investors and owners working through rental property and ownership structures, and real estate agents and Realtors who want commission income, business expenses, and any property they own considered together.",
   },
   {
     question: "Who is a good fit for virtual CFO services?",
@@ -362,12 +669,12 @@ export const faqs = [
   {
     question: "How do I request a consultation?",
     answer:
-      "Use the contact form on this website or email kolby@benfordcpa.com. Share a brief note about whether you need tax, bookkeeping, virtual CFO, or another service, and Benford Consulting will follow up to schedule a discussion.",
+      "Call 205-494-9224, use the contact form on this website, or email kolby@benfordcpa.com. Share a brief note about whether you need tax preparation, tax planning, bookkeeping, or another service, and Benford Consulting will follow up to schedule a discussion. Most clients come by referral, and new clients are welcome.",
   },
   {
     question: "What does “faithful stewardship” mean for clients?",
     answer:
-      "It reflects the firm’s conviction that finances, time, and talents are meant to be managed with wisdom, clarity, and integrity. Clients can expect professional CPA guidance grounded in that stewardship mindset — practical advice, not pressure sales.",
+      "It reflects the firm’s conviction that finances, time, and talents are meant to be managed with wisdom, clarity, and integrity. Clients can expect professional guidance from a CPA, CFE, and MAcc, grounded in that stewardship mindset: practical advice, not pressure sales.",
   },
 ] as const;
 

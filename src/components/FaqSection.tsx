@@ -14,7 +14,7 @@ type FaqSectionProps = {
 
 export function FaqSection({
   title = "Frequently asked questions",
-  intro = "Clear answers for individuals and business owners considering a CPA in Florence, Alabama.",
+  intro = "Clear answers for individuals and business owners considering a CPA in Florence, AL.",
   items = defaultFaqs,
   embedded = false,
 }: FaqSectionProps) {

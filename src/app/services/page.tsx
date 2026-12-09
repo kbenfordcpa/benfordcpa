@@ -61,8 +61,8 @@ export default function ServicesPage() {
           </h1>
           <p className="mt-4 max-w-2xl text-cream/85">
             Six focused services to help individuals and business owners in
-            Florence manage
-            their finances with wisdom, clarity, and integrity — from everyday
+            Florence, AL manage
+            their finances with wisdom, clarity, and integrity, from everyday
             tax needs to strategic financial leadership.
           </p>
         </div>
@@ -72,7 +72,7 @@ export default function ServicesPage() {
         <blockquote className="border-l-4 border-gold pl-5 font-serif text-xl italic text-navy/90">
           “{scriptureQuote.text}”
           <footer className="mt-2 text-sm not-italic text-charcoal/70">
-            — {scriptureQuote.citation}
+            {scriptureQuote.citation}
           </footer>
         </blockquote>
       </div>
@@ -106,7 +106,7 @@ export default function ServicesPage() {
             href="/about"
             className="font-semibold text-navy underline-offset-2 hover:underline"
           >
-            Kolby Benford, CPA
+            {siteConfig.founder.byline}
           </Link>
           , read the{" "}
           <Link
@@ -128,7 +128,7 @@ export default function ServicesPage() {
 
       <CtaBanner
         title="Request a consultation"
-        body="Tell us whether you need tax planning or prep, bookkeeping, virtual CFO support, system setup, or AI help for finance workflows — not bookkeeping-only. We’ll start from your goals."
+        body="Tell us whether you need tax planning or prep, bookkeeping, virtual CFO support, system setup, or AI help for finance workflows. We’ll start from your goals."
       />
     </>
   );

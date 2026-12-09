@@ -4,7 +4,7 @@ seoTitle: "Start 2027 on Clean Books: System Setup, Florence, AL"
 description: "A guide for Florence, AL business owners on when to set up or switch an accounting system, what to bring over, and how to start 2027 on clean books."
 seoDescription: "A guide for Florence, AL business owners on when to set up or switch an accounting system, what to bring over, and how to start 2027 on clean books."
 date: "2026-11-16"
-author: "Kolby Benford, CPA"
+author: "Kolby Benford, CPA, CFE, MAcc"
 slug: "starting-2027-clean-books-accounting-system-florence"
 draft: false
 relatedServices:

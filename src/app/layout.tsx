@@ -32,9 +32,9 @@ export const metadata: Metadata = {
     template: "%s | Benford Consulting",
   },
   description:
-    "Alabama CPA helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, Alabama. Faithful stewardship. Sound advice.",
+    "CPA, CFE, and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL. Faithful stewardship. Sound advice.",
   applicationName: siteConfig.name,
-  authors: [{ name: siteConfig.founder.name, url: `${siteConfig.url}/about` }],
+  authors: [{ name: siteConfig.founder.byline, url: `${siteConfig.url}/about` }],
   creator: siteConfig.name,
   publisher: siteConfig.name,
   keywords: [
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     "virtual CFO Alabama",
     "real estate tax CPA",
     "Benford Consulting",
-    "Kolby Benford CPA",
+    "Kolby Benford CPA CFE MAcc",
   ],
   alternates: {
     canonical: "/",
@@ -59,13 +59,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: "CPA in Florence, AL | Benford Consulting",
     description:
-      "Alabama CPA helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, Alabama.",
+      "CPA, CFE, and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL.",
   }),
   twitter: {
     card: "summary_large_image",
     title: "CPA in Florence, AL | Benford Consulting",
     description:
-      "Tax, bookkeeping, and financial guidance for Florence, Alabama.",
+      "Tax, bookkeeping, and financial guidance for Florence, AL.",
   },
   robots: {
     index: true,

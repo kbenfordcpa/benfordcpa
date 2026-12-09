@@ -4,7 +4,7 @@ seoTitle: "Year-End Charitable Giving Tax Moves | Florence, AL"
 description: "Practical year-end giving moves for business owners: new 2026 rules, bunching, appreciated stock, giving through the business, QCDs, receipts, and timing."
 seoDescription: "Charitable giving tax moves for business owners before Dec 31: 2026 rule changes, bunching, appreciated stock, QCDs, and receipts."
 date: "2026-11-02"
-author: "Kolby Benford, CPA"
+author: "Kolby Benford, CPA, CFE, MAcc"
 slug: "year-end-charitable-giving-business-owners-florence"
 draft: false
 relatedServices:

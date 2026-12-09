@@ -51,7 +51,7 @@ export async function generateMetadata({
     `${service.title} | CPA in Florence, AL | Benford Consulting`;
   const description =
     ("seoDescription" in service && service.seoDescription) ||
-    `${service.summary} Serving Florence, Alabama.`;
+    `${service.summary} Serving Florence, AL.`;
 
   return {
     title: { absolute: title },
@@ -223,6 +223,18 @@ export default async function ServiceDetailPage({ params }: PageProps) {
           );
         })}
 
+        <section className="mt-12" aria-labelledby="areas-served">
+          <h2
+            id="areas-served"
+            className="font-serif text-2xl font-semibold text-navy"
+          >
+            Areas served
+          </h2>
+          <p className="mt-4 text-charcoal/85 leading-relaxed">
+            {siteConfig.serviceArea.areasServedLine}
+          </p>
+        </section>
+
         {serviceFaqs.length > 0 ? (
           <FaqSection
             title="Common questions"
@@ -247,7 +259,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
       <CtaBanner
         title={`Interested in ${service.title}?`}
-        body={`Request a consultation with ${siteConfig.shortName}. Serving individuals and business owners in Florence, Alabama.`}
+        body={`Request a consultation with ${siteConfig.name}. Serving individuals and business owners in Florence, AL.`}
       />
     </>
   );

@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: "Privacy Policy | Benford Consulting, LLC" },
   description:
-    "How Benford Consulting, LLC uses information on benfordcpa.com — contact forms, Google Analytics, Microsoft Clarity, cookies, and your choices.",
+    "How Benford Consulting, LLC uses information on benfordcpa.com: contact forms, Google Analytics, Microsoft Clarity, cookies, and your choices.",
   alternates: { canonical: "/privacy" },
   openGraph: openGraphWithDefault({
     title: "Privacy Policy | Benford Consulting, LLC",
@@ -39,7 +39,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="mt-4 max-w-2xl text-cream/85">
-            {siteConfig.name} — last updated October 19, 2026
+            {siteConfig.name}. Last updated October 19, 2026.
           </p>
         </div>
       </section>
@@ -63,7 +63,7 @@ export default function PrivacyPage() {
           </h2>
           <p className="mt-4 leading-relaxed text-charcoal/85">
             If you contact us (for example through our contact form or by
-            email), we collect the details you choose to send — such as your
+            email), we collect the details you choose to send, such as your
             name, email address, and message. We use that information only to
             respond to your inquiry and to provide CPA and related services you
             request. We do not sell your personal information.
@@ -105,8 +105,8 @@ export default function PrivacyPage() {
           </h2>
           <p className="mt-4 leading-relaxed text-charcoal/85">
             We use Microsoft Clarity to improve the website experience. Clarity
-            may record anonymized or masked session activity on our site — such
-            as mouse movements, clicks, and scrolling — so we can see how pages
+            may record anonymized or masked session activity on our site, such
+            as mouse movements, clicks, and scrolling, so we can see how pages
             work in practice. Clarity can also collect technical information
             similar to other analytics tools. Session recordings are used to fix
             usability issues and improve content; they are not used to collect

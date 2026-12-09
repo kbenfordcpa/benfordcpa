@@ -4,7 +4,7 @@ seoTitle: "1099s Due January 31: Contractor Checklist (Florence, AL)"
 description: "What Florence business owners should collect before January 31: who gets a 1099-NEC or 1099-MISC for 2026 payments, the $2,000 federal threshold, and a simple checklist."
 seoDescription: "Who gets a 1099-NEC or 1099-MISC for 2026 payments, the $2,000 threshold, and a simple checklist for Florence business owners before Jan. 31."
 date: "2026-10-19"
-author: "Kolby Benford, CPA"
+author: "Kolby Benford, CPA, CFE, MAcc"
 slug: "1099s-due-january-31-what-to-collect-from-contractors-florence"
 draft: false
 relatedServices:
@@ -23,7 +23,7 @@ Both forms report payments made in the course of a trade or business. A personal
 
 **Form 1099-NEC** reports nonemployee compensation. For payments made in 2026, file it when you paid at least $2,000 for services by someone who is not your employee, including parts and materials that were part of the service. Attorney fees of at least $2,000 go on this form too, including fees paid to a law firm that is a corporation.
 
-**Form 1099-MISC** covers other business payments. For 2026, the $2,000 amount also applies to rent, prizes and awards, other income, and medical and health care payments. Royalties stay at $10. Gross proceeds paid to an attorney — a settlement or similar amount paid to the firm, rather than the lawyer’s fee — stay at $600, in box 10. The fee itself stays on Form 1099-NEC.
+**Form 1099-MISC** covers other business payments. For 2026, the $2,000 amount also applies to rent, prizes and awards, other income, and medical and health care payments. Royalties stay at $10. Gross proceeds paid to an attorney, meaning a settlement or similar amount paid to the firm rather than the lawyer’s fee, stay at $600, in box 10. The fee itself stays on Form 1099-NEC.
 
 Before 2026, those $2,000 categories followed a $600 rule. The One, Big, Beautiful Bill Act raised the threshold, and the IRS instructions for the 2026 forms set it at $2,000 for tax years beginning after 2025. Payments after 2026 use the inflation-adjusted amount in IRS Publication 1099. If you withheld federal income tax under backup withholding, file even when the payment is under that amount.
 

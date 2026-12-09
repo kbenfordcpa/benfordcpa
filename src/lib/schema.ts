@@ -1,80 +1,162 @@
 import { faqs, siteConfig } from "./site";
 
-const { name, shortName, url, email, serviceArea, founder, description, tagline } =
-  siteConfig;
+const {
+  name,
+  url,
+  email,
+  telephone,
+  serviceArea,
+  founder,
+  description,
+  tagline,
+} = siteConfig;
 
-const organizationId = `${url}/#organization`;
-const founderId = `${url}/about#kolby-benford`;
+export const organizationId = `${url}/#organization`;
+export const founderId = `${url}/about#kolby-benford`;
 
-function areaServedPlaces() {
-  return serviceArea.cities.map((city) => ({
-    "@type": "City" as const,
-    name: city,
-    ...(city === "Florence"
-      ? {
-          address: {
-            "@type": "PostalAddress" as const,
-            addressLocality: "Florence",
-            addressRegion: serviceArea.region,
-            addressCountry: serviceArea.country,
-          },
-        }
-      : {}),
-    containedInPlace: {
-      "@type": "State" as const,
-      name: "Alabama",
+const alabamaAreaId = `${url}/#area-alabama`;
+const lauderdaleCountyId = `${url}/#area-lauderdale-county`;
+const colbertCountyId = `${url}/#area-colbert-county`;
+
+/**
+ * Service-area places only. No street address and no postal code.
+ * Tuscumbia is a city served, not the firm's locality.
+ */
+export function areaServedPlaces() {
+  const alabama = {
+    "@type": "State" as const,
+    "@id": alabamaAreaId,
+    name: serviceArea.stateName,
+    address: {
+      "@type": "PostalAddress" as const,
+      addressRegion: serviceArea.region,
       addressCountry: serviceArea.country,
     },
+  };
+
+  const lauderdale = {
+    "@type": "AdministrativeArea" as const,
+    "@id": lauderdaleCountyId,
+    name: "Lauderdale County",
+    address: {
+      "@type": "PostalAddress" as const,
+      addressRegion: serviceArea.region,
+      addressCountry: serviceArea.country,
+    },
+    containedInPlace: { "@id": alabamaAreaId },
+  };
+
+  const colbert = {
+    "@type": "AdministrativeArea" as const,
+    "@id": colbertCountyId,
+    name: "Colbert County",
+    address: {
+      "@type": "PostalAddress" as const,
+      addressRegion: serviceArea.region,
+      addressCountry: serviceArea.country,
+    },
+    containedInPlace: { "@id": alabamaAreaId },
+  };
+
+  const countyIdByCity: Record<
+    (typeof serviceArea.cities)[number],
+    string
+  > = {
+    Florence: lauderdaleCountyId,
+    "Muscle Shoals": colbertCountyId,
+    Sheffield: colbertCountyId,
+    Tuscumbia: colbertCountyId,
+  };
+
+  const cities = serviceArea.cities.map((city) => ({
+    "@type": "City" as const,
+    name: city,
+    address: {
+      "@type": "PostalAddress" as const,
+      addressLocality: city,
+      addressRegion: serviceArea.region,
+      addressCountry: serviceArea.country,
+    },
+    containedInPlace: { "@id": countyIdByCity[city] },
   }));
+
+  const shoals = {
+    "@type": "Place" as const,
+    name: serviceArea.regionName,
+    address: {
+      "@type": "PostalAddress" as const,
+      addressRegion: serviceArea.region,
+      addressCountry: serviceArea.country,
+    },
+    containedInPlace: { "@id": alabamaAreaId },
+  };
+
+  return [...cities, shoals, lauderdale, colbert, alabama];
+}
+
+function businessReference() {
+  return {
+    "@type": "AccountingService" as const,
+    "@id": organizationId,
+    name,
+    url,
+  };
+}
+
+function personReference() {
+  return {
+    "@type": "Person" as const,
+    "@id": founderId,
+    name: founder.name,
+    honorificSuffix: founder.honorificSuffix,
+    url: `${url}/about`,
+  };
 }
 
 export function websiteJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${url}/#website`,
     name,
     url,
     description: `${tagline} ${description}`,
-    publisher: {
-      "@type": "Organization",
-      name,
-      url,
-      email,
-    },
+    publisher: businessReference(),
   };
 }
 
 export function professionalServiceJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": ["AccountingService", "ProfessionalService", "LocalBusiness"],
+    "@type": "AccountingService",
     "@id": organizationId,
-    name: shortName,
+    name,
+    legalName: name,
+    alternateName: siteConfig.shortName,
     url,
     email,
-    description: `${tagline} ${description}`,
-    areaServed: areaServedPlaces(),
+    telephone,
+    description: `${tagline} ${description} ${serviceArea.areasServedLine}`,
+    slogan: tagline,
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Tuscumbia",
-      addressRegion: "AL",
-      addressCountry: "US",
-      // streetAddress / postalCode / telephone omitted until verified NAP exists
+      addressLocality: "Florence",
+      addressRegion: serviceArea.region,
+      addressCountry: serviceArea.country,
     },
-    founder: {
-      "@type": "Person",
-      "@id": founderId,
-    },
+    areaServed: areaServedPlaces(),
+    founder: personReference(),
+    employee: personReference(),
     knowsAbout: [
+      "Tax preparation",
       "Tax planning",
       "Real estate taxation",
-      "Tax preparation",
       "Bookkeeping",
+      "QuickBooks bookkeeping",
+      "AI implementation for finance",
       "Virtual CFO",
       "Accounting system setup",
-      "AI implementation for finance",
     ],
-    priceRange: "$$",
   };
 }
 
@@ -84,20 +166,41 @@ export function personJsonLd() {
     "@type": "Person",
     "@id": founderId,
     name: founder.name,
-    jobTitle: "Certified Public Accountant",
-    honorificSuffix: "CPA",
+    jobTitle: founder.jobTitle,
+    honorificSuffix: founder.honorificSuffix,
     description:
-      "Licensed Alabama CPA (2022). Public accounting background with a focus on real estate taxation; Controller experience in Florence. Founder of Benford Consulting, LLC.",
-    worksFor: {
-      "@type": "Organization",
-      "@id": organizationId,
-    },
+      "Kolby Benford, CPA, CFE, MAcc. Licensed Alabama CPA (2022), Certified Fraud Examiner, and Master of Accountancy. Public accounting background with a focus on real estate taxation; Controller experience in Florence, AL. Founder of Benford Consulting, LLC.",
+    hasCredential: [
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Certified Public Accountant",
+        alternateName: "CPA",
+        credentialCategory: "certification",
+        description: "Licensed Certified Public Accountant in Alabama (2022).",
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Certified Fraud Examiner",
+        alternateName: "CFE",
+        credentialCategory: "certification",
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Master of Accountancy",
+        alternateName: "MAcc",
+        credentialCategory: "degree",
+        educationalLevel: "Master's degree",
+      },
+    ],
+    worksFor: businessReference(),
     alumniOf: {
       "@type": "EducationalOrganization",
       name: "United States Air Force Academy",
     },
     knowsAbout: [
       "Certified Public Accountant",
+      "Certified Fraud Examiner",
+      "Tax preparation",
       "Real estate taxation",
       "Tax planning",
       "Bookkeeping",
@@ -108,8 +211,8 @@ export function personJsonLd() {
     address: {
       "@type": "PostalAddress",
       addressLocality: "Florence",
-      addressRegion: "AL",
-      addressCountry: "US",
+      addressRegion: serviceArea.region,
+      addressCountry: serviceArea.country,
     },
   };
 }
@@ -131,9 +234,7 @@ export function faqPageJsonLd(
   };
 }
 
-export function breadcrumbJsonLd(
-  items: { name: string; path: string }[],
-) {
+export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -152,21 +253,17 @@ export function serviceJsonLd(service: {
   summary: string;
   detailParagraph?: string;
 }) {
+  const serviceUrl = `${url}/services/${service.slug}`;
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `${serviceUrl}#service`,
     name: service.title,
-    description: service.summary || service.detailParagraph,
+    description: service.detailParagraph || service.summary,
     serviceType: service.title,
-    url: `${url}/services/${service.slug}`,
-    provider: {
-      "@type": "Organization",
-      name,
-      url,
-      email,
-    },
+    url: serviceUrl,
+    provider: [businessReference(), personReference()],
     areaServed: areaServedPlaces(),
-    // telephone / streetAddress omitted until verified NAP exists
   };
 }
 
@@ -177,28 +274,21 @@ export function articleJsonLd(post: {
   author: string;
   slug: string;
 }) {
+  const articleUrl = `${url}/blog/${post.slug}`;
   return {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${articleUrl}#article`,
     headline: post.title,
     description: post.description,
     datePublished: post.date,
     dateModified: post.date,
-    author: {
-      "@type": "Person",
-      name: post.author,
-      url: `${url}/about`,
-    },
-    publisher: {
-      "@type": "Organization",
-      name,
-      url,
-    },
+    author: personReference(),
+    publisher: businessReference(),
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `${url}/blog/${post.slug}`,
+      "@id": articleUrl,
     },
-    url: `${url}/blog/${post.slug}`,
+    url: articleUrl,
   };
 }
-
