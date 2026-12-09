@@ -248,7 +248,7 @@ export const services = [
           },
         ],
         closing:
-          "This is the same real estate tax focus the firm already brings to investors and owners. The agent’s practice is simply another set of facts: uneven income, business expenses, and sometimes property on the side.",
+          "This is the same real estate tax focus the firm already brings to investors and owners. The agent’s practice is simply another set of facts: uneven income, business expenses, and sometimes property on the side. A longer practical guide for agents and Realtors in Alabama is linked on this page.",
       },
     ],
     faqs: [
@@ -287,6 +287,12 @@ export const services = [
       { href: "/services/tax-preparation", label: "Tax Preparation" },
       { href: "/services/bookkeeping", label: "Bookkeeping" },
       { href: "/services/virtual-cfo", label: "Virtual CFO" },
+    ],
+    guideLinks: [
+      {
+        href: "/guides/tax-planning-for-real-estate-agents-alabama",
+        label: "Tax Planning for Real Estate Agents and Realtors in Alabama",
+      },
     ],
   },
   {

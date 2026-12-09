@@ -68,7 +68,14 @@ export default function AboutPage() {
             become central not just to his career, but to how he tries to live
             day to day. He believes we all have a purpose, and Benford Consulting
             exists to help others steward what they’ve been given so they can
-            pursue theirs.
+            pursue theirs.{" "}
+            <Link
+              href="/guides/faithful-stewardship"
+              className="font-medium text-navy underline-offset-2 hover:underline"
+            >
+              Read how the firm approaches faithful stewardship
+            </Link>
+            .
           </p>
         </section>
 

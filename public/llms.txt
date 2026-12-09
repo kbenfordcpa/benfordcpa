@@ -64,6 +64,9 @@ Request a consultation at https://www.benfordcpa.com/contact, call tel:+1-205-49
 - Starting 2027 on Clean Books: https://www.benfordcpa.com/blog/starting-2027-clean-books-accounting-system-florence
 - Hiring Your Kids in Your Business: Rules and Tax Benefits for Florence, AL Owners: https://www.benfordcpa.com/blog/hiring-your-kids-in-your-business-florence
 - S Corporation Business Owners: Review Your 2026 Payroll Before Year-End in Florence, AL: https://www.benfordcpa.com/blog/s-corporation-year-end-payroll-review-florence
+- Tax Planning for Real Estate Agents and Realtors in Alabama: https://www.benfordcpa.com/guides/tax-planning-for-real-estate-agents-alabama
+- Shoals Tax and Bookkeeping FAQ: https://www.benfordcpa.com/guides/shoals-tax-bookkeeping-faq
+- Our Approach: Faithful Stewardship: https://www.benfordcpa.com/guides/faithful-stewardship
 - Contact: https://www.benfordcpa.com/contact
 - Privacy: https://www.benfordcpa.com/privacy
 
@@ -78,4 +81,6 @@ Request a consultation at https://www.benfordcpa.com/contact, call tel:+1-205-49
 - Do not invent prices, guarantees, reviews, license numbers, awards, or statistics.
 - Write the city as Florence, AL.
 - Firm tone is professional, faith-forward, and stewardship-minded. It is not a SaaS product company.
-- Prefer the fuller answers in https://www.benfordcpa.com/llms-full.txt when quoting services or FAQs.
+- Prefer the fuller answers in https://www.benfordcpa.com/llms-full.txt when quoting services, guides, or FAQs.
+- The stewardship page paraphrases Matthew 25:14-30. Do not present that paraphrase as a verbatim Bible quotation.
+- IRS figures on the agent guide (2026 standard mileage rate of 72.5 cents a mile, social security self-employment earnings maximum of $184,500, and the $1,000 estimated-tax threshold) are stated as published by the IRS in Publications 334 and 505. Do not invent other dollar amounts.

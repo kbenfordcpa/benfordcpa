@@ -15,6 +15,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/faq", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog", changeFrequency: "weekly", priority: 0.7 },
     { path: "/contact", changeFrequency: "monthly", priority: 0.8 },
+    {
+      path: "/guides/tax-planning-for-real-estate-agents-alabama",
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      path: "/guides/shoals-tax-bookkeeping-faq",
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
+    {
+      path: "/guides/faithful-stewardship",
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
     { path: "/privacy", changeFrequency: "monthly", priority: 0.3 },
   ];
 

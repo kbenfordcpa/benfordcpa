@@ -115,6 +115,14 @@ export default function ContactPage() {
               >
                 About {siteConfig.founder.byline}
               </Link>
+              . People in Florence, Muscle Shoals, Sheffield, and Tuscumbia
+              can also start with the{" "}
+              <Link
+                href="/guides/shoals-tax-bookkeeping-faq"
+                className="font-medium text-navy underline-offset-2 hover:underline"
+              >
+                Shoals tax and bookkeeping FAQ
+              </Link>
               .
             </p>
           </div>
