@@ -267,6 +267,32 @@ export function serviceJsonLd(service: {
   };
 }
 
+export function webPageJsonLd(page: {
+  path: string;
+  title: string;
+  description: string;
+}) {
+  const pageUrl = `${url}${page.path}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": pageUrl,
+    name: page.title,
+    headline: page.title,
+    description: page.description,
+    url: pageUrl,
+    author: personReference(),
+    publisher: businessReference(),
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${url}/#website`,
+      name,
+      url,
+    },
+    about: businessReference(),
+  };
+}
+
 export function articleJsonLd(post: {
   title: string;
   description: string;

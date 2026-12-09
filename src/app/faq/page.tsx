@@ -61,13 +61,20 @@ export default function FaqPage() {
             className="font-semibold text-navy underline-offset-2 hover:underline"
           >
             Request a consultation
-          </Link>{" "}
-          or browse{" "}
+          </Link>
+          , browse{" "}
           <Link
             href="/services"
             className="font-semibold text-navy underline-offset-2 hover:underline"
           >
             services
+          </Link>
+          , or read the{" "}
+          <Link
+            href="/guides/shoals-tax-bookkeeping-faq"
+            className="font-semibold text-navy underline-offset-2 hover:underline"
+          >
+            Shoals tax and bookkeeping FAQ
           </Link>
           .
         </p>

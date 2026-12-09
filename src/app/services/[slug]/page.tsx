@@ -80,6 +80,10 @@ export default async function ServiceDetailPage({ params }: PageProps) {
     "faqs" in service
       ? (service.faqs as readonly { question: string; answer: string }[])
       : [];
+  const guideLinks =
+    "guideLinks" in service
+      ? (service.guideLinks as readonly { href: string; label: string }[])
+      : [];
   const relatedServiceLinks =
     "relatedServiceLinks" in service
       ? (service.relatedServiceLinks as readonly {
@@ -244,6 +248,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
           />
         ) : null}
 
+        <RelatedLinks heading="Guides" links={guideLinks} />
         <RelatedLinks heading="Related services" links={relatedServiceLinks} />
         <RelatedLinks heading="Related reading" links={relatedReading} />
 
