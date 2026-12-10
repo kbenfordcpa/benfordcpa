@@ -432,7 +432,7 @@ export default function RealEstateAgentTaxGuidePage() {
 
       <CtaBanner
         title="Planning a year of commissions?"
-        body="Book a free call with Benford Consulting, LLC. Serving real estate agents and Realtors in Florence, AL, and virtually across Alabama."
+        body="Book a free call with Benford Consulting, LLC. Serving real estate agents and Realtors in Florence, AL, the Shoals, and virtually across Alabama."
       />
     </>
   );

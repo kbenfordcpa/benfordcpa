@@ -163,7 +163,7 @@ export default function ShoalsFaqGuidePage() {
 
       <CtaBanner
         title="Ready to talk?"
-        body="Call 205-494-9224 or book a free call. Serving individuals and business owners in Florence, AL, and virtually across Alabama."
+        body="Call 205-494-9224 or book a free call. Serving individuals and business owners in Florence, AL and the wider Shoals, and virtually across Alabama."
       />
     </>
   );

@@ -198,7 +198,7 @@ export default function FaithfulStewardshipPage() {
 
       <CtaBanner
         title="Faithful Stewardship. Sound Financial Guidance."
-        body="When you are ready, book a free call with Benford Consulting, LLC. Serving individuals and business owners in Florence, AL, and virtually across Alabama."
+        body="When you are ready, book a free call with Benford Consulting, LLC. Serving individuals and business owners in Florence, AL and the wider Shoals, and virtually across Alabama."
       />
     </>
   );
