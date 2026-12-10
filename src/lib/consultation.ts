@@ -1,9 +1,9 @@
 export const consultationInterests = [
-  "Tax Planning",
   "Tax Preparation",
+  "Tax Planning",
   "Bookkeeping",
-  "Virtual CFO",
   "Accounting System Setup",
+  "Virtual CFO",
   "AI Implementation",
   "General inquiry",
 ] as const;

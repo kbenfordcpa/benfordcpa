@@ -55,7 +55,21 @@ export default function FaqPage() {
 
       <section className="mx-auto max-w-3xl px-4 pb-8 sm:px-6 lg:px-8">
         <p className="rounded-lg border border-navy/10 bg-cream-dark/40 p-5 text-charcoal/85">
-          Still have a question?{" "}
+          Most clients start with{" "}
+          <Link
+            href="/services/tax-preparation"
+            className="font-semibold text-navy underline-offset-2 hover:underline"
+          >
+            tax preparation
+          </Link>{" "}
+          for personal and business returns, and many add year-round{" "}
+          <Link
+            href="/services/tax-planning"
+            className="font-semibold text-navy underline-offset-2 hover:underline"
+          >
+            tax planning
+          </Link>
+          . Still have a question?{" "}
           <Link
             href="/contact"
             className="font-semibold text-navy underline-offset-2 hover:underline"

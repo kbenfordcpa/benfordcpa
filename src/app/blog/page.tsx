@@ -124,7 +124,7 @@ export default function BlogIndexPage() {
 
       <CtaBanner
         title="Questions about your books or taxes?"
-        body="Whether you need tax planning, preparation, bookkeeping, or a clearer system, request a consultation with Benford Consulting."
+        body="Whether you need tax preparation, tax planning, bookkeeping, or a clearer system, request a consultation with Benford Consulting."
       />
     </>
   );

@@ -423,92 +423,25 @@ export const services = [
     ],
   },
   {
-    slug: "ai-implementation",
-    title: "AI Implementation",
-    seoTitle: "AI for Bookkeeping & Reporting | CPA in Florence, AL",
-    seoDescription:
-      "Practical AI help for Florence, AL business owners: faster bookkeeping, reporting, and document work, with CPA review kept on what matters.",
-    subtitle: "Practical tools for finance workflows",
+    slug: "accounting-system-setup",
+    title: "Accounting System Setup",
+    seoTitle: "Accounting System Setup in Florence, AL | Benford Consulting",
+    subtitle: "Tools that fit how you operate",
     summary:
-      "Practical AI tools built into your financial workflows to save time and improve accuracy.",
+      "Clean implementation of the right accounting tools and processes, built to fit how your business actually runs.",
     whatItIs:
-      "Hands-on help identifying where AI can safely speed up bookkeeping, reporting, or document workflows, without hype or risky shortcuts.",
+      "Selection, configuration, and go-live support for accounting software and chart-of-accounts design matched to your workflow.",
     whoItsFor:
-      "Owners and finance teams ready to automate repetitive work while keeping human oversight on compliance-sensitive tasks.",
+      "New businesses, or established ones outgrowing spreadsheets or messy books.",
     outcome:
-      "Less busywork, tighter processes, and more time for the decisions that matter.",
+      "A system you can trust day to day, so reporting and tax prep start from clean data.",
     howItWorks: [
-      "Identify repetitive bookkeeping, reporting, or document steps worth automating.",
-      "Implement practical AI tools with human oversight on compliance-sensitive work.",
-      "Tighten processes so you spend less time on busywork and more on decisions.",
+      "Learn how your business actually runs, not a one-size-fits-all chart.",
+      "Select, configure, and design accounts matched to your workflow.",
+      "Support go-live so reporting and tax prep start from clean data.",
     ],
     detailParagraph:
-      "AI implementation focuses on practical tools in financial workflows: speeding bookkeeping, reporting, or document work without hype or risky shortcuts. Owners keep human oversight on compliance-sensitive tasks while cutting repetitive busywork.",
-    extraSections: [
-      {
-        heading: "Where AI can help",
-        intro:
-          "For most business owners, the best place to start with AI is the repetitive financial work that eats up hours each month. Examples:",
-        bullets: [
-          {
-            label: "Bookkeeping",
-            text: "suggesting categories for routine transactions and flagging items that look out of place, so a person reviews the exceptions instead of every line.",
-          },
-          {
-            label: "Documents",
-            text: "pulling key details from receipts, bills, and statements so they don't have to be typed in by hand.",
-          },
-          {
-            label: "Reporting",
-            text: "drafting a plain-English summary of the month's numbers that you or your bookkeeper then review and edit.",
-          },
-          {
-            label: "Process cleanup",
-            text: "documenting your month-end steps so the routine parts can be automated and the judgment calls stay with people.",
-          },
-        ],
-      },
-      {
-        heading: "What stays human",
-        intro:
-          "AI is a tool, not a replacement for judgment. Tax positions, compliance filings, and final financial reports are always reviewed by a person. We also look at where your data goes before a tool is used, so client and financial information is handled responsibly. Faithful stewardship applies to your time and to your information.",
-      },
-    ],
-    faqs: [
-      {
-        question: "Is AI safe to use with my financial data?",
-        answer:
-          "It can be, when the tool is chosen carefully and access is limited to what it needs. Part of this service is reviewing where your data goes before anything is set up.",
-      },
-      {
-        question: "Do I need to change accounting software to use AI?",
-        answer:
-          "Not necessarily. Many improvements work with the system you already have. If your current setup is holding you back, that is where accounting system setup comes in.",
-      },
-      {
-        question: "Will AI replace my bookkeeper or CPA?",
-        answer:
-          "No. The goal is to cut repetitive busywork so the people involved can spend more time on review, planning, and decisions.",
-      },
-    ],
-    relatedServiceLinks: [
-      { href: "/services/bookkeeping", label: "Bookkeeping" },
-      {
-        href: "/services/accounting-system-setup",
-        label: "Accounting System Setup",
-      },
-      { href: "/services/virtual-cfo", label: "Virtual CFO" },
-    ],
-    relatedReading: [
-      {
-        href: "/blog/starting-2027-clean-books-accounting-system-florence",
-        label: "Starting 2027 on Clean Books",
-      },
-      {
-        href: "/blog/year-end-bookkeeping-checklist-business-owners-florence",
-        label: "Year-End Bookkeeping Checklist for Business Owners",
-      },
-    ],
+      "Accounting system setup means selecting and configuring tools that match how your business operates, including chart-of-accounts design and go-live support. It fits new businesses in Florence, AL and established ones outgrowing spreadsheets or messy books.",
   },
   {
     slug: "virtual-cfo",
@@ -618,25 +551,92 @@ export const services = [
     ],
   },
   {
-    slug: "accounting-system-setup",
-    title: "Accounting System Setup",
-    seoTitle: "Accounting System Setup in Florence, AL | Benford Consulting",
-    subtitle: "Tools that fit how you operate",
+    slug: "ai-implementation",
+    title: "AI Implementation",
+    seoTitle: "AI for Bookkeeping & Reporting | CPA in Florence, AL",
+    seoDescription:
+      "Practical AI help for Florence, AL business owners: faster bookkeeping, reporting, and document work, with CPA review kept on what matters.",
+    subtitle: "Practical tools for finance workflows",
     summary:
-      "Clean implementation of the right accounting tools and processes, built to fit how your business actually runs.",
+      "Practical AI tools built into your financial workflows to save time and improve accuracy.",
     whatItIs:
-      "Selection, configuration, and go-live support for accounting software and chart-of-accounts design matched to your workflow.",
+      "Hands-on help identifying where AI can safely speed up bookkeeping, reporting, or document workflows, without hype or risky shortcuts.",
     whoItsFor:
-      "New businesses, or established ones outgrowing spreadsheets or messy books.",
+      "Owners and finance teams ready to automate repetitive work while keeping human oversight on compliance-sensitive tasks.",
     outcome:
-      "A system you can trust day to day, so reporting and tax prep start from clean data.",
+      "Less busywork, tighter processes, and more time for the decisions that matter.",
     howItWorks: [
-      "Learn how your business actually runs, not a one-size-fits-all chart.",
-      "Select, configure, and design accounts matched to your workflow.",
-      "Support go-live so reporting and tax prep start from clean data.",
+      "Identify repetitive bookkeeping, reporting, or document steps worth automating.",
+      "Implement practical AI tools with human oversight on compliance-sensitive work.",
+      "Tighten processes so you spend less time on busywork and more on decisions.",
     ],
     detailParagraph:
-      "Accounting system setup means selecting and configuring tools that match how your business operates, including chart-of-accounts design and go-live support. It fits new businesses in Florence, AL and established ones outgrowing spreadsheets or messy books.",
+      "AI implementation focuses on practical tools in financial workflows: speeding bookkeeping, reporting, or document work without hype or risky shortcuts. Owners keep human oversight on compliance-sensitive tasks while cutting repetitive busywork.",
+    extraSections: [
+      {
+        heading: "Where AI can help",
+        intro:
+          "For most business owners, the best place to start with AI is the repetitive financial work that eats up hours each month. Examples:",
+        bullets: [
+          {
+            label: "Bookkeeping",
+            text: "suggesting categories for routine transactions and flagging items that look out of place, so a person reviews the exceptions instead of every line.",
+          },
+          {
+            label: "Documents",
+            text: "pulling key details from receipts, bills, and statements so they don't have to be typed in by hand.",
+          },
+          {
+            label: "Reporting",
+            text: "drafting a plain-English summary of the month's numbers that you or your bookkeeper then review and edit.",
+          },
+          {
+            label: "Process cleanup",
+            text: "documenting your month-end steps so the routine parts can be automated and the judgment calls stay with people.",
+          },
+        ],
+      },
+      {
+        heading: "What stays human",
+        intro:
+          "AI is a tool, not a replacement for judgment. Tax positions, compliance filings, and final financial reports are always reviewed by a person. We also look at where your data goes before a tool is used, so client and financial information is handled responsibly. Faithful stewardship applies to your time and to your information.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is AI safe to use with my financial data?",
+        answer:
+          "It can be, when the tool is chosen carefully and access is limited to what it needs. Part of this service is reviewing where your data goes before anything is set up.",
+      },
+      {
+        question: "Do I need to change accounting software to use AI?",
+        answer:
+          "Not necessarily. Many improvements work with the system you already have. If your current setup is holding you back, that is where accounting system setup comes in.",
+      },
+      {
+        question: "Will AI replace my bookkeeper or CPA?",
+        answer:
+          "No. The goal is to cut repetitive busywork so the people involved can spend more time on review, planning, and decisions.",
+      },
+    ],
+    relatedServiceLinks: [
+      { href: "/services/bookkeeping", label: "Bookkeeping" },
+      {
+        href: "/services/accounting-system-setup",
+        label: "Accounting System Setup",
+      },
+      { href: "/services/virtual-cfo", label: "Virtual CFO" },
+    ],
+    relatedReading: [
+      {
+        href: "/blog/starting-2027-clean-books-accounting-system-florence",
+        label: "Starting 2027 on Clean Books",
+      },
+      {
+        href: "/blog/year-end-bookkeeping-checklist-business-owners-florence",
+        label: "Year-End Bookkeeping Checklist for Business Owners",
+      },
+    ],
   },
 ] as const;
 
@@ -650,7 +650,7 @@ export const faqs = [
   {
     question: "What services does Benford Consulting offer?",
     answer:
-      "In the order most clients need them, Benford Consulting, LLC provides tax preparation, tax planning (including real estate taxation for owners, investors, real estate agents, and Realtors), bookkeeping (including QuickBooks bookkeeping), AI implementation for financial workflows, virtual CFO services, and accounting system setup. The firm serves individuals and business owners in Florence, AL and the wider Shoals, with virtual services across Alabama.",
+      "In the order most clients need them, Benford Consulting, LLC provides tax preparation, tax planning (including real estate taxation for owners, investors, real estate agents, and Realtors), bookkeeping (including QuickBooks bookkeeping), accounting system setup, virtual CFO services, and AI implementation for financial workflows. The firm serves individuals and business owners in Florence, AL and the wider Shoals, with virtual services across Alabama.",
   },
   {
     question: "Where is Benford Consulting located?",

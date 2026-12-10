@@ -118,7 +118,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             Work with {siteConfig.shortName}
           </h2>
           <p className="mt-2 text-charcoal/80 leading-relaxed">
-            Looking for tax planning, preparation, bookkeeping, or virtual CFO
+            Looking for tax preparation, tax planning, bookkeeping, or virtual CFO
             support in Florence, AL?{" "}
             <Link
               href="/contact"

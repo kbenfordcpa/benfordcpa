@@ -196,7 +196,7 @@ export default function AboutPage() {
 
       <CtaBanner
         title="Let’s talk about your next step"
-        body="Share what you need, whether tax planning, preparation, bookkeeping, virtual CFO, or systems help, and we’ll start from there."
+        body="Share what you need, whether tax preparation, tax planning, bookkeeping, systems help, or virtual CFO, and we’ll start from there."
       />
     </>
   );

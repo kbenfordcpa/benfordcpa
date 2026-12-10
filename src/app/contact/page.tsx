@@ -102,7 +102,7 @@ export default function ContactPage() {
                 href="/services"
                 className="font-medium text-navy underline-offset-2 hover:underline"
               >
-                tax, bookkeeping, virtual CFO, systems, or AI support
+                tax preparation, tax planning, bookkeeping, systems, virtual CFO, or AI support
               </Link>
               . We’ll use that context to shape the conversation, with the
               full range of services in view.
