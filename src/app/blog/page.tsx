@@ -80,7 +80,7 @@ export default function BlogIndexPage() {
                 href="/contact"
                 className="font-semibold text-navy underline-offset-2 hover:underline"
               >
-                request a consultation
+                book a free call
               </Link>
               .
             </p>
@@ -124,7 +124,7 @@ export default function BlogIndexPage() {
 
       <CtaBanner
         title="Questions about your books or taxes?"
-        body="Whether you need tax preparation, tax planning, bookkeeping, or a clearer system, request a consultation with Benford Consulting."
+        body="Whether you need tax preparation, tax planning, bookkeeping, or a clearer system, book a free call with Benford Consulting."
       />
     </>
   );

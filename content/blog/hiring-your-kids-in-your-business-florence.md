@@ -98,4 +98,4 @@ Faithful Stewardship. Sound Financial Guidance.
 
 ## Next step
 
-Benford Consulting in Florence, AL, helps business owners decide whether hiring their children fits their entity, their payroll, and their family's goals, and sets it up so it holds up. Learn about our [tax planning](/services/tax-planning) and [tax preparation](/services/tax-preparation) services, or [request a consultation](/contact) before your first paycheck to your child. If you know another business owner whose kids already help out, feel free to pass this along.
+Benford Consulting in Florence, AL, helps business owners decide whether hiring their children fits their entity, their payroll, and their family's goals, and sets it up so it holds up. Learn about our [tax planning](/services/tax-planning) and [tax preparation](/services/tax-preparation) services, or [book a free call](/contact) before your first paycheck to your child. If you know another business owner whose kids already help out, feel free to pass this along.

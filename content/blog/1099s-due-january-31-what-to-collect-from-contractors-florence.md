@@ -83,6 +83,6 @@ Benford Consulting helps individuals and business owners with tax preparation, b
 
 ## Next step
 
-If you want help sorting contractor payments before January, [request a consultation](/contact). You can also email [kolby@benfordcpa.com](mailto:kolby@benfordcpa.com) with a short note about the forms you expect to file.
+If you want help sorting contractor payments before January, [book a free call](/contact). You can also email [kolby@benfordcpa.com](mailto:kolby@benfordcpa.com) with a short note about the forms you expect to file.
 
 There is no obligation in a first conversation. The goal is a clean set of forms, and a year closed with care.

@@ -102,6 +102,6 @@ Benford Consulting serves business owners in Florence, AL, with tax planning, [t
 
 ## Next step
 
-If you want to choose a retirement plan before December 31, or check what can still wait until you file, [request a consultation](/contact). You can also email [kolby@benfordcpa.com](mailto:kolby@benfordcpa.com) with a short note about your business and the plan you are weighing.
+If you want to choose a retirement plan before December 31, or check what can still wait until you file, [book a free call](/contact). You can also email [kolby@benfordcpa.com](mailto:kolby@benfordcpa.com) with a short note about your business and the plan you are weighing.
 
 There is no obligation in a first conversation. The goal is the next faithful step before the year closes.

@@ -12,12 +12,12 @@ export const metadata: Metadata = {
     absolute: "FAQ | Benford Consulting CPA, Florence, AL",
   },
   description:
-    "Answers about tax preparation, tax planning, bookkeeping, credentials, and consultations with Benford Consulting, LLC in Florence, AL.",
+    "Answers about tax preparation, tax planning, bookkeeping, credentials, and booking a free call with Benford Consulting, LLC in Florence, AL.",
   alternates: { canonical: "/faq" },
   openGraph: openGraphWithDefault({
     title: "FAQ | Benford Consulting CPA, Florence, AL",
     description:
-      "Answers about tax preparation, tax planning, bookkeeping, credentials, and consultations in Florence, AL.",
+      "Answers about tax preparation, tax planning, bookkeeping, credentials, and booking a free call in Florence, AL.",
     url: "/faq",
   }),
 };
@@ -74,7 +74,7 @@ export default function FaqPage() {
             href="/contact"
             className="font-semibold text-navy underline-offset-2 hover:underline"
           >
-            Request a consultation
+            Book a free call
           </Link>
           , browse{" "}
           <Link

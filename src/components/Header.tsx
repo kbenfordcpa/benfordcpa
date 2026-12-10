@@ -51,7 +51,7 @@ export function Header() {
             href="/contact"
             className="rounded-md bg-navy px-4 py-2 text-sm font-semibold text-cream shadow-sm transition-colors hover:bg-navy-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
           >
-            Request Consultation
+            Book a free call
           </Link>
         </nav>
 
@@ -105,7 +105,7 @@ export function Header() {
                 className="block rounded-md bg-navy px-4 py-2.5 text-center text-sm font-semibold text-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
                 onClick={() => setOpen(false)}
               >
-                Request Consultation
+                Book a free call
               </Link>
             </li>
           </ul>

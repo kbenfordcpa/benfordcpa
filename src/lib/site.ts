@@ -13,6 +13,9 @@ export const siteConfig = {
   email: "kolby@benfordcpa.com",
   phoneDisplay: "205-494-9224",
   telephone: "+1-205-494-9224",
+  /** Google Calendar booking page for the free 30 minute fit call. */
+  bookingUrl:
+    "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ19zQ3bgPcjhUrLkt6lzNOpS2je_j4-u75ggImWhvv8WQwRl6h-hBzmLynx-oqi7ErdSNqavxn4",
   serviceArea: {
     label: "Florence, AL",
     cities: ["Florence", "Muscle Shoals", "Sheffield", "Tuscumbia"] as const,
@@ -673,9 +676,9 @@ export const faqs = [
       "Growing businesses that need strategic financial guidance, reporting, and decision support without hiring a full-time CFO. Virtual CFO work complements bookkeeping and tax services so owners have both clean books and forward-looking advice.",
   },
   {
-    question: "How do I request a consultation?",
+    question: "How do I book a free call?",
     answer:
-      "Call 205-494-9224, use the contact form on this website, or email kolby@benfordcpa.com. Share a brief note about whether you need tax preparation, tax planning, bookkeeping, or another service, and Benford Consulting will follow up to schedule a discussion. Most clients come by referral, and new clients are welcome.",
+      "Fill out the short form on the contact page, then pick a time for a free 30 minute call. You can also call 205-494-9224 or email kolby@benfordcpa.com. Share a brief note about whether you need tax preparation, tax planning, bookkeeping, or another service. Most clients come by referral, and new clients are welcome.",
   },
   {
     question: "What does “faithful stewardship” mean for clients?",

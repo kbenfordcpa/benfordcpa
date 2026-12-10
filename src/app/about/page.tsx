@@ -180,7 +180,7 @@ export default function AboutPage() {
               href="/contact"
               className="font-semibold text-navy underline-offset-2 hover:underline"
             >
-              Request a consultation
+              Book a free call
             </Link>{" "}
             or explore{" "}
             <Link

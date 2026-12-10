@@ -219,36 +219,45 @@ export function ContactForm() {
         <label htmlFor="message" className="block text-sm font-medium text-navy">
           Message <span className="text-red-700">*</span>
         </label>
+        <p id="message-hint" className="mt-1 text-xs text-charcoal/70">
+          A sentence or two is plenty.
+        </p>
         <textarea
           id="message"
           name="message"
           rows={5}
           required
           maxLength={5000}
-          placeholder="Tell us a bit about your tax, bookkeeping, or financial guidance needs…"
+          aria-describedby="message-hint"
           className={fieldClass}
         />
       </div>
 
       {status === "error" && <ErrorNotice code={errorCode} />}
-      {status === "success" && (
-        <p className="text-sm text-navy" role="status">
-          Thank you. Your consultation request has been sent. We’ll follow up
-          by email.
-        </p>
+      {status === "success" ? (
+        <div className="space-y-4" role="status">
+          <p className="text-sm text-navy">
+            Thanks, we have your details. Now choose a time for your free 30
+            minute call.
+          </p>
+          <a
+            href={siteConfig.bookingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block w-full rounded-md bg-gold px-4 py-3 text-center text-sm font-semibold text-navy shadow-sm transition-colors hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy sm:w-auto"
+          >
+            Pick a time
+          </a>
+        </div>
+      ) : (
+        <button
+          type="submit"
+          disabled={status === "sending"}
+          className="w-full rounded-md bg-navy px-4 py-3 text-sm font-semibold text-cream transition-colors hover:bg-navy-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
+        >
+          {status === "sending" ? "Sending…" : "Continue to pick a time"}
+        </button>
       )}
-
-      <button
-        type="submit"
-        disabled={status === "sending" || status === "success"}
-        className="w-full rounded-md bg-navy px-4 py-3 text-sm font-semibold text-cream transition-colors hover:bg-navy-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
-      >
-        {status === "sending"
-          ? "Sending…"
-          : status === "success"
-            ? "Request sent"
-            : "Request consultation"}
-      </button>
     </form>
   );
 }

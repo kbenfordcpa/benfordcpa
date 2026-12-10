@@ -218,9 +218,9 @@ At Benford Consulting, our goal is to help individuals and business owners make 
 
 If you operate an S corporation and have questions about reasonable compensation, shareholder distributions, or your overall tax strategy, we would welcome the opportunity to help.
 
-Schedule a consultation with Benford Consulting to discuss your business and tax-planning needs.
+Book a free call with Benford Consulting to discuss your business and tax-planning needs.
 
-[Request a Consultation](/contact)
+[Book a free call](/contact)
 
 Learn more about our [Tax Planning Services](/services/tax-planning) and [Tax Preparation Services](/services/tax-preparation).
 

@@ -157,7 +157,7 @@ export default function FaithfulStewardshipPage() {
             </a>{" "}
             or{" "}
             <Link href="/contact" className={linkClass}>
-              request a consultation
+              book a free call
             </Link>
             . Questions about how meetings work in the Shoals are on the{" "}
             <Link href="/guides/shoals-tax-bookkeeping-faq" className={linkClass}>
@@ -198,7 +198,7 @@ export default function FaithfulStewardshipPage() {
 
       <CtaBanner
         title="Faithful Stewardship. Sound Financial Guidance."
-        body="When you are ready, request a consultation with Benford Consulting, LLC. Serving individuals and business owners in Florence, AL and the wider Shoals, and virtually across Alabama."
+        body="When you are ready, book a free call with Benford Consulting, LLC. Serving individuals and business owners in Florence, AL, and virtually across Alabama."
       />
     </>
   );

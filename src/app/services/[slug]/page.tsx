@@ -264,7 +264,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
       <CtaBanner
         title={`Interested in ${service.title}?`}
-        body={`Request a consultation with ${siteConfig.name}. Serving individuals and business owners in Florence, AL.`}
+        body={`Book a free call with ${siteConfig.name}. Serving individuals and business owners in Florence, AL.`}
       />
     </>
   );

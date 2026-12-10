@@ -54,9 +54,9 @@ const faqs = [
       "Both. Tax preparation covers individual returns and business returns, coordinated when you have both. Tax planning covers individuals, business owners, investors, and real estate agents and Realtors. Bookkeeping is for the business record. Many households in Florence, AL need more than one of those.",
   },
   {
-    question: "How do I request a consultation?",
+    question: "How do I book a free call?",
     answer:
-      "Call 205-494-9224, use the contact form at benfordcpa.com/contact, or email kolby@benfordcpa.com. Say whether you need tax preparation, tax planning, bookkeeping, or help setting up a system. Most clients come by referral, and new clients are welcome.",
+      "Fill out the short form at benfordcpa.com/contact, then pick a time for a free 30 minute call. You can also call 205-494-9224 or email kolby@benfordcpa.com. Say whether you need tax preparation, tax planning, bookkeeping, or help setting up a system. Most clients come by referral, and new clients are welcome.",
   },
 ] as const;
 
@@ -163,7 +163,7 @@ export default function ShoalsFaqGuidePage() {
 
       <CtaBanner
         title="Ready to talk?"
-        body="Call 205-494-9224 or request a consultation. Serving individuals and business owners in Florence, AL and the wider Shoals, and virtually across Alabama."
+        body="Call 205-494-9224 or book a free call. Serving individuals and business owners in Florence, AL, and virtually across Alabama."
       />
     </>
   );

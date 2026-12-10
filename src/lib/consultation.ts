@@ -179,7 +179,7 @@ export function buildConsultationMessage(value: ConsultationSubmission): {
     value.message,
   );
   return {
-    subject: `New consultation request from ${value.name}`,
+    subject: `Free call request from ${value.name}`,
     text: lines.join("\n"),
   };
 }

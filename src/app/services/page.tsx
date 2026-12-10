@@ -122,14 +122,14 @@ export default function ServicesPage() {
             href="/contact"
             className="font-semibold text-navy underline-offset-2 hover:underline"
           >
-            request a consultation
+            book a free call
           </Link>{" "}
           with {siteConfig.shortName}.
         </p>
       </section>
 
       <CtaBanner
-        title="Request a consultation"
+        title="Book a free call"
         body="Tell us whether you need tax preparation or tax planning, bookkeeping, system setup, virtual CFO support, or AI help for finance workflows. We’ll start from your goals."
       />
     </>

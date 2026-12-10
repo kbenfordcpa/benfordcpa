@@ -58,7 +58,7 @@ const howItWorksSteps = [
   },
   {
     title: "Clarify goals",
-    body: "A consultation focused on your situation in Florence.",
+    body: "A free 30 minute call focused on your situation in Florence, AL.",
   },
   {
     title: "Move forward",
@@ -108,7 +108,7 @@ export default function HomePage() {
               href="/contact"
               className="rounded-md bg-gold px-5 py-3 text-sm font-semibold text-navy shadow-sm transition-colors hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
             >
-              Request a Consultation
+              Book a free call
             </Link>
             <Link
               href="/services"

@@ -11,12 +11,12 @@ export const metadata: Metadata = {
     absolute: "Contact Benford Consulting | CPA Serving Florence, AL",
   },
   description:
-    "Request a consultation with Benford Consulting, LLC for tax, bookkeeping, or financial guidance. Serving Florence, AL. Call 205-494-9224.",
+    "Book a free 30 minute call with Benford Consulting, LLC about tax, bookkeeping, or financial guidance. Serving Florence, AL. Call 205-494-9224.",
   alternates: { canonical: "/contact" },
   openGraph: openGraphWithDefault({
     title: "Contact Benford Consulting | CPA Serving Florence, AL",
     description:
-      "Request a consultation with Benford Consulting, LLC for tax, bookkeeping, or financial guidance. Serving Florence, AL. Call 205-494-9224.",
+      "Book a free 30 minute call with Benford Consulting, LLC about tax, bookkeeping, or financial guidance. Serving Florence, AL. Call 205-494-9224.",
     url: "/contact",
   }),
 };
@@ -37,12 +37,12 @@ export default function ContactPage() {
             Contact
           </p>
           <h1 className="mt-3 font-serif text-4xl font-bold sm:text-5xl">
-            Request a consultation
+            Book a free 30 minute call
           </h1>
           <p className="mt-4 max-w-2xl text-cream/85">
-            Tell us about your tax, bookkeeping, virtual CFO, or broader
-            financial guidance needs. {siteConfig.name} serves individuals
-            and business owners in Florence, AL.
+            Tell us a little about your situation, then pick a time that works
+            for you. Tax returns start at $500. Monthly bookkeeping is quoted
+            after the call.
           </p>
         </div>
       </section>
@@ -50,6 +50,16 @@ export default function ContactPage() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-5 lg:px-8">
         <div className="lg:col-span-3">
           <ContactForm />
+          <p className="mt-4 text-sm text-charcoal/80">
+            <a
+              href={siteConfig.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-navy underline underline-offset-2 hover:text-navy-800"
+            >
+              Already sent the form? Pick a time
+            </a>
+          </p>
         </div>
         <aside className="space-y-6 lg:col-span-2">
           <div className="rounded-xl border border-navy/10 bg-white p-6 shadow-sm">

@@ -400,7 +400,7 @@ export default function RealEstateAgentTaxGuidePage() {
             </a>{" "}
             or{" "}
             <Link href="/contact" className={linkClass}>
-              request a consultation
+              book a free call
             </Link>
             . Questions about meeting in the Shoals are answered in the{" "}
             <Link href="/guides/shoals-tax-bookkeeping-faq" className={linkClass}>
@@ -432,7 +432,7 @@ export default function RealEstateAgentTaxGuidePage() {
 
       <CtaBanner
         title="Planning a year of commissions?"
-        body="Request a consultation with Benford Consulting, LLC. Serving real estate agents and Realtors in Florence, AL, the Shoals, and virtually across Alabama."
+        body="Book a free call with Benford Consulting, LLC. Serving real estate agents and Realtors in Florence, AL, and virtually across Alabama."
       />
     </>
   );

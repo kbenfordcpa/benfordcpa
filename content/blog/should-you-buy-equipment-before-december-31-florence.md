@@ -77,4 +77,4 @@ Faithful Stewardship. Sound Financial Guidance.
 
 ## Next step
 
-Benford Consulting in Florence, AL, helps business owners decide whether a year-end equipment purchase belongs in this year's plan. Learn about our [tax planning](/services/tax-planning) and [tax preparation](/services/tax-preparation) services, or [request a consultation](/contact) before December 31 while the placed-in-service deadline is still open.
+Benford Consulting in Florence, AL, helps business owners decide whether a year-end equipment purchase belongs in this year's plan. Learn about our [tax planning](/services/tax-planning) and [tax preparation](/services/tax-preparation) services, or [book a free call](/contact) before December 31 while the placed-in-service deadline is still open.

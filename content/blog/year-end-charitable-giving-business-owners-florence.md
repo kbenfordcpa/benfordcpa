@@ -94,4 +94,4 @@ Faithful Stewardship. Sound Financial Guidance.
 
 ## Next step
 
-Benford Consulting in Florence, AL, helps business owners plan year-end giving alongside the rest of the tax picture. Learn about our [tax planning](/services/tax-planning) and [tax preparation](/services/tax-preparation) services, or [request a consultation](/contact) before December 31 while every option is still open.
+Benford Consulting in Florence, AL, helps business owners plan year-end giving alongside the rest of the tax picture. Learn about our [tax planning](/services/tax-planning) and [tax preparation](/services/tax-preparation) services, or [book a free call](/contact) before December 31 while every option is still open.

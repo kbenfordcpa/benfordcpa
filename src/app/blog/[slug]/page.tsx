@@ -124,7 +124,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               href="/contact"
               className="font-semibold text-navy underline-offset-2 hover:underline"
             >
-              Request a consultation
+              Book a free call
             </Link>{" "}
             or email{" "}
             <a
