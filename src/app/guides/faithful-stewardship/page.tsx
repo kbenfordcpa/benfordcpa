@@ -106,9 +106,8 @@ export default function FaithfulStewardshipPage() {
           </p>
           <ul className="mt-4 list-disc space-y-3 pl-5 leading-relaxed text-charcoal/85">
             <li>
-              Books you can read. Monthly bookkeeping, including QuickBooks
-              when that is your system, so you know where the business stands
-              before someone else asks.
+              A return that matches the year you actually had. Tax preparation
+              files individual and business returns from the same facts.
             </li>
             <li>
               Planning while the year is open. Tax planning looks at timing,
@@ -116,8 +115,9 @@ export default function FaithfulStewardshipPage() {
               and the questions agents and Realtors bring.
             </li>
             <li>
-              A return that matches the year you actually had. Tax preparation
-              files individual and business returns from the same facts.
+              Books you can read. Monthly bookkeeping, including QuickBooks
+              when that is your system, so you know where the business stands
+              before someone else asks.
             </li>
             <li>
               Plain language. You should be able to repeat the advice without

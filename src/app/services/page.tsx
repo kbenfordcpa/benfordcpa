@@ -11,8 +11,9 @@ const serviceCardOrder = [
   "tax-preparation",
   "tax-planning",
   "bookkeeping",
-  "ai-implementation",
+  "accounting-system-setup",
   "virtual-cfo",
+  "ai-implementation",
 ] as const;
 
 const serviceCardSlugSet = new Set<string>(serviceCardOrder);
@@ -28,15 +29,15 @@ const serviceCards = [
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Tax, Bookkeeping & Virtual CFO | Benford Consulting CPA",
+    absolute: "Tax Preparation, Tax Planning & Bookkeeping in Florence, AL",
   },
   description:
-    "Tax planning, tax prep, bookkeeping, accounting setup, virtual CFO, and practical AI tools for individuals and businesses in Florence, AL.",
+    "Tax preparation for personal and business returns in Florence, AL, with year-round tax planning, bookkeeping, accounting setup, virtual CFO, and AI tools.",
   alternates: { canonical: "/services" },
   openGraph: openGraphWithDefault({
-    title: "Tax, Bookkeeping & Virtual CFO | Benford Consulting CPA",
+    title: "Tax Preparation, Tax Planning & Bookkeeping in Florence, AL",
     description:
-      "Tax planning, tax prep, bookkeeping, accounting setup, virtual CFO, and practical AI tools for individuals and businesses in Florence, AL.",
+      "Tax preparation for personal and business returns in Florence, AL, with year-round tax planning, bookkeeping, accounting setup, virtual CFO, and AI tools.",
     url: "/services",
   }),
 };
@@ -57,13 +58,14 @@ export default function ServicesPage() {
             Services
           </p>
           <h1 className="mt-3 font-serif text-4xl font-bold sm:text-5xl">
-            Financial services rooted in stewardship
+            Tax Preparation &amp; Tax Planning in Florence, AL
           </h1>
           <p className="mt-4 max-w-2xl text-cream/85">
             Six focused services to help individuals and business owners in
-            Florence, AL manage
-            their finances with wisdom, clarity, and integrity, from everyday
-            tax needs to strategic financial leadership.
+            Florence, AL manage their finances with wisdom, clarity, and
+            integrity. Tax preparation comes first, with year-round tax
+            planning close behind, followed by bookkeeping and accounting
+            system setup.
           </p>
         </div>
       </section>
@@ -128,7 +130,7 @@ export default function ServicesPage() {
 
       <CtaBanner
         title="Request a consultation"
-        body="Tell us whether you need tax planning or prep, bookkeeping, virtual CFO support, system setup, or AI help for finance workflows. We’ll start from your goals."
+        body="Tell us whether you need tax preparation or tax planning, bookkeeping, system setup, virtual CFO support, or AI help for finance workflows. We’ll start from your goals."
       />
     </>
   );

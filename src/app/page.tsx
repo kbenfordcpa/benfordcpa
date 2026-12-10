@@ -8,15 +8,15 @@ import { faqs, scriptureQuote, services, siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "CPA in Florence, AL | Benford Consulting",
+    absolute: "Tax Preparation & Planning in Florence, AL | Benford",
   },
   description:
-    "CPA, CFE, and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL. Faithful stewardship. Sound advice.",
+    "Tax preparation and year-round tax planning from a CPA, CFE, and MAcc in Florence, AL, for individuals and business owners. Faithful stewardship.",
   alternates: { canonical: "/" },
   openGraph: openGraphWithDefault({
-    title: "CPA in Florence, AL | Benford Consulting",
+    title: "Tax Preparation & Planning in Florence, AL | Benford",
     description:
-      "CPA, CFE, and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL.",
+      "Tax preparation and year-round tax planning from a CPA, CFE, and MAcc in Florence, AL, for individuals and business owners.",
     url: "/",
   }),
 };
@@ -35,8 +35,9 @@ const homeServiceOrder = [
   "tax-preparation",
   "tax-planning",
   "bookkeeping",
-  "ai-implementation",
+  "accounting-system-setup",
   "virtual-cfo",
+  "ai-implementation",
 ] as const;
 
 const homeServiceSlugSet = new Set<string>(homeServiceOrder);
@@ -53,7 +54,7 @@ const homeServices = [
 const howItWorksSteps = [
   {
     title: "Reach out",
-    body: "Share what you need, whether tax, books, virtual CFO, or systems, by phone, the contact form, or email.",
+    body: "Share what you need, whether tax prep, tax planning, books, or systems, by phone, the contact form, or email.",
   },
   {
     title: "Clarify goals",
@@ -73,18 +74,34 @@ export default function HomePage() {
     <>
       <section className="relative overflow-hidden bg-navy text-cream">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
-          <h1 className="max-w-3xl font-serif text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
-            <span className="block font-sans text-sm font-semibold uppercase tracking-widest text-gold">
-              CPA in Florence, AL
-            </span>
-            <span className="mt-4 block">{siteConfig.tagline}</span>
+          <p className="font-sans text-sm font-semibold uppercase tracking-widest text-gold">
+            CPA in Florence, AL
+          </p>
+          <h1 className="mt-4 max-w-3xl font-serif text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
+            Tax Preparation &amp; Tax Planning in Florence, AL
           </h1>
+          <p className="mt-4 font-serif text-2xl italic text-gold sm:text-3xl">
+            {siteConfig.tagline}
+          </p>
           <p className="mt-6 max-w-2xl text-lg text-cream/85 leading-relaxed">
-            {siteConfig.description} Benford Consulting, LLC is the practice of{" "}
-            {siteConfig.founder.byline}, helping individuals and business owners
-            across{" "}
+            <Link
+              href="/services/tax-preparation"
+              className="font-medium text-cream underline underline-offset-2 hover:text-gold"
+            >
+              Tax preparation
+            </Link>{" "}
+            for individuals and business owners comes first at Benford
+            Consulting, LLC, with year-round{" "}
+            <Link
+              href="/services/tax-planning"
+              className="font-medium text-cream underline underline-offset-2 hover:text-gold"
+            >
+              tax planning
+            </Link>{" "}
+            close behind. {siteConfig.description} The practice is led by{" "}
+            {siteConfig.founder.byline} and serves clients across{" "}
             <strong className="font-semibold text-cream">Florence, AL</strong>{" "}
-            with tax, bookkeeping, and sound financial guidance.
+            and the Shoals.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
@@ -132,9 +149,22 @@ export default function HomePage() {
               What we do
             </h2>
             <p className="mt-2 text-sm text-charcoal/80 leading-relaxed">
-              Tax planning (including real estate), tax preparation, bookkeeping,
-              accounting setup, virtual CFO, and practical AI for finance
-              workflows. See{" "}
+              <Link
+                href="/services/tax-preparation"
+                className="font-medium text-navy underline-offset-2 hover:underline"
+              >
+                Tax preparation
+              </Link>{" "}
+              for personal and business returns,{" "}
+              <Link
+                href="/services/tax-planning"
+                className="font-medium text-navy underline-offset-2 hover:underline"
+              >
+                tax planning
+              </Link>{" "}
+              year-round (including real estate), bookkeeping, accounting setup,
+              virtual CFO, and
+              practical AI for finance workflows. See{" "}
               <Link
                 href="/services"
                 className="font-medium text-navy underline-offset-2 hover:underline"
