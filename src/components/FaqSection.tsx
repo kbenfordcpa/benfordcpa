@@ -1,8 +1,10 @@
+import { LinkedText, type InlineLink } from "@/components/LinkedText";
 import { faqs as defaultFaqs } from "@/lib/site";
 
 type FaqItem = {
   question: string;
   answer: string;
+  links?: readonly InlineLink[];
 };
 
 type FaqSectionProps = {
@@ -52,7 +54,7 @@ export function FaqSection({
               {faq.question}
             </dt>
             <dd className="mt-2 text-charcoal/85 leading-relaxed">
-              {faq.answer}
+              <LinkedText text={faq.answer} links={faq.links} />
             </dd>
           </div>
         ))}
