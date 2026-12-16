@@ -3,8 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CtaBanner } from "@/components/CtaBanner";
 import { FaqSection } from "@/components/FaqSection";
-import { RelatedLinks } from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/JsonLd";
+import { LinkedText, type InlineLink } from "@/components/LinkedText";
+import { RelatedLinks } from "@/components/RelatedLinks";
 import { getPostsForService } from "@/lib/blog";
 import { openGraphWithDefault } from "@/lib/og";
 import { breadcrumbJsonLd, faqPageJsonLd, serviceJsonLd } from "@/lib/schema";
@@ -19,11 +20,28 @@ type ExtraBullet = {
   text: string;
 };
 
+type LinkedParagraph = {
+  text: string;
+  links?: readonly InlineLink[];
+};
+
 type ExtraSection = {
   heading: string;
   intro?: string;
+  paragraphs?: readonly LinkedParagraph[];
   bullets?: readonly ExtraBullet[];
   closing?: string;
+};
+
+type ServiceFaq = {
+  question: string;
+  answer: string;
+  links?: readonly InlineLink[];
+};
+
+type ReadingLink = {
+  href: string;
+  label: string;
 };
 
 function headingId(heading: string) {
@@ -49,9 +67,12 @@ export async function generateMetadata({
   const title =
     ("seoTitle" in service && service.seoTitle) ||
     `${service.title} | CPA in Florence, AL | Benford Consulting`;
+  // Captured before the seoDescription check. Once every service defines
+  // seoDescription, that check narrows the fallback service to never.
+  const summary = service.summary;
   const description =
     ("seoDescription" in service && service.seoDescription) ||
-    `${service.summary} Serving Florence, AL.`;
+    `${summary} Serving Florence, AL.`;
 
   return {
     title: { absolute: title },
@@ -76,10 +97,14 @@ export default async function ServiceDetailPage({ params }: PageProps) {
     "extraSections" in service
       ? (service.extraSections as readonly ExtraSection[])
       : [];
-  const serviceFaqs =
-    "faqs" in service
-      ? (service.faqs as readonly { question: string; answer: string }[])
-      : [];
+  const serviceFaqs: readonly ServiceFaq[] =
+    "faqs" in service ? (service.faqs as readonly ServiceFaq[]) : [];
+  const faqHeading =
+    "faqHeading" in service && service.faqHeading
+      ? service.faqHeading
+      : "Common questions";
+  const headline =
+    "headline" in service && service.headline ? service.headline : service.title;
   const guideLinks =
     "guideLinks" in service
       ? (service.guideLinks as readonly { href: string; label: string }[])
@@ -91,13 +116,17 @@ export default async function ServiceDetailPage({ params }: PageProps) {
           label: string;
         }[])
       : [];
-  const relatedReading =
-    "relatedReading" in service
-      ? (service.relatedReading as readonly { href: string; label: string }[])
+  const relatedReading: ReadingLink[] = [
+    ...("relatedReading" in service
+      ? (service.relatedReading as readonly ReadingLink[])
       : getPostsForService(service.slug).map((post) => ({
           href: `/blog/${post.slug}`,
           label: post.title,
-        }));
+        }))),
+    ...("supplementalRelatedReading" in service
+      ? (service.supplementalRelatedReading as readonly ReadingLink[])
+      : []),
+  ];
 
   return (
     <>
@@ -117,7 +146,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             Services · {siteConfig.serviceArea.label}
           </p>
           <h1 className="mt-3 max-w-3xl font-serif text-4xl font-bold sm:text-5xl">
-            {service.title}
+            {headline}
           </h1>
           <p className="mt-2 text-sm font-medium text-gold">{service.subtitle}</p>
           <p className="mt-4 max-w-2xl text-cream/85 leading-relaxed">
@@ -195,6 +224,18 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               <h2 id={id} className="font-serif text-2xl font-semibold text-navy">
                 {section.heading}
               </h2>
+              {section.paragraphs && section.paragraphs.length > 0 ? (
+                <div className="mt-4 space-y-4">
+                  {section.paragraphs.map((paragraph) => (
+                    <p
+                      key={paragraph.text}
+                      className="text-charcoal/85 leading-relaxed"
+                    >
+                      <LinkedText text={paragraph.text} links={paragraph.links} />
+                    </p>
+                  ))}
+                </div>
+              ) : null}
               {section.intro ? (
                 <p className="mt-4 text-charcoal/85 leading-relaxed">
                   {section.intro}
@@ -241,7 +282,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
         {serviceFaqs.length > 0 ? (
           <FaqSection
-            title="Common questions"
+            title={faqHeading}
             intro={null}
             items={serviceFaqs}
             embedded
