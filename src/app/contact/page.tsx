@@ -41,7 +41,7 @@ export default function ContactPage() {
           </h1>
           <p className="mt-4 max-w-2xl text-cream/85">
             Tell us a little about your situation, then pick a time that works
-            for you. Tax returns start at $500. Monthly bookkeeping is quoted
+            for you. Monthly bookkeeping is quoted
             after the call.
           </p>
         </div>
