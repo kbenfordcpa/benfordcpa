@@ -3,7 +3,7 @@ title: "When Florence Small Businesses Need a CPA"
 seoTitle: "When Florence, AL Small Business Owners Need a CPA"
 description: "Signs businesses in Florence need a CPA: growth, hiring, rentals, complex tax, and proactive planning versus just filing."
 date: "2026-09-22"
-author: "Kolby Benford, CPA, CFE, MAcc"
+author: "Kolby Benford, CPA, MAcc"
 slug: "when-shoals-small-businesses-need-a-cpa"
 draft: false
 relatedServices:

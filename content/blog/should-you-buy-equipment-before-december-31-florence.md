@@ -4,7 +4,7 @@ seoTitle: "Should You Buy Equipment Before Dec. 31? | Florence, AL"
 description: "Should you buy equipment before December 31? How 100% bonus depreciation works in 2026, what placed in service means, and when the purchase actually helps."
 seoDescription: "100% bonus depreciation can write off 2026 equipment in year one if it is placed in service by Dec. 31 and the purchase makes business sense."
 date: "2026-11-23"
-author: "Kolby Benford, CPA, CFE, MAcc"
+author: "Kolby Benford, CPA, MAcc"
 slug: "should-you-buy-equipment-before-december-31-florence"
 draft: false
 relatedServices:
