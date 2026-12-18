@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 import { ContactForm } from "@/components/ContactForm";
 import { siteConfig } from "@/lib/site";
 import { base } from "../_components/chrome";
 import { CopyButton } from "../_components/enhance";
+import { InterestPreset } from "./InterestPreset";
 
 export const metadata: Metadata = { title: "Contact" };
 
@@ -29,6 +31,9 @@ export default function SampleContact() {
           <div>
             <div className="sx-formcard">
               <ContactForm />
+              <Suspense fallback={null}>
+                <InterestPreset />
+              </Suspense>
             </div>
             <p style={{ marginTop: 18, fontSize: 15 }}>
               <a

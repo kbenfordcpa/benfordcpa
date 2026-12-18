@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { getAllPosts } from "@/lib/blog";
+import { consultationInterests } from "@/lib/consultation";
 import { faqs, scriptureQuote, services, siteConfig } from "@/lib/site";
 import { CallBand, base, formatDate } from "./_components/chrome";
 
@@ -29,6 +30,24 @@ const facts = [
   { big: "The Shoals", small: "Florence, Muscle Shoals, Sheffield, Tuscumbia" },
 ];
 
+/* The year as passbook entries. Public federal dates only. */
+const entries = [
+  { date: "Monthly", entry: "Books closed and reconciled", href: "bookkeeping" },
+  { date: "Jan 31", entry: "W-2s and 1099s filed", href: "tax-preparation" },
+  { date: "Apr 15", entry: "Return filed, first estimate paid", href: "tax-preparation" },
+  { date: "Jun 15", entry: "Second estimate paid", href: "tax-planning" },
+  { date: "Sep 15", entry: "Third estimate paid", href: "tax-planning" },
+  { date: "Dec", entry: "Year-end plan reviewed", href: "tax-planning" },
+];
+
+function Tick() {
+  return (
+    <svg className="sx-tick" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 13.5 9.5 19 20 5" pathLength={1} />
+    </svg>
+  );
+}
+
 const steps = [
   {
     title: "Reach out",
@@ -49,11 +68,95 @@ export default function SampleHome() {
 
   return (
     <>
-      <section className="sx-hero">
-        <div className="sx-hero-text">
-          <h1>Tax preparation and tax planning in Florence, AL</h1>
-          <p className="sx-hero-tag">{siteConfig.tagline}</p>
-          <p className="sx-hero-body">
+      <section className="sx-book" aria-labelledby="hero-title">
+        <div className="sx-book-spread">
+          <div className="sx-cover">
+            <figure className="sx-cover-photo">
+              <span className="sx-corners">
+                <Image
+                  src="/images/kolby-benford-family-florence-al.jpg"
+                  alt="Kolby Benford, CPA, MAcc, with his family in Florence, AL"
+                  width={800}
+                  height={1200}
+                  priority
+                  sizes="(min-width: 960px) 26vw, 70vw"
+                />
+              </span>
+              <figcaption>
+                <span className="sx-label">Account holder</span>
+                {siteConfig.founder.byline}
+                <span className="sx-label">Branch</span>
+                Florence, AL and the Shoals
+              </figcaption>
+            </figure>
+            <blockquote className="sx-deboss">
+              <p>“{scriptureQuote.text}”</p>
+              <footer>{scriptureQuote.citation}</footer>
+            </blockquote>
+          </div>
+
+          <div className="sx-page">
+            <h1 id="hero-title">Tax preparation and tax planning in Florence, AL</h1>
+            <p className="sx-page-tag">{siteConfig.tagline}</p>
+
+            <table className="sx-entries">
+              <caption>
+                A year kept with Benford Consulting. Typical federal dates; your
+                dates depend on your return.
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Date</th>
+                  <th scope="col">Entry</th>
+                  <th scope="col">
+                    <span className="sx-vh">Kept</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {entries.map((e, i) => (
+                  <tr key={e.date} style={{ "--i": i } as React.CSSProperties}>
+                    <td>
+                      <span className="sx-stamp">{e.date}</span>
+                    </td>
+                    <td>
+                      <Link href={`${base}/services/${e.href}`}>{e.entry}</Link>
+                    </td>
+                    <td>
+                      <Tick />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+
+            <form className="sx-open" action={`${base}/contact`} method="get">
+              <label htmlFor="hero-interest">What should we start with?</label>
+              <div className="sx-open-row">
+                <select id="hero-interest" name="interest" defaultValue="Tax Preparation">
+                  {consultationInterests.map((item) => (
+                    <option key={item} value={item}>
+                      {item}
+                    </option>
+                  ))}
+                </select>
+                <button type="submit" className="sx-btn">
+                  Book a free call
+                </button>
+              </div>
+              <p className="sx-open-note">
+                Or call{" "}
+                <a href={`tel:${siteConfig.telephone}`}>{siteConfig.phoneDisplay}</a>.
+                The first call is 30 minutes and free.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section className="sx-band sx-intro" aria-label="About the practice">
+        <div className="sx-wrap">
+          <p className="sx-lede">
             <Link href={`${base}/services/tax-preparation`}>Tax preparation</Link>{" "}
             for individuals and business owners comes first at Benford
             Consulting, LLC, with year-round{" "}
@@ -62,29 +165,7 @@ export default function SampleHome() {
             {siteConfig.founder.byline} and serves clients across Florence, AL and
             the Shoals.
           </p>
-          <div className="sx-hero-actions">
-            <Link href={`${base}/contact`} className="sx-btn sx-btn-light">
-              Book a free call
-            </Link>
-            <Link href={`${base}/services`} className="sx-link">
-              View services
-            </Link>
-          </div>
         </div>
-        <figure className="sx-hero-photo">
-          <Image
-            src="/images/kolby-benford-family-florence-al.jpg"
-            alt="Kolby Benford, CPA, MAcc, with his family in Florence, AL"
-            width={800}
-            height={1200}
-            priority
-            sizes="(min-width: 860px) 46vw, 100vw"
-          />
-          <figcaption>
-            {siteConfig.founder.byline}
-            <span>Florence, AL</span>
-          </figcaption>
-        </figure>
       </section>
 
       <section className="sx-facts" aria-label="Credentials and service area">
@@ -129,15 +210,6 @@ export default function SampleHome() {
               View our dashboard portfolio
             </a>
           </p>
-        </div>
-      </section>
-
-      <section className="sx-band sx-pale">
-        <div className="sx-wrap">
-          <blockquote className="sx-quote">
-            <p>“{scriptureQuote.text}”</p>
-            <footer>{scriptureQuote.citation}</footer>
-          </blockquote>
         </div>
       </section>
 

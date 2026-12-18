@@ -36,6 +36,13 @@ body:has(.sx) > footer {
   --btn-hover: var(--blue-deep);
   --serif: var(--sx-serif), Georgia, "Times New Roman", serif;
   --sans: var(--sx-sans), system-ui, -apple-system, sans-serif;
+  --mono: var(--sx-mono), "Courier New", monospace;
+  /* Passbook world */
+  --cloth: #0b2850;
+  --paper: #fff;
+  --tint: rgba(31, 95, 214, 0.07);
+  --stamp: #b3261e;
+  --stitch: rgba(214, 226, 244, 0.55);
 
   color-scheme: light;
   background: var(--bg);
@@ -421,11 +428,11 @@ body:has(.sx) > footer {
   align-items: baseline;
   padding: 28px 0;
   text-decoration: none;
-  transition: background 0.15s, padding 0.15s;
+  transition: background 0.15s, box-shadow 0.15s;
 }
 .sx-svc a:hover {
   background: var(--pale);
-  padding-inline: 20px;
+  box-shadow: -20px 0 0 var(--pale), 20px 0 0 var(--pale);
 }
 .sx-svc h3 {
   font-size: clamp(24px, 2.4vw, 30px);
@@ -1014,6 +1021,10 @@ body:has(.sx) > footer {
   --cobalt: #8fb6ff;
   --btn: #2a5fc4;
   --btn-hover: #3a6fd6;
+  --paper: #14243d;
+  --tint: rgba(143, 182, 255, 0.06);
+  --stamp: #ff9a8f;
+  --cloth: #0a1f3f;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-sx-theme="light"]) .sx {
@@ -1030,6 +1041,10 @@ body:has(.sx) > footer {
     --cobalt: #8fb6ff;
     --btn: #2a5fc4;
     --btn-hover: #3a6fd6;
+    --paper: #14243d;
+    --tint: rgba(143, 182, 255, 0.06);
+    --stamp: #ff9a8f;
+    --cloth: #0a1f3f;
   }
 }
 .sx-logo-dark {
@@ -1429,4 +1444,404 @@ body:has(.sx) > footer {
 .sx-legacy h3 {
   letter-spacing: -0.01em;
   text-wrap: balance;
+}
+
+
+/* ==========================================================
+   Passbook world
+   Cover cloth, security-tint pages, ruled entries, teller
+   stamps, a stitched spine. Shared by every sample page.
+   ========================================================== */
+
+.sx-vh {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Buckram cover cloth: two fine diagonal weaves over dark blue. */
+.sx-cloth,
+.sx-cover,
+.sx-pagehead,
+.sx-dark,
+.sx-call,
+.sx-foot {
+  background-color: var(--cloth);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8' viewBox='0 0 8 8'%3E%3Cg fill='%23fff'%3E%3Crect x='0' y='0' width='3' height='1' opacity='.06'/%3E%3Crect x='4' y='2' width='3' height='1' opacity='.045'/%3E%3Crect x='1' y='4' width='1' height='3' opacity='.05'/%3E%3Crect x='5' y='5' width='1' height='3' opacity='.035'/%3E%3C/g%3E%3Cg fill='%23000'%3E%3Crect x='4' y='0' width='3' height='1' opacity='.12'/%3E%3Crect x='0' y='2' width='3' height='1' opacity='.1'/%3E%3Crect x='5' y='3' width='1' height='2' opacity='.12'/%3E%3Crect x='2' y='6' width='1' height='2' opacity='.1'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 8px 8px;
+}
+
+/* Stitched edge: a dashed thread just inside a cloth band. */
+.sx-pagehead,
+.sx-dark,
+.sx-call {
+  position: relative;
+}
+.sx-pagehead::after,
+.sx-dark::after,
+.sx-call::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  border-top: 2px dashed var(--stitch);
+  pointer-events: none;
+}
+.sx-pagehead::after,
+.sx-dark::after {
+  bottom: 12px;
+}
+.sx-call::before {
+  top: 12px;
+}
+
+/* Security tint: a fine guilloche wave behind interior pages. */
+.sx-page,
+.sx-formcard {
+  background-color: var(--paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='24' viewBox='0 0 120 24'%3E%3Cg fill='none' stroke='%231f5fd6' stroke-opacity='.10' stroke-width='.7'%3E%3Cpath d='M0 12 C15 0 45 0 60 12 S105 24 120 12'/%3E%3Cpath d='M0 12 C15 24 45 24 60 12 S105 0 120 12'/%3E%3Cpath d='M0 6 C20 -2 40 14 60 6 S100 -2 120 6'/%3E%3Cpath d='M0 18 C20 26 40 10 60 18 S100 26 120 18'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px 24px;
+}
+
+/* ---------- The open passbook (home first viewport) ---------- */
+
+.sx-book {
+  background: var(--pale);
+  padding: clamp(16px, 2.4vw, 32px) max(2.4vw, 12px);
+}
+.sx-book-spread {
+  max-width: 1320px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  border-radius: 6px;
+  box-shadow:
+    0 1px 0 rgba(4, 33, 67, 0.08),
+    0 18px 40px -18px rgba(4, 33, 67, 0.45);
+  overflow: hidden;
+}
+.sx-cover {
+  position: relative;
+  color: #e3ebf7;
+  padding: clamp(28px, 3.6vw, 52px);
+  display: grid;
+  align-content: space-between;
+  gap: 36px;
+  border-right: 2px dashed var(--stitch);
+}
+.sx-cover-photo {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: end;
+}
+/* Photo corners: four paper triangles holding the print. */
+.sx-corners {
+  position: relative;
+  display: block;
+  padding: 8px;
+  background: #f4f6fa;
+  transform: rotate(-1.2deg);
+  box-shadow: 0 6px 14px -6px rgba(0, 0, 0, 0.6);
+}
+.sx-corners img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 18%;
+}
+.sx-corners::before,
+.sx-corners::after {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  background:
+    linear-gradient(135deg, #10284a 50%, transparent 50%) top left / 100% 100% no-repeat;
+}
+.sx-corners::before {
+  top: 2px;
+  left: 2px;
+}
+.sx-corners::after {
+  bottom: 2px;
+  right: 2px;
+  transform: rotate(180deg);
+}
+.sx-cover-photo figcaption {
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.3;
+  color: #fff;
+}
+.sx-label {
+  display: block;
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #b8c9e3;
+  margin-top: 14px;
+}
+.sx-label:first-child {
+  margin-top: 0;
+}
+/* Blind lettering: tone on tone, no ink. */
+.sx-deboss {
+  margin: 0;
+}
+.sx-deboss p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: 1.25;
+  max-width: 22ch;
+  color: #c9d7ec;
+}
+.sx-deboss footer {
+  margin-top: 12px;
+  font-family: var(--mono);
+  font-size: 14px;
+  color: #b8c9e3;
+}
+
+.sx-page {
+  padding: clamp(28px, 3.6vw, 52px) clamp(24px, 4vw, 60px);
+  color: var(--ink);
+}
+.sx-page h1 {
+  font-size: clamp(32px, 3.6vw, 48px);
+  max-width: 18ch;
+}
+.sx .sx-page-tag {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(19px, 1.7vw, 22px);
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+/* Ruled entries with column heads, like a passbook page. */
+.sx-entries {
+  width: 100%;
+  margin-top: 28px;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+.sx-entries caption {
+  caption-side: bottom;
+  text-align: left;
+  font-size: 13px;
+  color: var(--muted);
+  padding-top: 10px;
+}
+.sx-entries th {
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 13px;
+  text-align: left;
+  color: var(--blue-ink);
+  padding: 0 10px 6px 0;
+  border-bottom: 2px solid var(--blue-ink);
+}
+.sx-entries td {
+  padding: 7px 10px 7px 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
+}
+.sx-entries td:first-child {
+  width: 1%;
+  white-space: nowrap;
+}
+.sx-entries td:last-child,
+.sx-entries th:last-child {
+  width: 28px;
+  padding-right: 0;
+}
+.sx-entries a {
+  text-decoration: none;
+}
+.sx-entries a:hover {
+  color: var(--cobalt);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Teller stamp: red ink in a ruled box, set slightly off-square. */
+.sx-stamp {
+  display: inline-block;
+  min-width: 8ch;
+  text-align: center;
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--stamp);
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+  padding: 1px 6px;
+  transform: rotate(-2deg);
+}
+.sx-entries tr:nth-child(even) .sx-stamp {
+  transform: rotate(1.5deg);
+}
+.sx-tick {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--blue-ink);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Signature: stamps land in order, then each tick draws in. */
+@media (prefers-reduced-motion: no-preference) {
+  .sx-entries .sx-stamp {
+    animation: sx-stamp 0.34s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(0.35s + var(--i, 0) * 0.16s);
+  }
+  .sx-entries .sx-tick path {
+    stroke-dasharray: 1;
+    animation: sx-draw 0.3s ease-out both;
+    animation-delay: calc(0.55s + var(--i, 0) * 0.16s);
+  }
+}
+@keyframes sx-stamp {
+  from {
+    opacity: 0;
+    transform: scale(1.5) rotate(-6deg);
+  }
+}
+@keyframes sx-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* The working opener: pick a service, go book. */
+.sx-open {
+  margin-top: 28px;
+}
+.sx-open label {
+  display: block;
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--blue-ink);
+  margin-bottom: 8px;
+}
+.sx-open-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.sx-open select {
+  flex: 1 1 220px;
+  min-height: 46px;
+  padding: 0 12px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1.5px solid var(--blue-ink);
+  border-radius: 4px;
+}
+.sx-open .sx-btn {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+.sx .sx-open-note {
+  margin-top: 12px;
+  font-size: 15px;
+  color: var(--muted);
+}
+.sx-open-note a {
+  font-family: var(--mono);
+  font-weight: 700;
+  color: var(--blue-ink);
+  white-space: nowrap;
+}
+
+.sx-intro {
+  padding-block: clamp(40px, 5vw, 64px) 0;
+}
+.sx .sx-intro .sx-lede {
+  max-width: 34em;
+}
+
+@media (max-width: 960px) {
+  .sx-book-spread {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sx-page {
+    order: -1;
+  }
+  .sx-cover {
+    border-right: 0;
+    border-top: 2px dashed var(--stitch);
+  }
+}
+@media (max-width: 960px) {
+  /* On a narrow page the opener comes before the year's entries. */
+  .sx-page {
+    display: flex;
+    flex-direction: column;
+  }
+  .sx-open {
+    order: 1;
+    margin-top: 22px;
+  }
+  .sx-entries {
+    order: 2;
+  }
+}
+@media (max-width: 520px) {
+  .sx-cover {
+    gap: 24px;
+  }
+  .sx-cover-photo {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: 16px;
+  }
+  .sx-cover-photo figcaption {
+    font-size: 16px;
+  }
+  .sx-deboss p {
+    font-size: 20px;
+  }
+}
+
+/* ---------- The world carried through the rest of the site ---------- */
+
+/* Dates and entry data are always typewritten. */
+.sx time {
+  font-family: var(--mono);
+}
+.sx-facts {
+  border-bottom: 2px solid var(--blue-ink);
+}
+
+/* Ruled lists get a heavy head rule, as on a passbook page. */
+.sx-svc,
+.sx-posts,
+.sx-faq {
+  border-top: 2px solid var(--blue-ink);
+}
+
+/* Steps read as three teller stamps on the cloth. */
+.sx-steps li::before {
+  border-radius: 2px;
+  transform: rotate(45deg);
+}
+
+/* Form card sits on a passbook page. */
+.sx-formcard {
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--blue-ink);
 }

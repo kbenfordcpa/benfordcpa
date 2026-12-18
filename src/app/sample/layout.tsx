@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Source_Serif_4 } from "next/font/google";
+import { Atkinson_Hyperlegible_Next, Courier_Prime, Spectral } from "next/font/google";
 import { MobileCallBar, SampleFooter, SampleHeader } from "./_components/chrome";
 import { BackToTop, CookieNotice, themeBootScript } from "./_components/enhance";
 import "./sample.css";
@@ -10,16 +10,24 @@ import "./sample.css";
  * and every page in this folder is kept out of search results.
  */
 
-const serif = Source_Serif_4({
+const serif = Spectral({
   subsets: ["latin"],
   weight: ["500", "600"],
+  style: ["normal", "italic"],
   variable: "--sx-serif",
   display: "swap",
 });
 
-const sans = Inter({
+const sans = Atkinson_Hyperlegible_Next({
   subsets: ["latin"],
   variable: "--sx-sans",
+  display: "swap",
+});
+
+const mono = Courier_Prime({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--sx-mono",
   display: "swap",
 });
 
@@ -32,7 +40,7 @@ export default function SampleLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <div className={`sx ${serif.variable} ${sans.variable}`}>
+    <div className={`sx ${serif.variable} ${sans.variable} ${mono.variable}`}>
       <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
       <SampleHeader />
       <div className="sx-main">{children}</div>

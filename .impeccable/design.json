@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T13:22:35.273054+00:00",
+  "title": "Design System: Benford Consulting (design sample)",
+  "extensions": {
+    "colorMeta": {
+      "cover-cloth": {
+        "role": "primary",
+        "displayName": "Cover Cloth",
+        "canonical": "#0b2850",
+        "tonalRamp": [
+          "#152338",
+          "#0f3870",
+          "#164e9d",
+          "#1c65ca",
+          "#4c8de6",
+          "#8fb8f0",
+          "#cbd9ec",
+          "#ecf1f8"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Account Blue",
+        "canonical": "#0a2a55",
+        "tonalRamp": [
+          "#142438",
+          "#0d3872",
+          "#134fa0",
+          "#1865cd",
+          "#488dea",
+          "#8db8f2",
+          "#cad9ec",
+          "#ecf1f8"
+        ]
+      },
+      "blue-ink": {
+        "role": "primary",
+        "displayName": "Blue Ink",
+        "canonical": "#042143",
+        "tonalRamp": [
+          "#12253b",
+          "#073b78",
+          "#0a53a8",
+          "#0d6bd9",
+          "#3e92f4",
+          "#87bbf8",
+          "#c8daee",
+          "#ebf2f9"
+        ]
+      },
+      "cobalt": {
+        "role": "secondary",
+        "displayName": "Cobalt",
+        "canonical": "#1f5fd6",
+        "tonalRamp": [
+          "#152137",
+          "#10316f",
+          "#17459c",
+          "#1d59c8",
+          "#4d82e5",
+          "#90b1ef",
+          "#cbd6eb",
+          "#edf1f8"
+        ]
+      },
+      "sky": {
+        "role": "secondary",
+        "displayName": "Sky",
+        "canonical": "#a9c8f5",
+        "tonalRamp": [
+          "#142338",
+          "#0d3672",
+          "#134ca0",
+          "#1862ce",
+          "#488aea",
+          "#8db6f2",
+          "#cad8ec",
+          "#ecf1f8"
+        ]
+      },
+      "pale": {
+        "role": "neutral",
+        "displayName": "Pale",
+        "canonical": "#e9eff8",
+        "tonalRamp": [
+          "#1a2432",
+          "#1f3961",
+          "#2b5087",
+          "#3767ae",
+          "#648ece",
+          "#9eb9e0",
+          "#d0d9e6",
+          "#eef1f6"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#999999",
+          "#bfbfbf",
+          "#dbdbdb",
+          "#f2f2f2"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#111723",
+        "tonalRamp": [
+          "#1e242e",
+          "#2a3856",
+          "#3a4f78",
+          "#4b669a",
+          "#768dbc",
+          "#a9b8d5",
+          "#d4d9e3",
+          "#f0f1f5"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#4a5568",
+        "tonalRamp": [
+          "#22252a",
+          "#353d4a",
+          "#4a5568",
+          "#5f6e86",
+          "#8894aa",
+          "#b5bcca",
+          "#d8dadf",
+          "#f1f2f4"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#d5dce6",
+        "tonalRamp": [
+          "#20252c",
+          "#303d50",
+          "#435570",
+          "#566e90",
+          "#7f94b3",
+          "#afbccf",
+          "#d6dae1",
+          "#f0f2f4"
+        ]
+      },
+      "teller-red": {
+        "role": "tertiary",
+        "displayName": "Teller Red",
+        "canonical": "#b3261e",
+        "tonalRamp": [
+          "#371816",
+          "#6d1712",
+          "#99201a",
+          "#c52a21",
+          "#e25850",
+          "#ed9792",
+          "#ebcecc",
+          "#f8eded"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page H1."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "List and step titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy."
+      },
+      "entry": {
+        "displayName": "Entry",
+        "purpose": "Stamps, dates and column heads only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "book",
+        "value": "0 1px 0 rgba(4,33,67,.08), 0 18px 40px -18px rgba(4,33,67,.45)",
+        "purpose": "Lifts the passbook off the desk."
+      },
+      {
+        "name": "print",
+        "value": "0 6px 14px -6px rgba(0,0,0,.6)",
+        "purpose": "Mounted photo print."
+      }
+    ],
+    "motion": [
+      {
+        "name": "stamp-land",
+        "value": "0.34s cubic-bezier(0.16, 1, 0.3, 1), stagger 0.16s",
+        "purpose": "Stamps land in order on first view."
+      },
+      {
+        "name": "tick-draw",
+        "value": "0.3s ease-out, 0.2s after its stamp",
+        "purpose": "Ticks draw in."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "960px"
+      },
+      {
+        "name": "nav",
+        "value": "920px"
+      },
+      {
+        "name": "split",
+        "value": "860px"
+      },
+      {
+        "name": "list",
+        "value": "760px"
+      },
+      {
+        "name": "cover",
+        "value": "520px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action: Book a free call.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Book a free call</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:4px;background:#0a2a55;color:#fff;font:600 16px 'Atkinson Hyperlegible Next',system-ui,sans-serif;text-decoration:none;transition:background .15s}.ds-btn:hover{background:#051a36}.ds-btn:focus-visible{outline:2px solid #1f5fd6;outline-offset:3px}.ds-btn:active{background:#042143}"
+    },
+    {
+      "name": "Light Button",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Action on cover cloth.",
+      "html": "<a class=\"ds-btn-light\" href=\"#\">Book a free call</a>",
+      "css": ".ds-btn-light{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:4px;background:#fff;color:#042143;font:600 16px 'Atkinson Hyperlegible Next',system-ui,sans-serif;text-decoration:none}.ds-btn-light:hover{background:#e9eff8}.ds-btn-light:focus-visible{outline:2px solid #a9c8f5;outline-offset:3px}.ds-btn-light:active{background:#d5dce6}"
+    },
+    {
+      "name": "Teller Stamp",
+      "kind": "chip",
+      "refersTo": "teller-stamp",
+      "description": "Red stamped date on an entry.",
+      "html": "<span class=\"ds-stamp\">Apr 15</span>",
+      "css": ".ds-stamp{display:inline-block;min-width:8ch;text-align:center;font:700 13px 'Courier Prime','Courier New',monospace;color:#b3261e;border:1.5px solid currentColor;border-radius:3px;padding:1px 6px;transform:rotate(-2deg)}"
+    },
+    {
+      "name": "Entries Table",
+      "kind": "custom",
+      "description": "The year as passbook entries with stamps and ticks.",
+      "html": "<table class=\"ds-entries\"><thead><tr><th>Date</th><th>Entry</th><th></th></tr></thead><tbody><tr><td><span class=\"ds-stamp\">Jan 31</span></td><td>W-2s and 1099s filed</td><td><svg class=\"ds-tick\" viewBox=\"0 0 24 24\"><path d=\"M4 13.5 9.5 19 20 5\"/></svg></td></tr></tbody></table>",
+      "css": ".ds-entries{border-collapse:collapse;width:100%;font:16px 'Atkinson Hyperlegible Next',system-ui,sans-serif;color:#111723}.ds-entries th{font:700 13px 'Courier Prime',monospace;text-align:left;color:#042143;border-bottom:2px solid #042143;padding:0 10px 6px 0}.ds-entries td{border-bottom:1px solid #d5dce6;padding:7px 10px 7px 0}.ds-stamp{display:inline-block;font:700 13px 'Courier Prime',monospace;color:#b3261e;border:1.5px solid currentColor;border-radius:3px;padding:1px 6px;transform:rotate(-2deg)}.ds-tick{width:20px;height:20px;fill:none;stroke:#042143;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}"
+    },
+    {
+      "name": "Opener Select",
+      "kind": "input",
+      "description": "Service select on the account page.",
+      "html": "<select class=\"ds-select\"><option>Tax Preparation</option><option>Bookkeeping</option></select>",
+      "css": ".ds-select{min-height:46px;padding:0 12px;font:16px 'Atkinson Hyperlegible Next',system-ui,sans-serif;color:#111723;background:#fff;border:1.5px solid #042143;border-radius:4px}.ds-select:hover{border-color:#1f5fd6}.ds-select:focus-visible{outline:2px solid #1f5fd6;outline-offset:3px}"
+    },
+    {
+      "name": "Cloth Band",
+      "kind": "custom",
+      "description": "Woven cover cloth with a stitched edge.",
+      "html": "<div class=\"ds-cloth\"><h2>How it works</h2></div>",
+      "css": ".ds-cloth{position:relative;background-color:#0b2850;background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect width='3' height='1' fill='%23fff' opacity='.06'/%3E%3Crect x='4' width='3' height='1' opacity='.12'/%3E%3C/svg%3E\");background-size:8px 8px;color:#fff;padding:48px 32px}.ds-cloth::after{content:'';position:absolute;inset-inline:0;bottom:12px;border-top:2px dashed rgba(214,226,244,.55)}.ds-cloth h2{margin:0;font:600 32px Spectral,Georgia,serif}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Sticky header nav.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Services</a><a href=\"#\">About</a><a href=\"#\">Blog</a><a href=\"#\">FAQ</a></nav>",
+      "css": ".ds-nav{display:flex;gap:22px;font:500 15px 'Atkinson Hyperlegible Next',system-ui,sans-serif}.ds-nav a{color:#111723;text-decoration:none}.ds-nav a:hover{color:#1f5fd6}.ds-nav a:focus-visible{outline:2px solid #1f5fd6;outline-offset:3px}.ds-nav a:active{color:#042143}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Savings Passbook",
+    "overview": "Stewardship means keeping faithful entries all year, not appearing once in April. So the site is a savings passbook opened to the client's account page. The covers are dark blue buckram cloth. The pages are white with a faint blue security tint. The year is written as ruled entries, each with a red teller stamp and a drawn tick.\n\nThe world turns down the category's navy-and-gold \"trusted advisor\" hero, stock handshakes, and metric tiles. It has no testimonials or counts, because the practice has none yet. Proof comes from real things: Kolby's photo, real services, and public federal dates.",
+    "keyCharacteristics": [
+      "Cover cloth for every dark band (page heads, How it works, call band, footer), each edged with a dashed stitch.",
+      "White interior pages carry the guilloche security tint (home account page, contact form card).",
+      "Ruled rows with a heavy 2px head rule, like a passbook page.",
+      "Red teller stamps and typewritten dates are the only places the monospace face appears."
+    ],
+    "rules": [
+      {
+        "name": "The Stamp Ink Rule",
+        "body": "Red appears only as a teller stamp. Never use it for buttons, errors-as-decoration, or emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The Data Not Costume Rule",
+        "body": "Monospace marks data: a date, an entry or a number. It is never used for prose or captions.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Object Rule",
+        "body": "Only physical objects (the book, the photo print) cast shadows. Bands and lists never do.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Signature Motion Rule",
+        "body": "On first view the stamps land one after another (0.34s, ease-out-expo, staggered 0.16s), and each tick draws in after its stamp. Under reduced motion, everything is static.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** write the year as entries with stamped dates, using public dates only, and keep the caption about individual returns.",
+      "**Do** use the woven cloth tile and a stitched edge on every dark band.",
+      "**Do** keep Courier Prime to dates, entries and numbers."
+    ],
+    "donts": [
+      "**Don't** fake a pressing with text-shadow emboss or deboss. Let tone carry blind lettering.",
+      "**Don't** add a shaded bar or inset shadow down one side of a panel. The seam is a dashed stitch only.",
+      "**Don't** add testimonials, client counts or credentials beyond CPA and MAcc.",
+      "**Don't** use red outside a teller stamp."
+    ]
+  }
+}
