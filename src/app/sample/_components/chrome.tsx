@@ -1,0 +1,149 @@
+import Image from "next/image";
+import Link from "next/link";
+import { siteConfig } from "@/lib/site";
+
+export const base = "/sample";
+
+export const nav = [
+  { href: `${base}/services`, label: "Services" },
+  { href: `${base}/about`, label: "About" },
+  { href: `${base}/blog`, label: "Blog" },
+  { href: `${base}/faq`, label: "FAQ" },
+] as const;
+
+function Portal({ className }: { className?: string }) {
+  return (
+    <a
+      href={siteConfig.clientPortal.href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={className}
+    >
+      {siteConfig.clientPortal.label}
+      <span className="sr-only"> (opens in a new tab)</span>
+    </a>
+  );
+}
+
+export function SampleHeader() {
+  return (
+    <header className="sx-head">
+      <div className="sx-wrap sx-head-row">
+        <Link href={base} className="sx-logo" aria-label="Benford Consulting, home">
+          <Image
+            src="/sample/logo-transparent.png"
+            alt="Benford Consulting"
+            width={1024}
+            height={276}
+            priority
+          />
+        </Link>
+        <nav className="sx-nav" aria-label="Primary">
+          {nav.map((item) => (
+            <Link key={item.href} href={item.href}>
+              {item.label}
+            </Link>
+          ))}
+          <Portal className="sx-nav-portal" />
+          <Link href={`${base}/contact`} className="sx-btn">
+            Book a free call
+          </Link>
+        </nav>
+        <details className="sx-menu">
+          <summary>Menu</summary>
+          <div>
+            {nav.map((item) => (
+              <Link key={item.href} href={item.href}>
+                {item.label}
+              </Link>
+            ))}
+            <Portal />
+            <Link href={`${base}/contact`} className="sx-btn">
+              Book a free call
+            </Link>
+          </div>
+        </details>
+      </div>
+    </header>
+  );
+}
+
+export function SampleFooter() {
+  const year = new Date().getFullYear();
+  return (
+    <footer className="sx-foot">
+      <div className="sx-wrap sx-foot-grid">
+        <div>
+          <Image
+            src="/sample/logo-white.png"
+            alt="Benford Consulting"
+            width={1024}
+            height={276}
+            className="sx-foot-logo"
+          />
+          <p>{siteConfig.tagline}</p>
+          <p className="sx-dim">Serving {siteConfig.serviceArea.label}</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <a href={`tel:${siteConfig.telephone}`}>{siteConfig.phoneDisplay}</a>
+          <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+          <span className="sx-dim">Florence, AL</span>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <Link href={base}>Home</Link>
+          {nav.map((item) => (
+            <Link key={item.href} href={item.href}>
+              {item.label}
+            </Link>
+          ))}
+          <Link href={`${base}/contact`}>Contact</Link>
+          <Portal />
+        </div>
+      </div>
+      <div className="sx-wrap sx-foot-base">
+        © {year} {siteConfig.name}. All rights reserved. ·{" "}
+        <Link href="/privacy">Privacy Policy</Link>
+      </div>
+    </footer>
+  );
+}
+
+/** Closing call band shared by every sample page. */
+export function CallBand({
+  title = "Ready to talk about your finances?",
+  body = "Whether you need tax preparation, tax planning, bookkeeping, or a clearer system, book a free call. Serving individuals and business owners in Florence, AL.",
+}: {
+  title?: string;
+  body?: string;
+}) {
+  return (
+    <section className="sx-band sx-call">
+      <div className="sx-wrap sx-call-grid">
+        <div>
+          <h2>{title}</h2>
+          <p>{body}</p>
+        </div>
+        <div className="sx-call-actions">
+          <Link href={`${base}/contact`} className="sx-btn sx-btn-light">
+            Book a free call
+          </Link>
+          <a href={`tel:${siteConfig.telephone}`} className="sx-call-phone">
+            or call {siteConfig.phoneDisplay}
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function formatDate(iso: string): string {
+  const d = new Date(iso + (iso.length === 10 ? "T12:00:00" : ""));
+  return d.toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "America/Chicago",
+  });
+}
