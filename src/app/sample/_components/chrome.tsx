@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/lib/site";
+import { MobileMenu, ThemeToggle } from "./enhance";
 
 export const base = "/sample";
 
@@ -25,6 +26,29 @@ function Portal({ className }: { className?: string }) {
   );
 }
 
+function SearchLink() {
+  return (
+    <Link href={`${base}/search`} className="sx-icon-btn" aria-label="Search the site" title="Search">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="m15.5 15.5 5 5" />
+      </svg>
+    </Link>
+  );
+}
+
+/** Call and book buttons pinned to the bottom of small screens. */
+export function MobileCallBar() {
+  return (
+    <div className="sx-callbar">
+      <a href={`tel:${siteConfig.telephone}`}>Call {siteConfig.phoneDisplay}</a>
+      <Link href={`${base}/contact`} className="sx-btn">
+        Book a free call
+      </Link>
+    </div>
+  );
+}
+
 export function SampleHeader() {
   return (
     <header className="sx-head">
@@ -36,6 +60,15 @@ export function SampleHeader() {
             width={1024}
             height={276}
             priority
+            className="sx-logo-light"
+          />
+          <Image
+            src="/sample/logo-white.png"
+            alt="Benford Consulting"
+            width={1024}
+            height={276}
+            priority
+            className="sx-logo-dark"
           />
         </Link>
         <nav className="sx-nav" aria-label="Primary">
@@ -45,13 +78,16 @@ export function SampleHeader() {
             </Link>
           ))}
           <Portal className="sx-nav-portal" />
+          <SearchLink />
+          <ThemeToggle />
           <Link href={`${base}/contact`} className="sx-btn">
             Book a free call
           </Link>
         </nav>
-        <details className="sx-menu">
-          <summary>Menu</summary>
-          <div>
+        <div className="sx-head-mobile">
+          <SearchLink />
+          <ThemeToggle />
+          <MobileMenu>
             {nav.map((item) => (
               <Link key={item.href} href={item.href}>
                 {item.label}
@@ -61,8 +97,8 @@ export function SampleHeader() {
             <Link href={`${base}/contact`} className="sx-btn">
               Book a free call
             </Link>
-          </div>
-        </details>
+          </MobileMenu>
+        </div>
       </div>
     </header>
   );
@@ -99,6 +135,7 @@ export function SampleFooter() {
             </Link>
           ))}
           <Link href={`${base}/contact`}>Contact</Link>
+          <Link href={`${base}/search`}>Search</Link>
           <Portal />
         </div>
       </div>

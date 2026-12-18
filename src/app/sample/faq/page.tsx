@@ -21,7 +21,7 @@ export default function SampleFaq() {
         </div>
       </section>
       <section className="sx-band">
-        <div className="sx-wrap sx-split" style={{ gridTemplateColumns: "minmax(0,2fr) minmax(0,1fr)" }}>
+        <div className="sx-wrap sx-split sx-split-21">
           <div className="sx-faq">
             {faqs.map((f, i) => (
               <details key={f.question} open={i === 0}>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Source_Serif_4 } from "next/font/google";
-import { SampleFooter, SampleHeader } from "./_components/chrome";
+import { MobileCallBar, SampleFooter, SampleHeader } from "./_components/chrome";
+import { BackToTop, CookieNotice, themeBootScript } from "./_components/enhance";
 import "./sample.css";
 
 /*
@@ -32,9 +33,13 @@ export default function SampleLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <div className={`sx ${serif.variable} ${sans.variable}`}>
+      <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
       <SampleHeader />
       <div className="sx-main">{children}</div>
       <SampleFooter />
+      <BackToTop />
+      <MobileCallBar />
+      <CookieNotice />
     </div>
   );
 }

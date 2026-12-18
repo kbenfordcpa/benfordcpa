@@ -6,6 +6,7 @@ import { getPostsForService } from "@/lib/blog";
 import { getServiceBySlug, services, siteConfig } from "@/lib/site";
 import { CallBand, base } from "../../_components/chrome";
 import { toSample } from "../../_components/links";
+import { ReadingProgress } from "../../_components/enhance";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -68,6 +69,7 @@ export default async function SampleService({ params }: PageProps) {
 
   return (
     <>
+      <ReadingProgress />
       <section className="sx-pagehead">
         <div className="sx-wrap">
           <p className="sx-crumbs">
@@ -100,7 +102,7 @@ export default async function SampleService({ params }: PageProps) {
       </section>
 
       <section className="sx-band">
-        <div className="sx-wrap sx-split" style={{ gridTemplateColumns: "minmax(0,2fr) minmax(0,1fr)" }}>
+        <div className="sx-wrap sx-split sx-split-21">
           <article className="sx-prose">
             {detail ? <p className="sx-lede" style={{ marginTop: 0, color: "var(--ink)" }}>{detail}</p> : null}
 
@@ -180,7 +182,7 @@ export default async function SampleService({ params }: PageProps) {
               </p>
             </div>
             {sideLists.map((g) => (
-              <div key={g.heading} className="sx-aside" style={{ background: "#fff", border: "1px solid var(--rule)" }}>
+              <div key={g.heading} className="sx-aside sx-aside-plain">
                 <h2>{g.heading}</h2>
                 <ul>
                   {g.links.map((l) => (

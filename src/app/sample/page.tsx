@@ -199,7 +199,7 @@ export default function SampleHome() {
             </div>
             <ul className="sx-posts" style={{ borderTopWidth: 2 }}>
               {posts.map((p) => (
-                <li key={p.slug} style={{ gridTemplateColumns: "minmax(0,1fr)" }}>
+                <li key={p.slug} className="sx-post-stack">
                   <time dateTime={p.date}>{formatDate(p.date)}</time>
                   <div>
                     <h3>

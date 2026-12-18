@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ContactForm } from "@/components/ContactForm";
 import { siteConfig } from "@/lib/site";
 import { base } from "../_components/chrome";
+import { CopyButton } from "../_components/enhance";
 
 export const metadata: Metadata = { title: "Contact" };
 
@@ -24,7 +25,7 @@ export default function SampleContact() {
       </section>
 
       <section className="sx-band sx-pale">
-        <div className="sx-wrap sx-split" style={{ gridTemplateColumns: "minmax(0,3fr) minmax(0,2fr)" }}>
+        <div className="sx-wrap sx-split sx-split-32">
           <div>
             <div className="sx-formcard">
               <ContactForm />
@@ -45,11 +46,17 @@ export default function SampleContact() {
             <ul className="sx-contact-list">
               <li>
                 <span>Phone</span>
-                <a href={`tel:${siteConfig.telephone}`}>{siteConfig.phoneDisplay}</a>
+                <div className="sx-copyrow">
+                  <a href={`tel:${siteConfig.telephone}`}>{siteConfig.phoneDisplay}</a>
+                  <CopyButton value={siteConfig.phoneDisplay} label="phone number" />
+                </div>
               </li>
               <li>
                 <span>Email</span>
-                <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+                <div className="sx-copyrow">
+                  <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+                  <CopyButton value={siteConfig.email} label="email address" />
+                </div>
               </li>
               <li>
                 <span>Firm</span>

@@ -34,7 +34,7 @@ export default function SampleAbout() {
       </section>
 
       <section className="sx-band">
-        <div className="sx-wrap sx-split" style={{ gridTemplateColumns: "minmax(0,3fr) minmax(0,2fr)" }}>
+        <div className="sx-wrap sx-split sx-split-32">
           <div className="sx-prose">
             <p className="sx-lede" style={{ marginTop: 0, color: "var(--ink)" }}>
               Kolby Benford, CPA, CFE, and MAcc, provides CPA services for
