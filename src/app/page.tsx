@@ -11,12 +11,12 @@ export const metadata: Metadata = {
     absolute: "Tax Preparation & Planning in Florence, AL | Benford",
   },
   description:
-    "Tax preparation and year-round tax planning from a CPA, CFE, and MAcc in Florence, AL, for individuals and business owners. Faithful stewardship.",
+    "Tax preparation and year-round tax planning from a CPA with a Master of Accountancy in Florence, AL, for individuals and business owners. Faithful stewardship.",
   alternates: { canonical: "/" },
   openGraph: openGraphWithDefault({
     title: "Tax Preparation & Planning in Florence, AL | Benford",
     description:
-      "Tax preparation and year-round tax planning from a CPA, CFE, and MAcc in Florence, AL, for individuals and business owners.",
+      "Tax preparation and year-round tax planning from a CPA with a Master of Accountancy in Florence, AL, for individuals and business owners.",
     url: "/",
   }),
 };

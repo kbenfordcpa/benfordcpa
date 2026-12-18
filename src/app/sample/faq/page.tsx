@@ -52,7 +52,7 @@ export default function SampleFaq() {
                 services
               </Link>
               , or read the{" "}
-              <Link href="/guides/shoals-tax-bookkeeping-faq" className="sx-link">
+              <Link href="/sample/guides/shoals-tax-bookkeeping-faq" className="sx-link">
                 Shoals tax and bookkeeping FAQ
               </Link>
               .

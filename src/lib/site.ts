@@ -29,8 +29,8 @@ export const siteConfig = {
   founder: {
     name: "Kolby Benford",
     jobTitle: "Certified Public Accountant",
-    honorificSuffix: "CPA, CFE, MAcc",
-    byline: "Kolby Benford, CPA, CFE, MAcc",
+    honorificSuffix: "CPA, MAcc",
+    byline: "Kolby Benford, CPA, MAcc",
     credentials: "Licensed CPA in Alabama (2022)",
   },
   social: {
@@ -71,7 +71,7 @@ export const services = [
       "We file by the deadline you are working toward and leave you with a copy you can find next year.",
     ],
     detailParagraph:
-      "Tax preparation at Benford Consulting, LLC is the careful filing of individual and business returns so the numbers agree with each other. Kolby Benford, CPA, CFE, MAcc, prepares returns for people and business owners in Florence, AL and the wider Shoals, and meets virtually with clients elsewhere in Alabama. Most clients come by referral. If someone you trust suggested a conversation, or you found the firm on your own, you are welcome either way.",
+      "Tax preparation at Benford Consulting, LLC is the careful filing of individual and business returns so the numbers agree with each other. Kolby Benford, CPA, MAcc, prepares returns for people and business owners in Florence, AL and the wider Shoals, and meets virtually with clients elsewhere in Alabama. Most clients come by referral. If someone you trust suggested a conversation, or you found the firm on your own, you are welcome either way.",
     extraSections: [
       {
         heading: "Who it's for",
@@ -179,7 +179,7 @@ export const services = [
       "We revisit the plan when something material changes, instead of waiting until the return is due.",
     ],
     detailParagraph:
-      "Tax planning at Benford Consulting, LLC is year-round strategy, not a scramble in March. Kolby Benford, CPA, CFE, MAcc, helps individuals and business owners in Florence, AL think through timing, ownership, and real estate taxation before the year closes. The same work covers real estate agents and Realtors, whose commission income, expenses, and any property they own need a plan of their own. Planning does not promise a smaller tax bill. It is a clear look at the choices still open, so the return later matches decisions you made on purpose. Most clients come by referral.",
+      "Tax planning at Benford Consulting, LLC is year-round strategy, not a scramble in March. Kolby Benford, CPA, MAcc, helps individuals and business owners in Florence, AL think through timing, ownership, and real estate taxation before the year closes. The same work covers real estate agents and Realtors, whose commission income, expenses, and any property they own need a plan of their own. Planning does not promise a smaller tax bill. It is a clear look at the choices still open, so the return later matches decisions you made on purpose. Most clients come by referral.",
     extraSections: [
       {
         heading: "Who it's for",
@@ -735,7 +735,7 @@ export const faqs = [
   {
     question: "Is Kolby Benford a licensed CPA?",
     answer:
-      "Yes. Kolby Benford is a licensed Certified Public Accountant in Alabama and earned his CPA certification in 2022. He is also a Certified Fraud Examiner (CFE) and holds a Master of Accountancy (MAcc). He has a background in public accounting and has served as Controller for an insurance agency in Florence, AL.",
+      "Yes. Kolby Benford is a licensed Certified Public Accountant in Alabama and earned his CPA certification in 2022. He also holds a Master of Accountancy (MAcc). He has a background in public accounting and has served as Controller for an insurance agency in Florence, AL.",
   },
   {
     question: "Do you specialize in real estate taxation?",
@@ -755,7 +755,7 @@ export const faqs = [
   {
     question: "What does “faithful stewardship” mean for clients?",
     answer:
-      "It reflects the firm’s conviction that finances, time, and talents are meant to be managed with wisdom, clarity, and integrity. Clients can expect professional guidance from a CPA, CFE, and MAcc, grounded in that stewardship mindset: practical advice, not pressure sales.",
+      "It reflects the firm’s conviction that finances, time, and talents are meant to be managed with wisdom, clarity, and integrity. Clients can expect professional guidance from a CPA with a Master of Accountancy, grounded in that stewardship mindset: practical advice, not pressure sales.",
   },
 ] as const;
 

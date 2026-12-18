@@ -141,7 +141,7 @@ export function SampleFooter() {
       </div>
       <div className="sx-wrap sx-foot-base">
         © {year} {siteConfig.name}. All rights reserved. ·{" "}
-        <Link href="/privacy">Privacy Policy</Link>
+        <Link href={`${base}/privacy`}>Privacy Policy</Link>
       </div>
     </footer>
   );

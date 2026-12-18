@@ -7,9 +7,9 @@ import { breadcrumbJsonLd, personJsonLd } from "@/lib/schema";
 import { openGraphWithDefault } from "@/lib/og";
 import { siteConfig } from "@/lib/site";
 
-const aboutTitle = "Kolby Benford, CPA, CFE, MAcc | Florence, AL";
+const aboutTitle = "Kolby Benford, CPA, MAcc | Florence, AL";
 const aboutDescription =
-  "Meet Kolby Benford, CPA, CFE, and MAcc, founder of Benford Consulting, LLC in Florence, AL. Licensed Alabama CPA with a stewardship-minded practice.";
+  "Meet Kolby Benford, CPA, MAcc, founder of Benford Consulting, LLC in Florence, AL. Licensed Alabama CPA with a stewardship-minded practice.";
 
 export const metadata: Metadata = {
   title: aboutTitle,
@@ -49,7 +49,7 @@ export default function AboutPage() {
 
       <article className="mx-auto max-w-3xl px-4 py-14 sm:px-6 lg:px-8">
         <p className="leading-relaxed text-charcoal/85">
-          Kolby Benford, CPA, CFE, and MAcc, provides CPA services for
+          Kolby Benford, CPA, MAcc, provides CPA services for
           individuals and business owners in Florence, AL. Most clients come by
           referral.
         </p>
@@ -90,9 +90,6 @@ export default function AboutPage() {
             <li>
               <strong>Licensed CPA in Alabama</strong>, earning certification in
               2022.
-            </li>
-            <li>
-              <strong>Certified Fraud Examiner (CFE)</strong>.
             </li>
             <li>
               <strong>Master of Accountancy (MAcc)</strong>.
@@ -156,7 +153,7 @@ export default function AboutPage() {
             <figure className="mx-auto w-full max-w-xs sm:col-span-2 sm:max-w-none">
               <Image
                 src="/images/kolby-benford-family-florence-al.jpg"
-                alt="Kolby Benford, CPA, CFE, MAcc, with his family in Florence, AL"
+                alt="Kolby Benford, CPA, MAcc, with his family in Florence, AL"
                 width={800}
                 height={1200}
                 sizes="(min-width: 640px) 300px, 320px"

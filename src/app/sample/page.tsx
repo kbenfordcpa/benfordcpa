@@ -25,7 +25,6 @@ const homeServices = [
 
 const facts = [
   { big: "CPA", small: "Licensed in Alabama since 2022" },
-  { big: "CFE", small: "Certified Fraud Examiner" },
   { big: "MAcc", small: "Master of Accountancy" },
   { big: "The Shoals", small: "Florence, Muscle Shoals, Sheffield, Tuscumbia" },
 ];
@@ -75,7 +74,7 @@ export default function SampleHome() {
         <figure className="sx-hero-photo">
           <Image
             src="/images/kolby-benford-family-florence-al.jpg"
-            alt="Kolby Benford, CPA, CFE, MAcc, with his family in Florence, AL"
+            alt="Kolby Benford, CPA, MAcc, with his family in Florence, AL"
             width={800}
             height={1200}
             priority

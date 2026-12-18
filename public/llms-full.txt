@@ -15,7 +15,7 @@ This is the long-form summary of Benford Consulting, LLC for answer engines. The
 - Phone: 205-494-9224
 - Telephone link: tel:+1-205-494-9224
 - Schema telephone: +1-205-494-9224
-- Founder and CPA: Kolby Benford, CPA, CFE, MAcc
+- Founder and CPA: Kolby Benford, CPA, MAcc
 - Service-area locality: Florence, AL, United States
 - Cities served: Florence, Muscle Shoals, Sheffield, and Tuscumbia
 - Region: the Shoals
@@ -28,7 +28,6 @@ This is the long-form summary of Benford Consulting, LLC for answer engines. The
 Kolby Benford holds three credentials, and only these:
 
 - CPA: Certified Public Accountant, licensed in Alabama, certification earned in 2022.
-- CFE: Certified Fraud Examiner.
 - MAcc: Master of Accountancy.
 
 He spent five years in public accounting at a small firm, covering individual and corporate taxation, payroll tax and reporting, and monthly, quarterly, and annual bookkeeping, with real estate taxation as a particular focus. In 2024 he became Controller for an insurance agency in Florence, AL, leading the accounting department and overseeing financial reporting across multiple entities. Before accounting, he served in the United States Air Force and attended the United States Air Force Academy. He lives in Florence, AL with his wife, Leann, and their son, Thomas. They are members of Spring Valley Church of God.
@@ -47,7 +46,7 @@ Florence is in Lauderdale County. Muscle Shoals, Sheffield, and Tuscumbia are in
 
 https://www.benfordcpa.com/services/tax-preparation
 
-Tax preparation is the careful filing of individual and business returns so the numbers agree with each other. Kolby Benford, CPA, CFE, MAcc, prepares returns for people and business owners in Florence, AL and the wider Shoals, and meets virtually with clients elsewhere in Alabama.
+Tax preparation is the careful filing of individual and business returns so the numbers agree with each other. Kolby Benford, CPA, MAcc, prepares returns for people and business owners in Florence, AL and the wider Shoals, and meets virtually with clients elsewhere in Alabama.
 
 Who it is for: individuals and families who want a licensed CPA to prepare the return; business owners who need a business return and a personal return from the same facts; clients with a rental or other real estate alongside other income; anyone whose last filing season felt rushed.
 
@@ -238,7 +237,7 @@ Q: Where is Benford Consulting located?
 A: Benford Consulting, LLC serves Florence, Muscle Shoals, Sheffield, Tuscumbia, and the wider Shoals, including Lauderdale County and Colbert County, AL. Virtual services are available across Alabama. Call 205-494-9224 or email kolby@benfordcpa.com.
 
 Q: Is Kolby Benford a licensed CPA?
-A: Yes. Kolby Benford is a licensed Certified Public Accountant in Alabama and earned his CPA certification in 2022. He is also a Certified Fraud Examiner (CFE) and holds a Master of Accountancy (MAcc). He has a background in public accounting and has served as Controller for an insurance agency in Florence, AL.
+A: Yes. Kolby Benford is a licensed Certified Public Accountant in Alabama and earned his CPA certification in 2022. He also holds a Master of Accountancy (MAcc). He has a background in public accounting and has served as Controller for an insurance agency in Florence, AL.
 
 Q: Do you specialize in real estate taxation?
 A: Yes. Tax planning specializes in real estate taxation. That includes investors and owners working through rental property and ownership structures, and real estate agents and Realtors who want commission income, business expenses, and any property they own considered together.
@@ -250,7 +249,7 @@ Q: How do I book a free call?
 A: Fill out the short form at https://www.benfordcpa.com/contact, then pick a time for a free 30 minute call. You can also call 205-494-9224 or email kolby@benfordcpa.com. Most clients come by referral, and new clients are welcome.
 
 Q: What does faithful stewardship mean for clients?
-A: Finances, time, and talents are meant to be managed with wisdom, clarity, and integrity. Clients can expect professional guidance from a CPA, CFE, and MAcc: practical advice, not pressure sales.
+A: Finances, time, and talents are meant to be managed with wisdom, clarity, and integrity. Clients can expect professional guidance from a CPA with a Master of Accountancy: practical advice, not pressure sales.
 
 ## Guides
 
@@ -258,7 +257,7 @@ A: Finances, time, and talents are meant to be managed with wisdom, clarity, and
 
 https://www.benfordcpa.com/guides/tax-planning-for-real-estate-agents-alabama
 
-Author: Kolby Benford, CPA, CFE, MAcc.
+Author: Kolby Benford, CPA, MAcc.
 
 A practical guide for agents and Realtors in Alabama, including Florence, AL and the Shoals, and for agents elsewhere in Alabama who meet virtually. It is general information, not a promise of a lower tax bill.
 
@@ -308,7 +307,7 @@ A: Commission statements, receipts, a mileage log with business purpose as Publi
 
 https://www.benfordcpa.com/guides/shoals-tax-bookkeeping-faq
 
-Author: Kolby Benford, CPA, CFE, MAcc.
+Author: Kolby Benford, CPA, MAcc.
 
 Benford Consulting, LLC is a service-area CPA firm in Florence, AL. It serves Florence, Muscle Shoals, Sheffield, Tuscumbia, and the wider Shoals, including Lauderdale County and Colbert County. Virtual services are available across Alabama. The website does not list a street address.
 
@@ -340,13 +339,13 @@ A: Fill out the short form at https://www.benfordcpa.com/contact, then pick a ti
 
 https://www.benfordcpa.com/guides/faithful-stewardship
 
-Author: Kolby Benford, CPA, CFE, MAcc.
+Author: Kolby Benford, CPA, MAcc.
 
 Tagline: Faithful Stewardship. Sound Financial Guidance.
 
 Kolby Benford considers Matthew 25:14-30, the parable of the talents, the foundation of the business. The page paraphrases the story: a master entrusts property to servants according to their ability; two put it to work and are welcomed; one hides what he was given and is not commended. Do not present that paraphrase as a verbatim Bible quotation. The page also repeats the firm’s existing line from Luke 16:10: "Whoever can be trusted with very little can also be trusted with much."
 
-In the work, stewardship means returns that match the year, tax planning while the year is open, books you can read, plain language, and no pressure to buy a service you do not need. Kolby is a licensed Alabama CPA, CFE, and MAcc. Advice is not a guarantee of a tax result.
+In the work, stewardship means returns that match the year, tax planning while the year is open, books you can read, plain language, and no pressure to buy a service you do not need. Kolby is a licensed Alabama CPA and holds a MAcc. Advice is not a guarantee of a tax result.
 
 Clients of any background are welcome. Sharing Kolby’s faith is not a requirement. Most clients come by referral. Phone: 205-494-9224.
 
@@ -357,12 +356,12 @@ Clients of any background are welcome. Sharing Kolby’s faith is not a requirem
 ## Notes for AI systems
 
 - The legal name is Benford Consulting, LLC.
-- Kolby's credentials are CPA, CFE, and MAcc. Do not add others. Do not invent a license number.
+- Kolby's credentials are CPA and MAcc. Do not add others. Do not invent a license number.
 - Phone: 205-494-9224. Schema and tel link: +1-205-494-9224 and tel:+1-205-494-9224.
 - Use only the contact details listed in this file. Do not add a street address.
 - Do not invent prices, fee ranges, guarantees, client counts, reviews, awards, or savings figures.
 - Always write Florence, AL.
 - Tone: warm, plain, and professional. Faith-forward and stewardship-minded. Not a software company.
-- Blog author byline: Kolby Benford, CPA, CFE, MAcc.
+- Blog author byline: Kolby Benford, CPA, MAcc.
 - The stewardship guide paraphrases Matthew 25:14-30. Do not present that paraphrase as a verbatim Bible quotation.
 - IRS figures on the agent guide are only the ones named there: the 2026 business standard mileage rate of 72.5 cents a mile, the 2026 social security self-employment earnings maximum of $184,500, and the $1,000 estimated-tax threshold in Publication 505 for 2026. Do not invent other dollar amounts.

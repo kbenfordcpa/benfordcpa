@@ -169,7 +169,7 @@ export function personJsonLd() {
     jobTitle: founder.jobTitle,
     honorificSuffix: founder.honorificSuffix,
     description:
-      "Kolby Benford, CPA, CFE, MAcc. Licensed Alabama CPA (2022), Certified Fraud Examiner, and Master of Accountancy. Public accounting background with a focus on real estate taxation; Controller experience in Florence, AL. Founder of Benford Consulting, LLC.",
+      "Kolby Benford, CPA, MAcc. Licensed Alabama CPA (2022) and Master of Accountancy. Public accounting background with a focus on real estate taxation; Controller experience in Florence, AL. Founder of Benford Consulting, LLC.",
     hasCredential: [
       {
         "@type": "EducationalOccupationalCredential",
@@ -177,12 +177,6 @@ export function personJsonLd() {
         alternateName: "CPA",
         credentialCategory: "certification",
         description: "Licensed Certified Public Accountant in Alabama (2022).",
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
-        name: "Certified Fraud Examiner",
-        alternateName: "CFE",
-        credentialCategory: "certification",
       },
       {
         "@type": "EducationalOccupationalCredential",
@@ -199,7 +193,6 @@ export function personJsonLd() {
     },
     knowsAbout: [
       "Certified Public Accountant",
-      "Certified Fraud Examiner",
       "Tax preparation",
       "Real estate taxation",
       "Tax planning",

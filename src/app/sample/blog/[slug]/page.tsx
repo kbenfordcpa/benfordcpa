@@ -44,7 +44,7 @@ export default async function SamplePost({ params }: PageProps) {
 
   // Keep in-article links inside the sample where a sample page exists.
   const html = post.contentHtml.replace(
-    /href="\/(services|blog|about|faq|contact)(?=[/"#])/g,
+    /href="\/(services|blog|about|faq|contact|guides|privacy)(?=[/"#])/g,
     `href="${base}/$1`,
   );
   const updated = getUpdated(post.slug);

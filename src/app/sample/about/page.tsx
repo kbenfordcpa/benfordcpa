@@ -8,7 +8,6 @@ export const metadata: Metadata = { title: "About" };
 
 const creds = [
   { title: "Licensed CPA in Alabama", body: "Earned certification in 2022." },
-  { title: "Certified Fraud Examiner", body: "CFE." },
   { title: "Master of Accountancy", body: "MAcc." },
   {
     title: "Five years in public accounting",
@@ -37,7 +36,7 @@ export default function SampleAbout() {
         <div className="sx-wrap sx-split sx-split-32">
           <div className="sx-prose">
             <p className="sx-lede" style={{ marginTop: 0, color: "var(--ink)" }}>
-              Kolby Benford, CPA, CFE, and MAcc, provides CPA services for
+              Kolby Benford, CPA, MAcc, provides CPA services for
               individuals and business owners in Florence, AL. Most clients come
               by referral.
             </p>
@@ -50,7 +49,7 @@ export default function SampleAbout() {
               tries to live day to day. He believes we all have a purpose, and
               Benford Consulting exists to help others steward what they’ve been
               given so they can pursue theirs.{" "}
-              <Link href="/guides/faithful-stewardship">
+              <Link href="/sample/guides/faithful-stewardship">
                 Read how the firm approaches faithful stewardship
               </Link>
               .
@@ -75,7 +74,7 @@ export default function SampleAbout() {
           <figure className="sx-about-photo" style={{ position: "sticky", top: 100 }}>
             <Image
               src="/images/kolby-benford-family-florence-al.jpg"
-              alt="Kolby Benford, CPA, CFE, MAcc, with his family in Florence, AL"
+              alt="Kolby Benford, CPA, MAcc, with his family in Florence, AL"
               width={800}
               height={1200}
               sizes="(min-width: 860px) 40vw, 100vw"

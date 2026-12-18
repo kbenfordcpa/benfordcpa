@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Search" };
 
 function buildIndex(): SearchItem[] {
   const pages: SearchItem[] = [
-    { kind: "Page", title: "About Kolby Benford", text: "CPA CFE MAcc Florence AL stewardship Air Force family credentials", href: `${base}/about` },
+    { kind: "Page", title: "About Kolby Benford", text: "CPA MAcc Florence AL stewardship Air Force family credentials", href: `${base}/about` },
     { kind: "Page", title: "Contact and booking", text: "Book a free 30 minute call phone email tax returns start at $500", href: `${base}/contact` },
     { kind: "Page", title: "Frequently asked questions", text: "FAQ answers", href: `${base}/faq` },
   ];

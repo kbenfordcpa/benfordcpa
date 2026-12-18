@@ -173,7 +173,7 @@ export function CookieNotice() {
       <p>
         This site uses cookies from Google Analytics and Microsoft Clarity to
         understand how visitors use it. See the{" "}
-        <Link href="/privacy#cookies">privacy policy</Link> for details and your
+        <Link href="/sample/privacy#cookies">privacy policy</Link> for details and your
         choices.
       </p>
       <button

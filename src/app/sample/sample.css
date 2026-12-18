@@ -54,16 +54,16 @@ body:has(.sx) > footer {
   max-width: 100%;
   height: auto;
 }
-.sx a {
+.sx a:where(:not(.sx-legacy *)) {
   color: inherit;
 }
 .sx :focus-visible {
   outline: 2px solid var(--cobalt);
   outline-offset: 3px;
 }
-.sx h1,
-.sx h2,
-.sx h3 {
+.sx h1:where(:not(.sx-legacy *)),
+.sx h2:where(:not(.sx-legacy *)),
+.sx h3:where(:not(.sx-legacy *)) {
   font-family: var(--serif);
   font-weight: 600;
   line-height: 1.08;
@@ -72,22 +72,22 @@ body:has(.sx) > footer {
   margin: 0;
   text-wrap: balance;
 }
-.sx h1 {
+.sx h1:where(:not(.sx-legacy *)) {
   font-size: clamp(36px, 5.2vw, 60px);
 }
-.sx h2 {
+.sx h2:where(:not(.sx-legacy *)) {
   font-size: clamp(28px, 3.4vw, 42px);
 }
-.sx h3 {
+.sx h3:where(:not(.sx-legacy *)) {
   font-size: 23px;
   line-height: 1.2;
 }
-.sx p {
+.sx p:where(:not(.sx-legacy *)) {
   margin: 0;
   max-width: 66ch;
   text-wrap: pretty;
 }
-.sx p + p {
+.sx p:where(:not(.sx-legacy *)) + p {
   margin-top: 1em;
 }
 
@@ -354,7 +354,7 @@ body:has(.sx) > footer {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .sx-facts li {
   padding: 28px 24px 28px 0;
@@ -1367,4 +1367,66 @@ body:has(.sx) > footer {
   .sx blockquote {
     break-inside: avoid;
   }
+}
+
+/* ---------- Live pages shown inside the sample ----------
+ * The live site's Tailwind colors read CSS variables, so remapping
+ * them here restyles guide and privacy pages without editing them. */
+
+.sx-legacy {
+  --navy: var(--blue);
+  --navy-800: var(--blue-deep);
+  --charcoal: var(--ink);
+  --cream: #fff;
+  --cream-dark: var(--pale);
+  --gold: var(--sky);
+  --gold-light: #fff;
+  --gold-dark: var(--cobalt);
+}
+.sx-legacy .font-serif,
+.sx-legacy h1,
+.sx-legacy h2,
+.sx-legacy h3 {
+  font-family: var(--serif);
+}
+.sx-legacy .text-navy {
+  color: var(--blue-ink);
+}
+.sx-legacy .bg-navy .text-navy,
+.sx-legacy .bg-gold {
+  color: var(--blue-ink);
+}
+.sx-legacy .bg-gold {
+  background: #fff;
+  color: #042143 !important;
+  border-radius: 4px;
+}
+.sx-legacy .bg-white {
+  background: var(--bg);
+}
+.sx-legacy .shadow-sm {
+  box-shadow: none;
+}
+.sx-legacy .rounded-xl,
+.sx-legacy .rounded-lg {
+  border-radius: 4px;
+}
+.sx-legacy .uppercase.tracking-widest,
+.sx-legacy .uppercase.tracking-wider {
+  display: none;
+}
+.sx-legacy .bg-navy {
+  background: var(--blue);
+}
+.sx-legacy a:not([class*="bg-"]) {
+  text-underline-offset: 3px;
+}
+.sx-legacy blockquote {
+  border-left-color: var(--blue-ink) !important;
+}
+.sx-legacy h1,
+.sx-legacy h2,
+.sx-legacy h3 {
+  letter-spacing: -0.01em;
+  text-wrap: balance;
 }
