@@ -17,6 +17,8 @@ Production-ready Next.js (App Router) marketing site for **Benford Consulting, L
 | `/about` | About Kolby Benford, CPA (+ Person schema) |
 | `/services` | Full services (clean URL; not `/services-content`) |
 | `/contact` | Consultation request (sent by the server through Resend) |
+| `/privacy` | Privacy Policy and Cookie Notice |
+| `/terms` | Terms of Service |
 | `/llms.txt` | Concise firm summary for AI crawlers |
 | `/sitemap.xml` | App Router `sitemap.ts` |
 | `/robots.txt` | App Router `robots.ts` |

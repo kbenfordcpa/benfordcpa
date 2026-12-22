@@ -8,7 +8,8 @@
   --cream-dark: #ebe4d6;
   --gold: #c4a35a;
   --gold-light: #d4b872;
-  --gold-dark: #9a7d3a;
+  /* Darkened from #9a7d3a so small gold labels meet 4.5:1 on cream and white. */
+  --gold-dark: #6f5a28;
   --background: var(--cream);
   --foreground: var(--charcoal);
 }
@@ -30,6 +31,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -52,8 +54,19 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--navy);
   outline-offset: 2px;
+}
+
+.bg-navy a:focus-visible,
+.bg-navy button:focus-visible,
+footer a:focus-visible {
+  outline-color: var(--gold);
+}
+
+::placeholder {
+  color: #55565a;
+  opacity: 1;
 }
 
 /* Blog markdown body */

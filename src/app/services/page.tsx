@@ -88,6 +88,7 @@ export default function ServicesPage() {
               subtitle={service.subtitle}
               summary={service.summary}
               href={`/services/${service.slug}`}
+              headingLevel="h2"
               externalLink={
                 service.slug === "ai-implementation"
                   ? {

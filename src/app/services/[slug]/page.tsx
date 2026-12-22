@@ -296,7 +296,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
         <p className="mt-12">
           <Link
             href="/services"
-            className="text-sm font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            className="text-sm font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
           >
             ← Back to all services
           </Link>

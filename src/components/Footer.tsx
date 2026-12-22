@@ -2,6 +2,9 @@ import Link from "next/link";
 import { ClientPortalLink } from "@/components/ClientPortalLink";
 import { siteConfig } from "@/lib/site";
 
+const footerLinkClass =
+  "text-cream/90 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold";
+
 export function Footer() {
   const year = new Date().getFullYear();
 
@@ -43,7 +46,7 @@ export function Footer() {
           </ul>
         </div>
 
-        <div>
+        <nav aria-label="Footer">
           <p className="text-sm font-semibold uppercase tracking-wider text-gold">
             Explore
           </p>
@@ -52,42 +55,57 @@ export function Footer() {
               <ClientPortalLink className="font-semibold text-gold underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" />
             </li>
             <li>
-              <Link
-                href="/"
-                className="text-cream/90 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-              >
+              <Link href="/" className={footerLinkClass}>
                 Home
               </Link>
             </li>
             {siteConfig.nav.map((item) => (
               <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className="text-cream/90 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-                >
+                <Link href={item.href} className={footerLinkClass}>
                   {item.label}
                 </Link>
               </li>
             ))}
             <li>
-              <Link
-                href="/privacy"
-                className="text-cream/90 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-              >
+              <Link href="/privacy" className={footerLinkClass}>
                 Privacy Policy
               </Link>
             </li>
+            <li>
+              <Link href="/privacy#cookie-notice" className={footerLinkClass}>
+                Cookie Notice
+              </Link>
+            </li>
+            <li>
+              <Link href="/terms" className={footerLinkClass}>
+                Terms of Service
+              </Link>
+            </li>
           </ul>
-        </div>
+        </nav>
       </div>
-      <div className="border-t border-cream/10 px-4 py-4 text-center text-xs text-cream/60 sm:px-6 lg:px-8">
+      <div className="border-t border-cream/10 px-4 py-4 text-center text-xs text-cream/80 sm:px-6 lg:px-8">
         © {year} {siteConfig.name}. All rights reserved.
         {" · "}
         <Link
           href="/privacy"
-          className="text-cream/60 underline-offset-2 hover:text-cream/90 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+          className="text-cream/80 underline-offset-2 hover:text-cream hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
         >
           Privacy Policy
+        </Link>
+        {" · "}
+        <Link
+          href="/privacy#cookie-notice"
+          className="text-cream/80 underline-offset-2 hover:text-cream hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+        >
+          Cookie Notice
+        </Link>
+        {" · "}
+        <Link
+          href="/terms"
+          className="text-cream/80 underline-offset-2 hover:text-cream hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+        >
+          Terms of Service
         </Link>
       </div>
     </footer>
