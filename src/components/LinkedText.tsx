@@ -7,7 +7,7 @@ export type InlineLink = {
 };
 
 const linkClass =
-  "font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold";
+  "font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy";
 
 /**
  * Renders public copy with optional phrases wrapped in links.
