@@ -11,12 +11,12 @@ export const metadata: Metadata = {
     absolute: "Tax Preparation & Planning in Florence, AL | Benford",
   },
   description:
-    "Tax preparation and year-round tax planning from a CPA, CFE, and MAcc in Florence, AL, for individuals and business owners. Faithful stewardship.",
+    "Tax preparation and year-round tax planning from a CPA and MAcc in Florence, AL, for individuals and business owners. Faithful stewardship.",
   alternates: { canonical: "/" },
   openGraph: openGraphWithDefault({
     title: "Tax Preparation & Planning in Florence, AL | Benford",
     description:
-      "Tax preparation and year-round tax planning from a CPA, CFE, and MAcc in Florence, AL, for individuals and business owners.",
+      "Tax preparation and year-round tax planning from a CPA and MAcc in Florence, AL, for individuals and business owners.",
     url: "/",
   }),
 };
@@ -236,7 +236,7 @@ export default function HomePage() {
         <p className="mt-8 text-center">
           <Link
             href="/services"
-            className="text-sm font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            className="text-sm font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
           >
             Explore all services →
           </Link>
@@ -388,7 +388,7 @@ export default function HomePage() {
         <p className="mt-6">
           <Link
             href="/faq"
-            className="text-sm font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            className="text-sm font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
           >
             Read all FAQs →
           </Link>

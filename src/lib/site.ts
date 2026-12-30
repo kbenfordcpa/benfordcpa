@@ -29,8 +29,8 @@ export const siteConfig = {
   founder: {
     name: "Kolby Benford",
     jobTitle: "Certified Public Accountant",
-    honorificSuffix: "CPA, CFE, MAcc",
-    byline: "Kolby Benford, CPA, CFE, MAcc",
+    honorificSuffix: "CPA, MAcc",
+    byline: "Kolby Benford, CPA, MAcc",
     credentials: "Licensed CPA in Alabama (2022)",
   },
   social: {
@@ -71,7 +71,7 @@ export const services = [
       "We file by the deadline you are working toward and leave you with a copy you can find next year.",
     ],
     detailParagraph:
-      "Tax preparation at Benford Consulting, LLC is the careful filing of individual and business returns so the numbers agree with each other. Kolby Benford, CPA, CFE, MAcc, prepares returns for people and business owners in Florence, AL and the wider Shoals, and meets virtually with clients elsewhere in Alabama. Most clients come by referral. If someone you trust suggested a conversation, or you found the firm on your own, you are welcome either way.",
+      "Tax preparation at Benford Consulting, LLC is the careful filing of individual and business returns so the numbers agree with each other. Kolby Benford, CPA, MAcc, prepares returns for people and business owners in Florence, AL and the wider Shoals, and meets virtually with clients elsewhere in Alabama. Most clients come by referral. If someone you trust suggested a conversation, or you found the firm on your own, you are welcome either way.",
     extraSections: [
       {
         heading: "Who it's for",
@@ -179,7 +179,7 @@ export const services = [
       "We revisit the plan when something material changes, instead of waiting until the return is due.",
     ],
     detailParagraph:
-      "Tax planning at Benford Consulting, LLC is year-round strategy, not a scramble in March. Kolby Benford, CPA, CFE, MAcc, helps individuals and business owners in Florence, AL think through timing, ownership, and real estate taxation before the year closes. The same work covers real estate agents and Realtors, whose commission income, expenses, and any property they own need a plan of their own. Planning does not promise a smaller tax bill. It is a clear look at the choices still open, so the return later matches decisions you made on purpose. Most clients come by referral.",
+      "Tax planning at Benford Consulting, LLC is year-round strategy, not a scramble in March. Kolby Benford, CPA, MAcc, helps individuals and business owners in Florence, AL think through timing, ownership, and real estate taxation before the year closes. The same work covers real estate agents and Realtors, whose commission income, expenses, and any property they own need a plan of their own. Planning does not promise a smaller tax bill. It is a clear look at the choices still open, so the return later matches decisions you made on purpose. Most clients come by referral.",
     extraSections: [
       {
         heading: "Who it's for",
@@ -429,6 +429,9 @@ export const services = [
     slug: "accounting-system-setup",
     title: "Accounting System Setup",
     seoTitle: "Accounting System Setup in Florence, AL | Benford Consulting",
+    seoDescription:
+      "Accounting system setup for Florence, AL business owners. Software selection, a chart of accounts built around how you operate, and help through go-live.",
+    headline: "Accounting System Setup in Florence, AL",
     subtitle: "Tools that fit how you operate",
     summary:
       "Clean implementation of the right accounting tools and processes, built to fit how your business actually runs.",
@@ -445,6 +448,75 @@ export const services = [
     ],
     detailParagraph:
       "Accounting system setup means selecting and configuring tools that match how your business operates, including chart-of-accounts design and go-live support. It fits new businesses in Florence, AL and established ones outgrowing spreadsheets or messy books.",
+    extraSections: [
+      {
+        heading: "What setup covers",
+        paragraphs: [
+          {
+            text: "Setup starts with how money moves through your business. How you get paid, what you buy, and which reports you need at the end of the month. From there we pick the software, build the chart of accounts and get you to go-live.",
+          },
+          {
+            text: "If your books already live in QuickBooks and the file works, we keep it and fix the parts that don't. You don't have to start over to get clean books.",
+          },
+        ],
+      },
+      {
+        heading: "When setup comes first",
+        paragraphs: [
+          {
+            text: "Most business owners come to setup from one of a few places. A new business that hasn't picked software yet. An established one still running on spreadsheets. Or a QuickBooks file that's behind and was never built around how the business actually works.",
+          },
+          {
+            text: "If the file is behind, catch-up bookkeeping comes first. After go-live, monthly bookkeeping keeps it current, so your tax return starts from clean numbers.",
+            links: [
+              {
+                phrase: "monthly bookkeeping",
+                href: "/services/bookkeeping",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+    faqHeading: "Accounting system setup questions",
+    faqs: [
+      {
+        question: "Do I have to switch accounting software?",
+        answer:
+          "Not necessarily. If your current system works, we keep it and clean up what doesn't. If it's holding the business back, setup covers choosing and configuring a replacement.",
+      },
+      {
+        question: "Can you set up my books in QuickBooks?",
+        answer:
+          "Yes. Many business owners in the Shoals already use QuickBooks, and setup can happen in that file, including a chart of accounts matched to how the business runs.",
+      },
+      {
+        question: "Is choosing an LLC or S corporation part of setup?",
+        answer:
+          "No. Ownership structure is a tax planning conversation, and an attorney handles legal formation if you need one. Setup covers the software, the chart of accounts and go-live.",
+        links: [
+          {
+            phrase: "tax planning conversation",
+            href: "/services/tax-planning",
+          },
+        ],
+      },
+      {
+        question: "What happens after go-live?",
+        answer:
+          "Monthly bookkeeping is the usual next step. It keeps the file reconciled each month, so reports and tax prep start from data you can trust.",
+      },
+      {
+        question: "Do you work with businesses outside Florence?",
+        answer:
+          "Yes. We serve Florence, Muscle Shoals, Sheffield, Tuscumbia and the rest of the Shoals, and setup can be done virtually anywhere in Alabama.",
+      },
+    ],
+    supplementalRelatedReading: [
+      { href: "/services/bookkeeping", label: "Bookkeeping" },
+      { href: "/services/tax-planning", label: "Tax Planning" },
+      { href: "/services/ai-implementation", label: "AI Implementation" },
+    ],
   },
   {
     slug: "virtual-cfo",
@@ -663,7 +735,7 @@ export const faqs = [
   {
     question: "Is Kolby Benford a licensed CPA?",
     answer:
-      "Yes. Kolby Benford is a licensed Certified Public Accountant in Alabama and earned his CPA certification in 2022. He is also a Certified Fraud Examiner (CFE) and holds a Master of Accountancy (MAcc). He has a background in public accounting and has served as Controller for an insurance agency in Florence, AL.",
+      "Yes. Kolby Benford is a licensed Certified Public Accountant in Alabama and earned his CPA certification in 2022. He also holds a Master of Accountancy (MAcc). He has a background in public accounting and has served as Controller for an insurance agency in Florence, AL.",
   },
   {
     question: "Do you specialize in real estate taxation?",
@@ -683,7 +755,7 @@ export const faqs = [
   {
     question: "What does “faithful stewardship” mean for clients?",
     answer:
-      "It reflects the firm’s conviction that finances, time, and talents are meant to be managed with wisdom, clarity, and integrity. Clients can expect professional guidance from a CPA, CFE, and MAcc, grounded in that stewardship mindset: practical advice, not pressure sales.",
+      "It reflects the firm’s conviction that finances, time, and talents are meant to be managed with wisdom, clarity, and integrity. Clients can expect professional guidance from a CPA and MAcc, grounded in that stewardship mindset: practical advice, not pressure sales.",
   },
 ] as const;
 

@@ -28,7 +28,7 @@ export function RelatedLinks({ heading, links }: RelatedLinksProps) {
           <li key={link.href}>
             <Link
               href={link.href}
-              className="font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+              className="font-semibold text-navy underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
             >
               {link.label}
             </Link>

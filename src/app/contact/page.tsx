@@ -41,8 +41,8 @@ export default function ContactPage() {
           </h1>
           <p className="mt-4 max-w-2xl text-cream/85">
             Tell us a little about your situation, then pick a time that works
-            for you. Tax returns start at $500. Monthly bookkeeping is quoted
-            after the call.
+            for you. Please do not send Social Security numbers, account
+            numbers, or tax documents through this form.
           </p>
         </div>
       </section>
@@ -55,7 +55,7 @@ export default function ContactPage() {
               href={siteConfig.bookingUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-medium text-navy underline underline-offset-2 hover:text-navy-800"
+              className="font-medium text-navy underline underline-offset-2 hover:text-navy-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
             >
               Already sent the form? Pick a time
             </a>

@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     template: "%s | Benford Consulting",
   },
   description:
-    "CPA, CFE, and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL. Faithful stewardship. Sound advice.",
+    "CPA and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL. Faithful stewardship. Sound advice.",
   applicationName: siteConfig.name,
   authors: [{ name: siteConfig.founder.byline, url: `${siteConfig.url}/about` }],
   creator: siteConfig.name,
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     "virtual CFO Alabama",
     "real estate tax CPA",
     "Benford Consulting",
-    "Kolby Benford CPA CFE MAcc",
+    "Kolby Benford CPA MAcc",
   ],
   alternates: {
     canonical: "/",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: "CPA in Florence, AL | Benford Consulting",
     description:
-      "CPA, CFE, and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL.",
+      "CPA and MAcc helping individuals and business owners with tax, bookkeeping, and financial guidance in Florence, AL.",
   }),
   twitter: {
     card: "summary_large_image",
@@ -99,12 +99,12 @@ export default function RootLayout({
         <JsonLd data={professionalServiceJsonLd()} />
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-gold focus:px-4 focus:py-2 focus:text-navy"
+          className="sr-only focus:not-sr-only focus-visible:not-sr-only focus:absolute focus-visible:absolute focus:left-4 focus-visible:left-4 focus:top-4 focus-visible:top-4 focus:z-[100] focus-visible:z-[100] focus:rounded-md focus-visible:rounded-md focus:bg-gold focus-visible:bg-gold focus:px-4 focus-visible:px-4 focus:py-2 focus-visible:py-2 focus:text-navy focus-visible:text-navy"
         >
           Skip to main content
         </a>
         <Header />
-        <main id="main-content" className="flex-1">
+        <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
           {children}
         </main>
         <Footer />
