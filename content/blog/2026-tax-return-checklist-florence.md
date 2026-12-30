@@ -4,7 +4,7 @@ seoTitle: "2026 Tax Return Checklist for Florence, AL Business Owners"
 description: "A 2026 tax documents checklist for Florence, AL business owners, rental owners, and real estate pros: what to gather, when forms arrive, and what to watch."
 seoDescription: "A 2026 tax documents checklist for Florence, AL business owners, rental owners, and real estate pros: what to gather, when forms arrive, and what to watch."
 date: "2026-12-14"
-author: "Kolby Benford, CPA, CFE, MAcc"
+author: "Kolby Benford, CPA, MAcc"
 slug: "2026-tax-return-checklist-florence"
 draft: false
 relatedServices:
